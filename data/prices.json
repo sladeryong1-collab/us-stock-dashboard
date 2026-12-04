@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T06:58:59.093584+09:00",
+  "last_updated": "2026-12-04T20:25:46.402522+09:00",
   "count": 517,
   "rows": [
     {
@@ -8,7 +8,7 @@
       "date": "2026-12-03",
       "close": 181.73,
       "change_pct": -1.19,
-      "volume": 1436953,
+      "volume": 1597500,
       "name": "Agilent Technologies",
       "sector": "Health Care",
       "market_cap_b": 51.22
@@ -19,7 +19,7 @@
       "date": "2026-12-03",
       "close": 346.85,
       "change_pct": -1.17,
-      "volume": 32887463,
+      "volume": 33510000,
       "name": "Apple Inc.",
       "sector": "Information Technology",
       "market_cap_b": 5040.49
@@ -30,7 +30,7 @@
       "date": "2026-12-03",
       "close": 285.6,
       "change_pct": -0.21,
-      "volume": 3822815,
+      "volume": 3889500,
       "name": "AbbVie",
       "sector": "Health Care",
       "market_cap_b": 504.83
@@ -41,7 +41,7 @@
       "date": "2026-12-03",
       "close": 182.18,
       "change_pct": -1.16,
-      "volume": 3032706,
+      "volume": 3033200,
       "name": "Airbnb",
       "sector": "Consumer Discretionary",
       "market_cap_b": 107.04
@@ -52,7 +52,7 @@
       "date": "2026-12-03",
       "close": 102.11,
       "change_pct": -3.74,
-      "volume": 9667156,
+      "volume": 9723200,
       "name": "Abbott Laboratories",
       "sector": "Health Care",
       "market_cap_b": 176.85
@@ -63,7 +63,7 @@
       "date": "2026-12-03",
       "close": 104.36,
       "change_pct": -1.76,
-      "volume": 1399748,
+      "volume": 1430300,
       "name": "Arch Capital Group",
       "sector": "Financials",
       "market_cap_b": 33.97
@@ -74,7 +74,7 @@
       "date": "2026-12-03",
       "close": 249.7,
       "change_pct": 6.06,
-      "volume": 6191711,
+      "volume": 6394300,
       "name": "Accenture",
       "sector": "Information Technology",
       "market_cap_b": 147.51
@@ -85,7 +85,7 @@
       "date": "2026-12-03",
       "close": 217.81,
       "change_pct": -2.24,
-      "volume": 4015194,
+      "volume": 4023700,
       "name": "Adobe Inc.",
       "sector": "Information Technology",
       "market_cap_b": 84.77
@@ -96,7 +96,7 @@
       "date": "2026-12-03",
       "close": 365.89,
       "change_pct": 4.01,
-      "volume": 3971233,
+      "volume": 3978000,
       "name": "Analog Devices",
       "sector": "Information Technology",
       "market_cap_b": 176.61
@@ -107,7 +107,7 @@
       "date": "2026-12-03",
       "close": 67.23,
       "change_pct": -0.12,
-      "volume": 2525584,
+      "volume": 2526600,
       "name": "Archer Daniels Midland",
       "sector": "Consumer Staples",
       "market_cap_b": 32.0
@@ -118,7 +118,7 @@
       "date": "2026-12-03",
       "close": 315.21,
       "change_pct": -0.61,
-      "volume": 1418178,
+      "volume": 1418400,
       "name": "Automatic Data Processing",
       "sector": "Industrials",
       "market_cap_b": 124.43
@@ -129,7 +129,7 @@
       "date": "2026-12-03",
       "close": 237.1,
       "change_pct": -3.96,
-      "volume": 1983806,
+      "volume": 2084400,
       "name": "Autodesk",
       "sector": "Information Technology",
       "market_cap_b": 49.32
@@ -140,7 +140,7 @@
       "date": "2026-12-03",
       "close": 114.24,
       "change_pct": -0.37,
-      "volume": 2982375,
+      "volume": 2982400,
       "name": "Ameren",
       "sector": "Utilities",
       "market_cap_b": 31.64
@@ -151,7 +151,7 @@
       "date": "2026-12-03",
       "close": 130.3,
       "change_pct": 0.01,
-      "volume": 1937336,
+      "volume": 1938800,
       "name": "American Electric Power",
       "sector": "Utilities",
       "market_cap_b": 70.95
@@ -173,7 +173,7 @@
       "date": "2026-12-03",
       "close": 123.51,
       "change_pct": -1.15,
-      "volume": 2019710,
+      "volume": 2085700,
       "name": "Aflac",
       "sector": "Financials",
       "market_cap_b": 61.09
@@ -184,7 +184,7 @@
       "date": "2026-12-03",
       "close": 79.56,
       "change_pct": -2.36,
-      "volume": 2854744,
+      "volume": 2864800,
       "name": "American International Group",
       "sector": "Financials",
       "market_cap_b": 41.25
@@ -195,7 +195,7 @@
       "date": "2026-12-03",
       "close": 312.18,
       "change_pct": -1.14,
-      "volume": 446862,
+      "volume": 453200,
       "name": "Assurant",
       "sector": "Financials",
       "market_cap_b": 15.32
@@ -206,7 +206,7 @@
       "date": "2026-12-03",
       "close": 287.73,
       "change_pct": -0.16,
-      "volume": 1098365,
+      "volume": 1124100,
       "name": "Arthur J. Gallagher & Co.",
       "sector": "Financials",
       "market_cap_b": 73.78
@@ -217,7 +217,7 @@
       "date": "2026-12-03",
       "close": 101.44,
       "change_pct": 6.81,
-      "volume": 8790920,
+      "volume": 8797800,
       "name": "Akamai Technologies",
       "sector": "Information Technology",
       "market_cap_b": 14.63
@@ -228,7 +228,7 @@
       "date": "2026-12-03",
       "close": 85.76,
       "change_pct": 2.45,
-      "volume": 1937216,
+      "volume": 1938700,
       "name": "Albemarle Corporation",
       "sector": "Materials",
       "market_cap_b": 10.12
@@ -239,7 +239,7 @@
       "date": "2026-12-03",
       "close": 154.9,
       "change_pct": -2.33,
-      "volume": 587108,
+      "volume": 604400,
       "name": "Align Technology",
       "sector": "Health Care",
       "market_cap_b": 10.92
@@ -250,7 +250,7 @@
       "date": "2026-12-03",
       "close": 262.86,
       "change_pct": -1.15,
-      "volume": 1396051,
+      "volume": 1398700,
       "name": "Allstate",
       "sector": "Financials",
       "market_cap_b": 65.04
@@ -261,7 +261,7 @@
       "date": "2026-12-03",
       "close": 192.74,
       "change_pct": 0.5,
-      "volume": 928241,
+      "volume": 1012300,
       "name": "Allegion",
       "sector": "Industrials",
       "market_cap_b": 16.25
@@ -272,7 +272,7 @@
       "date": "2026-12-03",
       "close": 176.94,
       "change_pct": 7.46,
-      "volume": 4812796,
+      "volume": 4837700,
       "name": null,
       "sector": null,
       "market_cap_b": 23.7
@@ -283,7 +283,7 @@
       "date": "2026-12-03",
       "close": 344.08,
       "change_pct": 3.88,
-      "volume": 5635156,
+      "volume": 5990200,
       "name": "Applied Materials",
       "sector": "Information Technology",
       "market_cap_b": 273.06
@@ -294,7 +294,7 @@
       "date": "2026-12-03",
       "close": 44.69,
       "change_pct": 0.34,
-      "volume": 2439186,
+      "volume": 2439200,
       "name": "Amcor",
       "sector": "Materials",
       "market_cap_b": 20.64
@@ -305,7 +305,7 @@
       "date": "2026-12-03",
       "close": 490.43,
       "change_pct": 7.14,
-      "volume": 27890671,
+      "volume": 28118500,
       "name": "Advanced Micro Devices",
       "sector": "Information Technology",
       "market_cap_b": 811.69
@@ -316,7 +316,7 @@
       "date": "2026-12-03",
       "close": 243.09,
       "change_pct": 0.39,
-      "volume": 976046,
+      "volume": 979300,
       "name": "Ametek",
       "sector": "Industrials",
       "market_cap_b": 55.74
@@ -327,7 +327,7 @@
       "date": "2026-12-03",
       "close": 477.52,
       "change_pct": -1.01,
-      "volume": 1638532,
+      "volume": 1651000,
       "name": "Amgen",
       "sector": "Health Care",
       "market_cap_b": 258.3
@@ -338,7 +338,7 @@
       "date": "2026-12-03",
       "close": 499.05,
       "change_pct": -0.26,
-      "volume": 368205,
+      "volume": 369700,
       "name": "Ameriprise Financial",
       "sector": "Financials",
       "market_cap_b": 43.32
@@ -349,7 +349,7 @@
       "date": "2026-12-03",
       "close": 181.78,
       "change_pct": -0.61,
-      "volume": 1717248,
+      "volume": 1717900,
       "name": "American Tower",
       "sector": "Real Estate",
       "market_cap_b": 84.3
@@ -360,17 +360,21 @@
       "date": "2026-12-03",
       "close": 258.78,
       "change_pct": -1.41,
-      "volume": 34303655,
+      "volume": 34695800,
       "name": "Amazon",
       "sector": "Consumer Discretionary",
       "market_cap_b": 2798.22
     },
     {
       "ticker": "ANET",
-      "status": "no_data",
+      "status": "ok",
+      "date": "2026-12-03",
+      "close": 201.15,
+      "change_pct": 1.14,
+      "volume": 10217000,
       "name": "Arista Networks",
       "sector": "Information Technology",
-      "market_cap_b": null
+      "market_cap_b": 254.13
     },
     {
       "ticker": "AON",
@@ -378,7 +382,7 @@
       "date": "2026-12-03",
       "close": 334.87,
       "change_pct": -1.52,
-      "volume": 1114743,
+      "volume": 1114800,
       "name": "Aon plc",
       "sector": "Financials",
       "market_cap_b": 71.05
@@ -389,7 +393,7 @@
       "date": "2026-12-03",
       "close": 66.37,
       "change_pct": 2.06,
-      "volume": 1251968,
+      "volume": 1253000,
       "name": "A. O. Smith",
       "sector": "Industrials",
       "market_cap_b": 8.92
@@ -400,7 +404,7 @@
       "date": "2026-12-03",
       "close": 45.2,
       "change_pct": -5.87,
-      "volume": 5413853,
+      "volume": 5417300,
       "name": "APA Corporation",
       "sector": "Energy",
       "market_cap_b": 15.18
@@ -411,7 +415,7 @@
       "date": "2026-12-03",
       "close": 323.63,
       "change_pct": 0.82,
-      "volume": 730302,
+      "volume": 772800,
       "name": "Air Products",
       "sector": "Materials",
       "market_cap_b": 72.07
@@ -422,7 +426,7 @@
       "date": "2026-12-03",
       "close": 82.08,
       "change_pct": 0.27,
-      "volume": 11588458,
+      "volume": 11596800,
       "name": "Amphenol",
       "sector": "Information Technology",
       "market_cap_b": 202.68
@@ -433,7 +437,7 @@
       "date": "2026-12-03",
       "close": 124.28,
       "change_pct": 1.21,
-      "volume": 3371207,
+      "volume": 3374000,
       "name": "Apollo Global Management",
       "sector": "Financials",
       "market_cap_b": 73.38
@@ -444,7 +448,7 @@
       "date": "2026-12-03",
       "close": 400.83,
       "change_pct": -5.1,
-      "volume": 4133433,
+      "volume": 4193900,
       "name": "AppLovin",
       "sector": "Communication Services",
       "market_cap_b": 132.8
@@ -455,7 +459,7 @@
       "date": "2026-12-03",
       "close": 38.06,
       "change_pct": 2.28,
-      "volume": 4514151,
+      "volume": 4514300,
       "name": "Aptiv",
       "sector": "Consumer Discretionary",
       "market_cap_b": 7.7
@@ -466,7 +470,7 @@
       "date": "2026-12-03",
       "close": 39.37,
       "change_pct": -1.94,
-      "volume": 3759472,
+      "volume": 3769700,
       "name": "Alexandria Real Estate Equities",
       "sector": "Real Estate",
       "market_cap_b": 6.86
@@ -477,7 +481,7 @@
       "date": "2026-12-03",
       "close": 140.14,
       "change_pct": 2.1,
-      "volume": 1208959,
+      "volume": 1212100,
       "name": "Ares Management",
       "sector": "Financials",
       "market_cap_b": 31.9
@@ -488,7 +492,7 @@
       "date": "2026-12-03",
       "close": 179.63,
       "change_pct": 3.34,
-      "volume": 8158263,
+      "volume": 8212400,
       "name": null,
       "sector": null,
       "market_cap_b": 192.2
@@ -499,7 +503,7 @@
       "date": "2026-12-03",
       "close": 1368.22,
       "change_pct": 4.33,
-      "volume": 1762340,
+      "volume": 1776800,
       "name": null,
       "sector": null,
       "market_cap_b": 527.34
@@ -510,7 +514,7 @@
       "date": "2026-12-03",
       "close": 173.21,
       "change_pct": 0.64,
-      "volume": 981443,
+      "volume": 986500,
       "name": "Atmos Energy",
       "sector": "Utilities",
       "market_cap_b": 29.48
@@ -521,7 +525,7 @@
       "date": "2026-12-03",
       "close": 344.08,
       "change_pct": 1.09,
-      "volume": 15484647,
+      "volume": 16518900,
       "name": "Broadcom",
       "sector": "Information Technology",
       "market_cap_b": 1642.51
@@ -532,7 +536,7 @@
       "date": "2026-12-03",
       "close": 185.55,
       "change_pct": 0.22,
-      "volume": 419068,
+      "volume": 419100,
       "name": "Avery Dennison",
       "sector": "Materials",
       "market_cap_b": 14.01
@@ -543,7 +547,7 @@
       "date": "2026-12-03",
       "close": 155.28,
       "change_pct": 1.24,
-      "volume": 1469633,
+      "volume": 1469800,
       "name": "American Water Works",
       "sector": "Utilities",
       "market_cap_b": 30.92
@@ -554,7 +558,7 @@
       "date": "2026-12-03",
       "close": 360.56,
       "change_pct": 1.58,
-      "volume": 1481356,
+      "volume": 1484000,
       "name": "Axon Enterprise",
       "sector": "Industrials",
       "market_cap_b": 29.36
@@ -565,7 +569,7 @@
       "date": "2026-12-03",
       "close": 313.06,
       "change_pct": -2.3,
-      "volume": 2258949,
+      "volume": 2350300,
       "name": "American Express",
       "sector": "Financials",
       "market_cap_b": 209.92
@@ -576,7 +580,7 @@
       "date": "2026-12-03",
       "close": 3156.61,
       "change_pct": -0.58,
-      "volume": 119205,
+      "volume": 123200,
       "name": "AutoZone",
       "sector": "Consumer Discretionary",
       "market_cap_b": 50.8
@@ -587,7 +591,7 @@
       "date": "2026-12-03",
       "close": 173.57,
       "change_pct": 0.39,
-      "volume": 5687970,
+      "volume": 5795600,
       "name": "Boeing",
       "sector": "Industrials",
       "market_cap_b": 137.55
@@ -598,7 +602,7 @@
       "date": "2026-12-03",
       "close": 47.49,
       "change_pct": -2.08,
-      "volume": 39318229,
+      "volume": 39736000,
       "name": "Bank of America",
       "sector": "Financials",
       "market_cap_b": 327.69
@@ -609,7 +613,7 @@
       "date": "2026-12-03",
       "close": 66.45,
       "change_pct": 0.09,
-      "volume": 1380852,
+      "volume": 1538800,
       "name": "Ball Corporation",
       "sector": "Materials",
       "market_cap_b": 17.3
@@ -620,7 +624,7 @@
       "date": "2026-12-03",
       "close": 25.99,
       "change_pct": 0.74,
-      "volume": 6299119,
+      "volume": 6299400,
       "name": "Baxter International",
       "sector": "Health Care",
       "market_cap_b": 13.45
@@ -631,7 +635,7 @@
       "date": "2026-12-03",
       "close": 104.43,
       "change_pct": 0.59,
-      "volume": 2236802,
+      "volume": 2243900,
       "name": "Best Buy",
       "sector": "Consumer Discretionary",
       "market_cap_b": 21.9
@@ -642,7 +646,7 @@
       "date": "2026-12-03",
       "close": 215.12,
       "change_pct": -0.34,
-      "volume": 1113478,
+      "volume": 1113500,
       "name": "Becton Dickinson",
       "sector": "Health Care",
       "market_cap_b": 58.32
@@ -653,7 +657,7 @@
       "date": "2026-12-03",
       "close": 227.18,
       "change_pct": 0.62,
-      "volume": 12846478,
+      "volume": 12956800,
       "name": "Bloom Energy",
       "sector": "Industrials",
       "market_cap_b": 67.17
@@ -664,7 +668,7 @@
       "date": "2026-12-03",
       "close": 34.7,
       "change_pct": 0.0,
-      "volume": 2513682,
+      "volume": 2513800,
       "name": "Franklin Resources",
       "sector": "Financials",
       "market_cap_b": 17.78
@@ -675,7 +679,7 @@
       "date": "2026-12-03",
       "close": 29.61,
       "change_pct": 1.72,
-      "volume": 5322462,
+      "volume": 5322600,
       "name": "Brown–Forman",
       "sector": "Consumer Staples",
       "market_cap_b": 13.59
@@ -686,7 +690,7 @@
       "date": "2026-12-03",
       "close": 92.63,
       "change_pct": -0.12,
-      "volume": 1314307,
+      "volume": 1314600,
       "name": "Bunge Global",
       "sector": "Consumer Staples",
       "market_cap_b": 17.8
@@ -697,7 +701,7 @@
       "date": "2026-12-03",
       "close": 308.25,
       "change_pct": 18.71,
-      "volume": 5833097,
+      "volume": 5835400,
       "name": "Biogen",
       "sector": "Health Care",
       "market_cap_b": 45.57
@@ -708,7 +712,7 @@
       "date": "2026-12-03",
       "close": 147.92,
       "change_pct": -2.3,
-      "volume": 5305790,
+      "volume": 5351200,
       "name": "Booking Holdings",
       "sector": "Consumer Discretionary",
       "market_cap_b": 110.01
@@ -719,7 +723,7 @@
       "date": "2026-12-03",
       "close": 49.41,
       "change_pct": 0.43,
-      "volume": 4642578,
+      "volume": 4698500,
       "name": "Baker Hughes",
       "sector": "Energy",
       "market_cap_b": 49.07
@@ -730,7 +734,7 @@
       "date": "2026-12-03",
       "close": 1158.36,
       "change_pct": -0.79,
-      "volume": 706510,
+      "volume": 725600,
       "name": "BlackRock",
       "sector": "Financials",
       "market_cap_b": 178.88
@@ -741,7 +745,7 @@
       "date": "2026-12-03",
       "close": 63.13,
       "change_pct": 0.08,
-      "volume": 8365167,
+      "volume": 8774800,
       "name": "Bristol Myers Squibb",
       "sector": "Health Care",
       "market_cap_b": 129.04
@@ -752,7 +756,7 @@
       "date": "2026-12-03",
       "close": 147.99,
       "change_pct": -1.58,
-      "volume": 2140259,
+      "volume": 2146200,
       "name": "BNY Mellon",
       "sector": "Financials",
       "market_cap_b": 99.58
@@ -763,7 +767,7 @@
       "date": "2026-12-03",
       "close": 178.93,
       "change_pct": -1.76,
-      "volume": 1416139,
+      "volume": 1630100,
       "name": "Broadridge Financial Solutions",
       "sector": "Industrials",
       "market_cap_b": 20.24
@@ -774,7 +778,7 @@
       "date": "2026-12-03",
       "close": 574.46,
       "change_pct": -0.26,
-      "volume": 3443595,
+      "volume": 3562900,
       "name": "Berkshire Hathaway",
       "sector": "Financials",
       "market_cap_b": 1220.45
@@ -785,7 +789,7 @@
       "date": "2026-12-03",
       "close": 75.61,
       "change_pct": -1.31,
-      "volume": 2114347,
+      "volume": 2114400,
       "name": "Brown & Brown",
       "sector": "Financials",
       "market_cap_b": 25.08
@@ -796,7 +800,7 @@
       "date": "2026-12-03",
       "close": 44.1,
       "change_pct": 0.02,
-      "volume": 14330787,
+      "volume": 14544100,
       "name": "Boston Scientific",
       "sector": "Health Care",
       "market_cap_b": 63.92
@@ -807,7 +811,7 @@
       "date": "2026-12-03",
       "close": 124.05,
       "change_pct": 1.27,
-      "volume": 3429645,
+      "volume": 3433300,
       "name": "Blackstone Inc.",
       "sector": "Financials",
       "market_cap_b": 98.09
@@ -818,7 +822,7 @@
       "date": "2026-12-03",
       "close": 63.26,
       "change_pct": -0.64,
-      "volume": 952979,
+      "volume": 968800,
       "name": "BXP, Inc.",
       "sector": "Real Estate",
       "market_cap_b": 10.1
@@ -829,7 +833,7 @@
       "date": "2026-12-03",
       "close": 117.62,
       "change_pct": -1.3,
-      "volume": 7340488,
+      "volume": 8283400,
       "name": "Citigroup",
       "sector": "Financials",
       "market_cap_b": 194.69
@@ -840,7 +844,7 @@
       "date": "2026-12-03",
       "close": 268.23,
       "change_pct": -0.23,
-      "volume": 1752272,
+      "volume": 1887900,
       "name": "Cardinal Health",
       "sector": "Health Care",
       "market_cap_b": 62.0
@@ -851,7 +855,7 @@
       "date": "2026-12-03",
       "close": 56.44,
       "change_pct": 3.31,
-      "volume": 5567898,
+      "volume": 5568000,
       "name": "Carrier Global",
       "sector": "Industrials",
       "market_cap_b": 46.18
@@ -862,7 +866,7 @@
       "date": "2026-12-03",
       "close": 710.59,
       "change_pct": 1.24,
-      "volume": 339540,
+      "volume": 356900,
       "name": "Casey's",
       "sector": "Consumer Staples",
       "market_cap_b": 26.26
@@ -873,7 +877,7 @@
       "date": "2026-12-03",
       "close": 596.11,
       "change_pct": 1.7,
-      "volume": 2951198,
+      "volume": 3441400,
       "name": "Caterpillar Inc.",
       "sector": "Industrials",
       "market_cap_b": 272.78
@@ -884,7 +888,7 @@
       "date": "2026-12-03",
       "close": 373.87,
       "change_pct": -0.79,
-      "volume": 1262184,
+      "volume": 1263500,
       "name": "Chubb Limited",
       "sector": "Financials",
       "market_cap_b": 142.85
@@ -895,7 +899,7 @@
       "date": "2026-12-03",
       "close": 369.73,
       "change_pct": 0.24,
-      "volume": 637864,
+      "volume": 637900,
       "name": "Cboe Global Markets",
       "sector": "Financials",
       "market_cap_b": 38.57
@@ -906,7 +910,7 @@
       "date": "2026-12-03",
       "close": 135.35,
       "change_pct": -0.52,
-      "volume": 1460199,
+      "volume": 1460200,
       "name": "CBRE Group",
       "sector": "Real Estate",
       "market_cap_b": 39.01
@@ -917,7 +921,7 @@
       "date": "2026-12-03",
       "close": 121.0,
       "change_pct": 2.15,
-      "volume": 1535378,
+      "volume": 1535700,
       "name": null,
       "sector": null,
       "market_cap_b": 53.05
@@ -928,7 +932,7 @@
       "date": "2026-12-03",
       "close": 82.8,
       "change_pct": -1.05,
-      "volume": 2230512,
+      "volume": 2230800,
       "name": "Crown Castle",
       "sector": "Real Estate",
       "market_cap_b": 35.23
@@ -939,7 +943,7 @@
       "date": "2026-12-03",
       "close": 29.4,
       "change_pct": 0.68,
-      "volume": 10801590,
+      "volume": 10813100,
       "name": "Carnival Corporation",
       "sector": "Consumer Discretionary",
       "market_cap_b": 39.53
@@ -950,7 +954,7 @@
       "date": "2026-12-03",
       "close": 306.2,
       "change_pct": -0.29,
-      "volume": 2075951,
+      "volume": 2077700,
       "name": "Cadence Design Systems",
       "sector": "Information Technology",
       "market_cap_b": 84.01
@@ -961,7 +965,7 @@
       "date": "2026-12-03",
       "close": 181.21,
       "change_pct": 4.56,
-      "volume": 1483783,
+      "volume": 1483800,
       "name": "CDW Corporation",
       "sector": "Information Technology",
       "market_cap_b": 22.62
@@ -972,7 +976,7 @@
       "date": "2026-12-03",
       "close": 263.5,
       "change_pct": 0.9,
-      "volume": 2253870,
+      "volume": 2279800,
       "name": "Constellation Energy",
       "sector": "Utilities",
       "market_cap_b": 92.65
@@ -983,7 +987,7 @@
       "date": "2026-12-03",
       "close": 120.24,
       "change_pct": -0.92,
-      "volume": 1666053,
+      "volume": 1738700,
       "name": "CF Industries",
       "sector": "Materials",
       "market_cap_b": 17.59
@@ -994,7 +998,7 @@
       "date": "2026-12-03",
       "close": 59.99,
       "change_pct": -2.26,
-      "volume": 5064546,
+      "volume": 5069100,
       "name": "Citizens Financial Group",
       "sector": "Financials",
       "market_cap_b": 25.15
@@ -1005,7 +1009,7 @@
       "date": "2026-12-03",
       "close": 113.48,
       "change_pct": 0.54,
-      "volume": 2475827,
+      "volume": 2550100,
       "name": "Church & Dwight",
       "sector": "Consumer Staples",
       "market_cap_b": 26.78
@@ -1016,7 +1020,7 @@
       "date": "2026-12-03",
       "close": 147.75,
       "change_pct": 2.43,
-      "volume": 2410565,
+      "volume": 2411100,
       "name": "C.H. Robinson",
       "sector": "Industrials",
       "market_cap_b": 17.13
@@ -1027,7 +1031,7 @@
       "date": "2026-12-03",
       "close": 150.97,
       "change_pct": -0.87,
-      "volume": 1572894,
+      "volume": 1572900,
       "name": "Charter Communications",
       "sector": "Communication Services",
       "market_cap_b": 17.28
@@ -1037,8 +1041,8 @@
       "status": "ok",
       "date": "2026-12-03",
       "close": 269.22,
-      "change_pct": -0.14,
-      "volume": 1237712,
+      "change_pct": 0.44,
+      "volume": 1580800,
       "name": "Cigna",
       "sector": "Health Care",
       "market_cap_b": 70.94
@@ -1049,7 +1053,7 @@
       "date": "2026-12-03",
       "close": 293.4,
       "change_pct": 0.71,
-      "volume": 2172885,
+      "volume": 2178800,
       "name": "Ciena",
       "sector": "Information Technology",
       "market_cap_b": 41.61
@@ -1060,7 +1064,7 @@
       "date": "2026-12-03",
       "close": 186.57,
       "change_pct": -1.49,
-      "volume": 472629,
+      "volume": 485200,
       "name": "Cincinnati Financial",
       "sector": "Financials",
       "market_cap_b": 28.64
@@ -1071,7 +1075,7 @@
       "date": "2026-12-03",
       "close": 98.46,
       "change_pct": -0.12,
-      "volume": 3795925,
+      "volume": 3820500,
       "name": "Colgate-Palmolive",
       "sector": "Consumer Staples",
       "market_cap_b": 78.27
@@ -1082,7 +1086,7 @@
       "date": "2026-12-03",
       "close": 111.99,
       "change_pct": 1.66,
-      "volume": 2029170,
+      "volume": 2045200,
       "name": "Clorox",
       "sector": "Consumer Staples",
       "market_cap_b": 13.57
@@ -1093,7 +1097,7 @@
       "date": "2026-12-03",
       "close": 24.91,
       "change_pct": -1.5,
-      "volume": 20539768,
+      "volume": 20552400,
       "name": "Comcast",
       "sector": "Communication Services",
       "market_cap_b": 88.46
@@ -1104,7 +1108,7 @@
       "date": "2026-12-03",
       "close": 317.08,
       "change_pct": -2.02,
-      "volume": 1581642,
+      "volume": 1584300,
       "name": "CME Group",
       "sector": "Financials",
       "market_cap_b": 113.49
@@ -1115,7 +1119,7 @@
       "date": "2026-12-03",
       "close": 38.6,
       "change_pct": 1.55,
-      "volume": 9890656,
+      "volume": 9894900,
       "name": "Chipotle Mexican Grill",
       "sector": "Consumer Discretionary",
       "market_cap_b": 48.83
@@ -1126,7 +1130,7 @@
       "date": "2026-12-03",
       "close": 456.51,
       "change_pct": 1.62,
-      "volume": 1138374,
+      "volume": 1226800,
       "name": "Cummins",
       "sector": "Industrials",
       "market_cap_b": 62.54
@@ -1137,7 +1141,7 @@
       "date": "2026-12-03",
       "close": 70.85,
       "change_pct": -0.3,
-      "volume": 2816113,
+      "volume": 2816100,
       "name": "CMS Energy",
       "sector": "Utilities",
       "market_cap_b": 22.22
@@ -1148,7 +1152,7 @@
       "date": "2026-12-03",
       "close": 64.91,
       "change_pct": 0.4,
-      "volume": 3917655,
+      "volume": 3918300,
       "name": "Centene Corporation",
       "sector": "Health Care",
       "market_cap_b": 32.13
@@ -1159,7 +1163,7 @@
       "date": "2026-12-03",
       "close": 41.79,
       "change_pct": 0.87,
-      "volume": 5996638,
+      "volume": 5996900,
       "name": "CenterPoint Energy",
       "sector": "Utilities",
       "market_cap_b": 27.7
@@ -1170,7 +1174,7 @@
       "date": "2026-12-03",
       "close": 179.46,
       "change_pct": -1.87,
-      "volume": 3510677,
+      "volume": 3514600,
       "name": "Capital One",
       "sector": "Financials",
       "market_cap_b": 107.95
@@ -1181,7 +1185,7 @@
       "date": "2026-12-03",
       "close": 270.04,
       "change_pct": 3.61,
-      "volume": 5788873,
+      "volume": 6076500,
       "name": "Coherent Corp.",
       "sector": "Information Technology",
       "market_cap_b": 53.19
@@ -1192,7 +1196,7 @@
       "date": "2026-12-03",
       "close": 97.38,
       "change_pct": -9.92,
-      "volume": 24543856,
+      "volume": 25007100,
       "name": "Coinbase",
       "sector": "Financials",
       "market_cap_b": 25.78
@@ -1203,7 +1207,7 @@
       "date": "2026-12-03",
       "close": 57.78,
       "change_pct": -2.96,
-      "volume": 5975327,
+      "volume": 6007400,
       "name": "Cooper Companies (The)",
       "sector": "Health Care",
       "market_cap_b": 10.99
@@ -1214,7 +1218,7 @@
       "date": "2026-12-03",
       "close": 137.51,
       "change_pct": -2.25,
-      "volume": 5411401,
+      "volume": 5483600,
       "name": "ConocoPhillips",
       "sector": "Energy",
       "market_cap_b": 162.58
@@ -1225,7 +1229,7 @@
       "date": "2026-12-03",
       "close": 352.2,
       "change_pct": 0.95,
-      "volume": 934736,
+      "volume": 934700,
       "name": "Cencora",
       "sector": "Health Care",
       "market_cap_b": 67.05
@@ -1236,7 +1240,7 @@
       "date": "2026-12-03",
       "close": 1095.26,
       "change_pct": 0.46,
-      "volume": 1962423,
+      "volume": 2010600,
       "name": "Costco",
       "sector": "Consumer Staples",
       "market_cap_b": 485.34
@@ -1247,7 +1251,7 @@
       "date": "2026-12-03",
       "close": 463.55,
       "change_pct": 0.13,
-      "volume": 472078,
+      "volume": 472100,
       "name": "Corpay",
       "sector": "Financials",
       "market_cap_b": 29.65
@@ -1258,7 +1262,7 @@
       "date": "2026-12-03",
       "close": 27.77,
       "change_pct": -6.37,
-      "volume": 14962485,
+      "volume": 14992700,
       "name": "Copart",
       "sector": "Industrials",
       "market_cap_b": 25.73
@@ -1269,7 +1273,7 @@
       "date": "2026-12-03",
       "close": 98.3,
       "change_pct": -0.2,
-      "volume": 1327198,
+      "volume": 1327200,
       "name": "Camden Property Trust",
       "sector": "Real Estate",
       "market_cap_b": 9.84
@@ -1280,7 +1284,7 @@
       "date": "2026-12-03",
       "close": 96.44,
       "change_pct": 2.75,
-      "volume": 4396986,
+      "volume": 4403900,
       "name": "CRH plc",
       "sector": "Materials",
       "market_cap_b": 64.15
@@ -1291,7 +1295,7 @@
       "date": "2026-12-03",
       "close": 359.54,
       "change_pct": -0.83,
-      "volume": 781274,
+      "volume": 781400,
       "name": "Charles River Laboratories",
       "sector": "Health Care",
       "market_cap_b": 17.23
@@ -1302,7 +1306,7 @@
       "date": "2026-12-03",
       "close": 182.88,
       "change_pct": -4.93,
-      "volume": 24867192,
+      "volume": 25199600,
       "name": "Salesforce",
       "sector": "Information Technology",
       "market_cap_b": 150.51
@@ -1313,7 +1317,7 @@
       "date": "2026-12-03",
       "close": 271.62,
       "change_pct": 13.53,
-      "volume": 22107290,
+      "volume": 23004000,
       "name": "CrowdStrike",
       "sector": "Information Technology",
       "market_cap_b": 279.93
@@ -1324,7 +1328,7 @@
       "date": "2026-12-03",
       "close": 109.06,
       "change_pct": 7.51,
-      "volume": 32244474,
+      "volume": 34209200,
       "name": "Cisco",
       "sector": "Information Technology",
       "market_cap_b": 429.96
@@ -1335,7 +1339,7 @@
       "date": "2026-12-03",
       "close": 32.56,
       "change_pct": 0.03,
-      "volume": 5816430,
+      "volume": 5817200,
       "name": "CoStar Group",
       "sector": "Real Estate",
       "market_cap_b": 13.1
@@ -1346,7 +1350,7 @@
       "date": "2026-12-03",
       "close": 52.68,
       "change_pct": 0.19,
-      "volume": 9197893,
+      "volume": 9736100,
       "name": "CSX Corporation",
       "sector": "Industrials",
       "market_cap_b": 97.11
@@ -1357,7 +1361,7 @@
       "date": "2026-12-03",
       "close": 218.39,
       "change_pct": -2.35,
-      "volume": 3687744,
+      "volume": 3688100,
       "name": "Cintas",
       "sector": "Industrials",
       "market_cap_b": 86.72
@@ -1368,7 +1372,7 @@
       "date": "2026-12-03",
       "close": 64.7,
       "change_pct": 1.28,
-      "volume": 3674978,
+      "volume": 3675400,
       "name": "Cognizant",
       "sector": "Information Technology",
       "market_cap_b": 28.92
@@ -1379,7 +1383,7 @@
       "date": "2026-12-03",
       "close": 71.04,
       "change_pct": -2.22,
-      "volume": 4831086,
+      "volume": 5817000,
       "name": "Carvana",
       "sector": "Consumer Discretionary",
       "market_cap_b": 51.34
@@ -1390,7 +1394,7 @@
       "date": "2026-12-03",
       "close": 85.31,
       "change_pct": 1.32,
-      "volume": 10023986,
+      "volume": 12166400,
       "name": "CVS Health",
       "sector": "Health Care",
       "market_cap_b": 109.15
@@ -1401,7 +1405,7 @@
       "date": "2026-12-03",
       "close": 212.33,
       "change_pct": -1.55,
-      "volume": 4978959,
+      "volume": 5158100,
       "name": "Chevron Corporation",
       "sector": "Energy",
       "market_cap_b": 414.31
@@ -1412,7 +1416,7 @@
       "date": "2026-12-03",
       "close": 69.83,
       "change_pct": -0.16,
-      "volume": 5003271,
+      "volume": 5003500,
       "name": "Dominion Energy",
       "sector": "Utilities",
       "market_cap_b": 61.42
@@ -1423,7 +1427,7 @@
       "date": "2026-12-03",
       "close": 84.0,
       "change_pct": 1.56,
-      "volume": 3957030,
+      "volume": 3965200,
       "name": "Delta Air Lines",
       "sector": "Industrials",
       "market_cap_b": 55.26
@@ -1434,7 +1438,7 @@
       "date": "2026-12-03",
       "close": 174.53,
       "change_pct": -0.66,
-      "volume": 2600606,
+      "volume": 3147400,
       "name": "DoorDash",
       "sector": "Consumer Discretionary",
       "market_cap_b": 76.09
@@ -1445,7 +1449,7 @@
       "date": "2026-12-03",
       "close": 160.27,
       "change_pct": 2.21,
-      "volume": 858894,
+      "volume": 1173900,
       "name": "DuPont",
       "sector": "Industrials",
       "market_cap_b": 21.24
@@ -1456,7 +1460,7 @@
       "date": "2026-12-03",
       "close": 190.53,
       "change_pct": 1.35,
-      "volume": 7470730,
+      "volume": 7664500,
       "name": "Datadog",
       "sector": "Information Technology",
       "market_cap_b": 68.79
@@ -1467,7 +1471,7 @@
       "date": "2026-12-03",
       "close": 665.79,
       "change_pct": 3.14,
-      "volume": 1043305,
+      "volume": 1043400,
       "name": "Deere & Company",
       "sector": "Industrials",
       "market_cap_b": 179.51
@@ -1478,7 +1482,7 @@
       "date": "2026-12-03",
       "close": 80.98,
       "change_pct": -0.58,
-      "volume": 3739624,
+      "volume": 3874400,
       "name": "Deckers Brands",
       "sector": "Consumer Discretionary",
       "market_cap_b": 10.81
@@ -1489,7 +1493,7 @@
       "date": "2026-12-03",
       "close": 376.18,
       "change_pct": 5.33,
-      "volume": 7262401,
+      "volume": 7324300,
       "name": "Dell Technologies",
       "sector": "Information Technology",
       "market_cap_b": 239.18
@@ -1500,7 +1504,7 @@
       "date": "2026-12-03",
       "close": 134.02,
       "change_pct": 0.53,
-      "volume": 5274854,
+      "volume": 5312600,
       "name": "Dollar General",
       "sector": "Consumer Staples",
       "market_cap_b": 29.57
@@ -1511,7 +1515,7 @@
       "date": "2026-12-03",
       "close": 264.55,
       "change_pct": -1.81,
-      "volume": 1438525,
+      "volume": 1438500,
       "name": "Quest Diagnostics",
       "sector": "Health Care",
       "market_cap_b": 29.11
@@ -1522,7 +1526,7 @@
       "date": "2026-12-03",
       "close": 147.1,
       "change_pct": -0.43,
-      "volume": 1587587,
+      "volume": 1602800,
       "name": "D. R. Horton",
       "sector": "Consumer Discretionary",
       "market_cap_b": 39.36
@@ -1533,7 +1537,7 @@
       "date": "2026-12-03",
       "close": 228.38,
       "change_pct": -0.13,
-      "volume": 1670174,
+      "volume": 1671200,
       "name": "Danaher Corporation",
       "sector": "Health Care",
       "market_cap_b": 160.67
@@ -1544,7 +1548,7 @@
       "date": "2026-12-03",
       "close": 129.95,
       "change_pct": -1.07,
-      "volume": 11782242,
+      "volume": 12281600,
       "name": "Walt Disney Company (The)",
       "sector": "Communication Services",
       "market_cap_b": 221.96
@@ -1555,7 +1559,7 @@
       "date": "2026-12-03",
       "close": 171.25,
       "change_pct": -0.01,
-      "volume": 1457170,
+      "volume": 1459600,
       "name": "Digital Realty",
       "sector": "Real Estate",
       "market_cap_b": 64.79
@@ -1566,7 +1570,7 @@
       "date": "2026-12-03",
       "close": 148.4,
       "change_pct": 0.48,
-      "volume": 1792498,
+      "volume": 1820700,
       "name": "Dollar Tree",
       "sector": "Consumer Staples",
       "market_cap_b": 27.59
@@ -1577,7 +1581,7 @@
       "date": "2026-12-03",
       "close": 20.55,
       "change_pct": 0.2,
-      "volume": 4885644,
+      "volume": 5959800,
       "name": "Healthpeak Properties",
       "sector": "Real Estate",
       "market_cap_b": 14.17
@@ -1588,7 +1592,7 @@
       "date": "2026-12-03",
       "close": 211.75,
       "change_pct": -0.19,
-      "volume": 911471,
+      "volume": 911700,
       "name": "Dover Corporation",
       "sector": "Industrials",
       "market_cap_b": 28.16
@@ -1599,7 +1603,7 @@
       "date": "2026-12-03",
       "close": 29.34,
       "change_pct": 0.55,
-      "volume": 8358325,
+      "volume": 8443600,
       "name": "Dow Inc.",
       "sector": "Materials",
       "market_cap_b": 21.24
@@ -1610,7 +1614,7 @@
       "date": "2026-12-03",
       "close": 356.46,
       "change_pct": 1.48,
-      "volume": 501654,
+      "volume": 545400,
       "name": "Domino's",
       "sector": "Consumer Discretionary",
       "market_cap_b": 11.73
@@ -1621,7 +1625,7 @@
       "date": "2026-12-03",
       "close": 243.98,
       "change_pct": -0.33,
-      "volume": 721548,
+      "volume": 762400,
       "name": "Darden Restaurants",
       "sector": "Consumer Discretionary",
       "market_cap_b": 27.6
@@ -1632,7 +1636,7 @@
       "date": "2026-12-03",
       "close": 138.73,
       "change_pct": -0.42,
-      "volume": 908845,
+      "volume": 911900,
       "name": "DTE Energy",
       "sector": "Utilities",
       "market_cap_b": 28.88
@@ -1643,7 +1647,7 @@
       "date": "2026-12-03",
       "close": 131.35,
       "change_pct": 0.03,
-      "volume": 4446534,
+      "volume": 4543400,
       "name": "Duke Energy",
       "sector": "Utilities",
       "market_cap_b": 102.41
@@ -1654,7 +1658,7 @@
       "date": "2026-12-03",
       "close": 162.8,
       "change_pct": 1.42,
-      "volume": 529725,
+      "volume": 529700,
       "name": "DaVita",
       "sector": "Health Care",
       "market_cap_b": 10.24
@@ -1665,7 +1669,7 @@
       "date": "2026-12-03",
       "close": 43.42,
       "change_pct": -2.99,
-      "volume": 11019858,
+      "volume": 11305200,
       "name": "Devon Energy",
       "sector": "Energy",
       "market_cap_b": 49.49
@@ -1676,7 +1680,7 @@
       "date": "2026-12-03",
       "close": 71.54,
       "change_pct": -15.92,
-      "volume": 17377458,
+      "volume": 17649700,
       "name": "Dexcom",
       "sector": "Health Care",
       "market_cap_b": 26.68
@@ -1694,7 +1698,7 @@
       "date": "2026-12-03",
       "close": 107.39,
       "change_pct": -1.52,
-      "volume": 6402062,
+      "volume": 6403000,
       "name": "eBay Inc.",
       "sector": "Consumer Discretionary",
       "market_cap_b": 47.14
@@ -1705,7 +1709,7 @@
       "date": "2026-12-03",
       "close": 93.53,
       "change_pct": -1.41,
-      "volume": 3808731,
+      "volume": 4343500,
       "name": "EchoStar",
       "sector": "Communication Services",
       "market_cap_b": 27.22
@@ -1716,7 +1720,7 @@
       "date": "2026-12-03",
       "close": 312.3,
       "change_pct": 0.6,
-      "volume": 854714,
+      "volume": 856800,
       "name": "Ecolab",
       "sector": "Materials",
       "market_cap_b": 87.59
@@ -1727,7 +1731,7 @@
       "date": "2026-12-03",
       "close": 120.39,
       "change_pct": 0.85,
-      "volume": 2181206,
+      "volume": 2193800,
       "name": "Consolidated Edison",
       "sector": "Utilities",
       "market_cap_b": 44.69
@@ -1738,7 +1742,7 @@
       "date": "2026-12-03",
       "close": 177.07,
       "change_pct": -2.22,
-      "volume": 1236907,
+      "volume": 1292900,
       "name": "Equifax",
       "sector": "Industrials",
       "market_cap_b": 20.72
@@ -1749,7 +1753,7 @@
       "date": "2026-12-03",
       "close": 417.15,
       "change_pct": -2.38,
-      "volume": 462001,
+      "volume": 462000,
       "name": "Everest Group",
       "sector": "Financials",
       "market_cap_b": 15.45
@@ -1760,7 +1764,7 @@
       "date": "2026-12-03",
       "close": 64.2,
       "change_pct": 1.05,
-      "volume": 2362281,
+      "volume": 2393300,
       "name": "Edison International",
       "sector": "Utilities",
       "market_cap_b": 24.7
@@ -1771,7 +1775,7 @@
       "date": "2026-12-03",
       "close": 116.13,
       "change_pct": -1.35,
-      "volume": 2501106,
+      "volume": 2501400,
       "name": "Estée Lauder Companies (The)",
       "sector": "Consumer Staples",
       "market_cap_b": 42.08
@@ -1782,7 +1786,7 @@
       "date": "2026-12-03",
       "close": 387.47,
       "change_pct": 0.87,
-      "volume": 1254918,
+      "volume": 1256500,
       "name": "Elevance Health",
       "sector": "Health Care",
       "market_cap_b": 83.72
@@ -1793,7 +1797,7 @@
       "date": "2026-12-03",
       "close": 691.78,
       "change_pct": 0.7,
-      "volume": 319334,
+      "volume": 339400,
       "name": "Emcor",
       "sector": "Industrials",
       "market_cap_b": 30.29
@@ -1804,7 +1808,7 @@
       "date": "2026-12-03",
       "close": 169.5,
       "change_pct": 1.01,
-      "volume": 2097645,
+      "volume": 2098500,
       "name": "Emerson Electric",
       "sector": "Industrials",
       "market_cap_b": 92.99
@@ -1815,7 +1819,7 @@
       "date": "2026-12-03",
       "close": 149.75,
       "change_pct": -2.39,
-      "volume": 2795513,
+      "volume": 2937200,
       "name": "EOG Resources",
       "sector": "Energy",
       "market_cap_b": 77.64
@@ -1826,7 +1830,7 @@
       "date": "2026-12-03",
       "close": 1016.84,
       "change_pct": 0.66,
-      "volume": 600743,
+      "volume": 726500,
       "name": "Equinix",
       "sector": "Real Estate",
       "market_cap_b": 100.66
@@ -1837,7 +1841,7 @@
       "date": "2026-12-03",
       "close": 51.39,
       "change_pct": -2.69,
-      "volume": 8713147,
+      "volume": 8716800,
       "name": "EQT Corporation",
       "sector": "Energy",
       "market_cap_b": 32.15
@@ -1848,7 +1852,7 @@
       "date": "2026-12-03",
       "close": 275.03,
       "change_pct": -1.03,
-      "volume": 155659,
+      "volume": 155700,
       "name": "Erie Indemnity",
       "sector": "Financials",
       "market_cap_b": 14.38
@@ -1859,7 +1863,7 @@
       "date": "2026-12-03",
       "close": 71.87,
       "change_pct": -0.86,
-      "volume": 2676033,
+      "volume": 2773200,
       "name": "Eversource Energy",
       "sector": "Utilities",
       "market_cap_b": 27.07
@@ -1870,7 +1874,7 @@
       "date": "2026-12-03",
       "close": 274.04,
       "change_pct": 0.47,
-      "volume": 447152,
+      "volume": 448900,
       "name": "Essex Property Trust",
       "sector": "Real Estate",
       "market_cap_b": 17.63
@@ -1881,7 +1885,7 @@
       "date": "2026-12-03",
       "close": 356.01,
       "change_pct": 1.11,
-      "volume": 1926474,
+      "volume": 1988500,
       "name": "Eaton Corporation",
       "sector": "Industrials",
       "market_cap_b": 138.31
@@ -1892,7 +1896,7 @@
       "date": "2026-12-03",
       "close": 110.13,
       "change_pct": 0.42,
-      "volume": 4141501,
+      "volume": 4141500,
       "name": "Entergy",
       "sector": "Utilities",
       "market_cap_b": 52.62
@@ -1903,7 +1907,7 @@
       "date": "2026-12-03",
       "close": 88.26,
       "change_pct": 0.09,
-      "volume": 1549657,
+      "volume": 1549800,
       "name": "Evergy",
       "sector": "Utilities",
       "market_cap_b": 20.7
@@ -1914,7 +1918,7 @@
       "date": "2026-12-03",
       "close": 104.96,
       "change_pct": 0.05,
-      "volume": 3387773,
+      "volume": 3436400,
       "name": "Edwards Lifesciences",
       "sector": "Health Care",
       "market_cap_b": 60.35
@@ -1925,7 +1929,7 @@
       "date": "2026-12-03",
       "close": 46.26,
       "change_pct": 0.3,
-      "volume": 7827319,
+      "volume": 7985000,
       "name": "Exelon",
       "sector": "Utilities",
       "market_cap_b": 47.87
@@ -1936,7 +1940,7 @@
       "date": "2026-12-03",
       "close": 86.09,
       "change_pct": -1.79,
-      "volume": 2206334,
+      "volume": 2206400,
       "name": "Expand Energy",
       "sector": "Energy",
       "market_cap_b": 19.88
@@ -1947,7 +1951,7 @@
       "date": "2026-12-03",
       "close": 207.94,
       "change_pct": 0.26,
-      "volume": 1083490,
+      "volume": 1086400,
       "name": "Expeditors International",
       "sector": "Industrials",
       "market_cap_b": 26.85
@@ -1958,7 +1962,7 @@
       "date": "2026-12-03",
       "close": 252.96,
       "change_pct": -0.58,
-      "volume": 922828,
+      "volume": 924700,
       "name": "Expedia Group",
       "sector": "Consumer Discretionary",
       "market_cap_b": 29.99
@@ -1969,7 +1973,7 @@
       "date": "2026-12-03",
       "close": 160.64,
       "change_pct": 0.83,
-      "volume": 848780,
+      "volume": 1004500,
       "name": "Extra Space Storage",
       "sector": "Real Estate",
       "market_cap_b": 33.53
@@ -1980,7 +1984,7 @@
       "date": "2026-12-03",
       "close": 11.32,
       "change_pct": -1.31,
-      "volume": 66033115,
+      "volume": 66261800,
       "name": "Ford Motor Company",
       "sector": "Consumer Discretionary",
       "market_cap_b": 45.2
@@ -1991,7 +1995,7 @@
       "date": "2026-12-03",
       "close": 181.5,
       "change_pct": -3.34,
-      "volume": 1536179,
+      "volume": 1536300,
       "name": "Diamondback Energy",
       "sector": "Energy",
       "market_cap_b": 50.67
@@ -2002,7 +2006,7 @@
       "date": "2026-12-03",
       "close": 53.61,
       "change_pct": 0.66,
-      "volume": 4503419,
+      "volume": 4504000,
       "name": "Fastenal",
       "sector": "Industrials",
       "market_cap_b": 61.51
@@ -2013,7 +2017,7 @@
       "date": "2026-12-03",
       "close": 53.82,
       "change_pct": 1.38,
-      "volume": 10242986,
+      "volume": 10268900,
       "name": "Freeport-McMoRan",
       "sector": "Materials",
       "market_cap_b": 77.23
@@ -2024,7 +2028,7 @@
       "date": "2026-12-03",
       "close": 324.19,
       "change_pct": -1.61,
-      "volume": 427865,
+      "volume": 428000,
       "name": "FactSet",
       "sector": "Financials",
       "market_cap_b": 11.43
@@ -2035,7 +2039,7 @@
       "date": "2026-12-03",
       "close": 324.91,
       "change_pct": 0.28,
-      "volume": 1179411,
+      "volume": 1204200,
       "name": "FedEx",
       "sector": "Industrials",
       "market_cap_b": 76.09
@@ -2046,7 +2050,7 @@
       "date": "2026-12-03",
       "close": 133.05,
       "change_pct": 1.39,
-      "volume": 948573,
+      "volume": 1003200,
       "name": "FedEx Freight",
       "sector": "Industrials",
       "market_cap_b": 19.89
@@ -2057,7 +2061,7 @@
       "date": "2026-12-03",
       "close": 47.19,
       "change_pct": 0.15,
-      "volume": 4604395,
+      "volume": 4645400,
       "name": "FirstEnergy",
       "sector": "Utilities",
       "market_cap_b": 27.62
@@ -2068,7 +2072,7 @@
       "date": "2026-12-03",
       "close": 62.33,
       "change_pct": -0.62,
-      "volume": 3035133,
+      "volume": 3035200,
       "name": null,
       "sector": null,
       "market_cap_b": 44.75
@@ -2079,7 +2083,7 @@
       "date": "2026-12-03",
       "close": 260.63,
       "change_pct": 0.31,
-      "volume": 800583,
+      "volume": 801200,
       "name": "Ferguson Enterprises",
       "sector": "Industrials",
       "market_cap_b": 50.47
@@ -2090,7 +2094,7 @@
       "date": "2026-12-03",
       "close": 391.9,
       "change_pct": 18.14,
-      "volume": 2847253,
+      "volume": 2852500,
       "name": "F5, Inc.",
       "sector": "Information Technology",
       "market_cap_b": 22.26
@@ -2101,7 +2105,7 @@
       "date": "2026-12-03",
       "close": 663.2,
       "change_pct": -3.12,
-      "volume": 818956,
+      "volume": 820400,
       "name": "Fair Isaac",
       "sector": "Information Technology",
       "market_cap_b": 14.18
@@ -2112,7 +2116,7 @@
       "date": "2026-12-03",
       "close": 26.13,
       "change_pct": -2.9,
-      "volume": 9696236,
+      "volume": 10173300,
       "name": "Fidelity National Information Services",
       "sector": "Financials",
       "market_cap_b": 13.47
@@ -2123,7 +2127,7 @@
       "date": "2026-12-03",
       "close": 55.14,
       "change_pct": -3.6,
-      "volume": 9616809,
+      "volume": 9625200,
       "name": "Fiserv",
       "sector": "Financials",
       "market_cap_b": 29.34
@@ -2134,7 +2138,7 @@
       "date": "2026-12-03",
       "close": 49.77,
       "change_pct": -2.03,
-      "volume": 9626113,
+      "volume": 9628900,
       "name": "Fifth Third Bancorp",
       "sector": "Financials",
       "market_cap_b": 44.97
@@ -2145,7 +2149,7 @@
       "date": "2026-12-03",
       "close": 1250.67,
       "change_pct": 0.58,
-      "volume": 365310,
+      "volume": 365500,
       "name": "Comfort Systems USA",
       "sector": "Industrials",
       "market_cap_b": 43.76
@@ -2156,7 +2160,7 @@
       "date": "2026-12-03",
       "close": 80.14,
       "change_pct": 1.38,
-      "volume": 4393310,
+      "volume": 4399700,
       "name": "Flex Ltd.",
       "sector": "Information Technology",
       "market_cap_b": 29.61
@@ -2167,7 +2171,7 @@
       "date": "2026-12-03",
       "close": 60.14,
       "change_pct": -1.26,
-      "volume": 961392,
+      "volume": 1201400,
       "name": "Fox Corporation (Class B)",
       "sector": "Communication Services",
       "market_cap_b": 25.37
@@ -2178,7 +2182,7 @@
       "date": "2026-12-03",
       "close": 67.13,
       "change_pct": -1.26,
-      "volume": 2822117,
+      "volume": 3766200,
       "name": "Fox Corporation (Class A)",
       "sector": "Communication Services",
       "market_cap_b": 38.12
@@ -2189,7 +2193,7 @@
       "date": "2026-12-03",
       "close": 112.38,
       "change_pct": 0.02,
-      "volume": 769489,
+      "volume": 848300,
       "name": "Federal Realty Investment Trust",
       "sector": "Real Estate",
       "market_cap_b": 9.67
@@ -2200,7 +2204,7 @@
       "date": "2026-12-03",
       "close": 153.22,
       "change_pct": 0.92,
-      "volume": 2028971,
+      "volume": 2073500,
       "name": "First Solar",
       "sector": "Information Technology",
       "market_cap_b": 16.47
@@ -2211,7 +2215,7 @@
       "date": "2026-12-03",
       "close": 164.58,
       "change_pct": 11.32,
-      "volume": 10476032,
+      "volume": 10555400,
       "name": "Fortinet",
       "sector": "Information Technology",
       "market_cap_b": 120.92
@@ -2222,7 +2226,7 @@
       "date": "2026-12-03",
       "close": 68.0,
       "change_pct": 0.1,
-      "volume": 2008606,
+      "volume": 2009000,
       "name": "Fortive",
       "sector": "Industrials",
       "market_cap_b": 20.24
@@ -2233,7 +2237,7 @@
       "date": "2026-12-03",
       "close": 374.17,
       "change_pct": 0.72,
-      "volume": 927710,
+      "volume": 947100,
       "name": "General Dynamics",
       "sector": "Industrials",
       "market_cap_b": 101.11
@@ -2244,7 +2248,7 @@
       "date": "2026-12-03",
       "close": 98.15,
       "change_pct": -4.99,
-      "volume": 1874450,
+      "volume": 1874700,
       "name": "GoDaddy",
       "sector": "Information Technology",
       "market_cap_b": 11.9
@@ -2255,7 +2259,7 @@
       "date": "2026-12-03",
       "close": 339.54,
       "change_pct": 0.41,
-      "volume": 4586912,
+      "volume": 5106000,
       "name": "GE Aerospace",
       "sector": "Industrials",
       "market_cap_b": 350.86
@@ -2266,7 +2270,7 @@
       "date": "2026-12-03",
       "close": 82.72,
       "change_pct": -0.72,
-      "volume": 2529175,
+      "volume": 2530800,
       "name": "GE HealthCare",
       "sector": "Health Care",
       "market_cap_b": 37.4
@@ -2277,7 +2281,7 @@
       "date": "2026-12-03",
       "close": 31.32,
       "change_pct": -0.41,
-      "volume": 8717011,
+      "volume": 8720600,
       "name": "Gen Digital",
       "sector": "Information Technology",
       "market_cap_b": 18.58
@@ -2288,7 +2292,7 @@
       "date": "2026-12-03",
       "close": 841.39,
       "change_pct": 2.7,
-      "volume": 2799402,
+      "volume": 2807900,
       "name": "GE Vernova",
       "sector": "Industrials",
       "market_cap_b": 222.7
@@ -2299,7 +2303,7 @@
       "date": "2026-12-03",
       "close": 171.8,
       "change_pct": -1.38,
-      "volume": 5086232,
+      "volume": 5237400,
       "name": "Gilead Sciences",
       "sector": "Health Care",
       "market_cap_b": 213.09
@@ -2310,7 +2314,7 @@
       "date": "2026-12-03",
       "close": 33.33,
       "change_pct": -1.19,
-      "volume": 9779076,
+      "volume": 9823700,
       "name": "General Mills",
       "sector": "Consumer Staples",
       "market_cap_b": 17.82
@@ -2321,7 +2325,7 @@
       "date": "2026-12-03",
       "close": 154.05,
       "change_pct": 0.8,
-      "volume": 810443,
+      "volume": 810900,
       "name": "Globe Life",
       "sector": "Financials",
       "market_cap_b": 11.62
@@ -2332,7 +2336,7 @@
       "date": "2026-12-03",
       "close": 119.63,
       "change_pct": 3.37,
-      "volume": 6647975,
+      "volume": 7041100,
       "name": "Corning Inc.",
       "sector": "Information Technology",
       "market_cap_b": 103.05
@@ -2343,7 +2347,7 @@
       "date": "2026-12-03",
       "close": 81.58,
       "change_pct": -0.34,
-      "volume": 4886532,
+      "volume": 4914200,
       "name": "General Motors",
       "sector": "Consumer Discretionary",
       "market_cap_b": 68.82
@@ -2354,7 +2358,7 @@
       "date": "2026-12-03",
       "close": 234.77,
       "change_pct": 2.1,
-      "volume": 598362,
+      "volume": 598800,
       "name": "Generac",
       "sector": "Industrials",
       "market_cap_b": 13.85
@@ -2365,7 +2369,7 @@
       "date": "2026-12-03",
       "close": 287.74,
       "change_pct": -0.26,
-      "volume": 14437887,
+      "volume": 14569900,
       "name": "Alphabet Inc. (Class C)",
       "sector": "Communication Services",
       "market_cap_b": 3537.48
@@ -2376,7 +2380,7 @@
       "date": "2026-12-03",
       "close": 291.71,
       "change_pct": 0.03,
-      "volume": 27411213,
+      "volume": 27683700,
       "name": "Alphabet Inc. (Class A)",
       "sector": "Communication Services",
       "market_cap_b": 3586.28
@@ -2387,7 +2391,7 @@
       "date": "2026-12-03",
       "close": 122.84,
       "change_pct": 0.69,
-      "volume": 1406442,
+      "volume": 1406600,
       "name": "Genuine Parts Company",
       "sector": "Consumer Discretionary",
       "market_cap_b": 16.94
@@ -2398,7 +2402,7 @@
       "date": "2026-12-03",
       "close": 95.59,
       "change_pct": 0.26,
-      "volume": 1949028,
+      "volume": 1949000,
       "name": "Global Payments",
       "sector": "Financials",
       "market_cap_b": 25.3
@@ -2409,7 +2413,7 @@
       "date": "2026-12-03",
       "close": 289.22,
       "change_pct": 1.0,
-      "volume": 607796,
+      "volume": 607800,
       "name": "Garmin",
       "sector": "Consumer Discretionary",
       "market_cap_b": 55.73
@@ -2420,7 +2424,7 @@
       "date": "2026-12-03",
       "close": 842.57,
       "change_pct": -0.52,
-      "volume": 1659516,
+      "volume": 1785500,
       "name": "Goldman Sachs",
       "sector": "Financials",
       "market_cap_b": 243.03
@@ -2431,7 +2435,7 @@
       "date": "2026-12-03",
       "close": 1448.99,
       "change_pct": 0.27,
-      "volume": 147813,
+      "volume": 147800,
       "name": "W. W. Grainger",
       "sector": "Industrials",
       "market_cap_b": 67.83
@@ -2442,7 +2446,7 @@
       "date": "2026-12-03",
       "close": 31.57,
       "change_pct": -2.14,
-      "volume": 7026897,
+      "volume": 7114900,
       "name": "Halliburton",
       "sector": "Energy",
       "market_cap_b": 26.11
@@ -2453,7 +2457,7 @@
       "date": "2026-12-03",
       "close": 111.86,
       "change_pct": -1.01,
-      "volume": 1604124,
+      "volume": 1614700,
       "name": "Hasbro",
       "sector": "Consumer Discretionary",
       "market_cap_b": 15.65
@@ -2464,7 +2468,7 @@
       "date": "2026-12-03",
       "close": 14.34,
       "change_pct": -2.25,
-      "volume": 20808519,
+      "volume": 20808900,
       "name": "Huntington Bancshares",
       "sector": "Financials",
       "market_cap_b": 28.9
@@ -2475,7 +2479,7 @@
       "date": "2026-12-03",
       "close": 461.93,
       "change_pct": 1.1,
-      "volume": 1002406,
+      "volume": 1002500,
       "name": "HCA Healthcare",
       "sector": "Health Care",
       "market_cap_b": 96.49
@@ -2485,8 +2489,8 @@
       "status": "ok",
       "date": "2026-12-03",
       "close": 354.87,
-      "change_pct": -0.41,
-      "volume": 2812482,
+      "change_pct": 0.25,
+      "volume": 3184300,
       "name": "Home Depot (The)",
       "sector": "Consumer Discretionary",
       "market_cap_b": 354.11
@@ -2497,7 +2501,7 @@
       "date": "2026-12-03",
       "close": 134.15,
       "change_pct": -1.81,
-      "volume": 1652160,
+      "volume": 1675800,
       "name": "Hartford (The)",
       "sector": "Financials",
       "market_cap_b": 35.87
@@ -2508,7 +2512,7 @@
       "date": "2026-12-03",
       "close": 311.08,
       "change_pct": 1.49,
-      "volume": 336120,
+      "volume": 336200,
       "name": "Huntington Ingalls Industries",
       "sector": "Industrials",
       "market_cap_b": 12.26
@@ -2519,7 +2523,7 @@
       "date": "2026-12-03",
       "close": 368.93,
       "change_pct": -1.25,
-      "volume": 1630548,
+      "volume": 1855100,
       "name": "Hilton Worldwide",
       "sector": "Consumer Discretionary",
       "market_cap_b": 82.09
@@ -2530,7 +2534,7 @@
       "date": "2026-12-03",
       "close": 237.32,
       "change_pct": 0.44,
-      "volume": 2836821,
+      "volume": 3163600,
       "name": "Honeywell Technologies",
       "sector": "Industrials",
       "market_cap_b": 75.32
@@ -2541,7 +2545,7 @@
       "date": "2026-12-03",
       "close": 172.26,
       "change_pct": 3.27,
-      "volume": 2417275,
+      "volume": 2536700,
       "name": "Honeywell Aerospace",
       "sector": "Industrials",
       "market_cap_b": 54.61
@@ -2552,7 +2556,7 @@
       "date": "2026-12-03",
       "close": 73.2,
       "change_pct": -2.94,
-      "volume": 31326319,
+      "volume": 31570100,
       "name": "Robinhood Markets",
       "sector": "Financials",
       "market_cap_b": 65.92
@@ -2563,7 +2567,7 @@
       "date": "2026-12-03",
       "close": 48.01,
       "change_pct": 4.08,
-      "volume": 18611179,
+      "volume": 19021800,
       "name": "Hewlett Packard Enterprise",
       "sector": "Information Technology",
       "market_cap_b": 63.18
@@ -2574,7 +2578,7 @@
       "date": "2026-12-03",
       "close": 31.54,
       "change_pct": -0.76,
-      "volume": 13757451,
+      "volume": 13762300,
       "name": "HP Inc.",
       "sector": "Information Technology",
       "market_cap_b": 28.44
@@ -2585,7 +2589,7 @@
       "date": "2026-12-03",
       "close": 19.51,
       "change_pct": -11.6,
-      "volume": 22416102,
+      "volume": 22480200,
       "name": "Hormel Foods",
       "sector": "Consumer Staples",
       "market_cap_b": 10.74
@@ -2596,7 +2600,7 @@
       "date": "2026-12-03",
       "close": 83.95,
       "change_pct": 0.01,
-      "volume": 1330295,
+      "volume": 1330400,
       "name": "Henry Schein",
       "sector": "Health Care",
       "market_cap_b": 9.28
@@ -2606,8 +2610,8 @@
       "status": "ok",
       "date": "2026-12-03",
       "close": 25.66,
-      "change_pct": 0.25,
-      "volume": 7323019,
+      "change_pct": 0.27,
+      "volume": 7866600,
       "name": "Host Hotels & Resorts",
       "sector": "Real Estate",
       "market_cap_b": 17.58
@@ -2618,7 +2622,7 @@
       "date": "2026-12-03",
       "close": 176.96,
       "change_pct": -0.56,
-      "volume": 3764705,
+      "volume": 3773100,
       "name": "Hershey Company (The)",
       "sector": "Consumer Staples",
       "market_cap_b": 35.57
@@ -2640,7 +2644,7 @@
       "date": "2026-12-03",
       "close": 431.75,
       "change_pct": -0.11,
-      "volume": 1560287,
+      "volume": 1662500,
       "name": "Humana",
       "sector": "Health Care",
       "market_cap_b": 51.85
@@ -2651,7 +2655,7 @@
       "date": "2026-12-03",
       "close": 231.35,
       "change_pct": 1.5,
-      "volume": 2038292,
+      "volume": 2063100,
       "name": "Howmet Aerospace",
       "sector": "Industrials",
       "market_cap_b": 92.0
@@ -2662,7 +2666,7 @@
       "date": "2026-12-03",
       "close": 77.15,
       "change_pct": 0.7,
-      "volume": 3796171,
+      "volume": 3800600,
       "name": "Interactive Brokers",
       "sector": "Financials",
       "market_cap_b": 34.96
@@ -2673,7 +2677,7 @@
       "date": "2026-12-03",
       "close": 274.67,
       "change_pct": 8.71,
-      "volume": 13397028,
+      "volume": 13605300,
       "name": "IBM",
       "sector": "Information Technology",
       "market_cap_b": 259.6
@@ -2684,7 +2688,7 @@
       "date": "2026-12-03",
       "close": 176.66,
       "change_pct": -1.78,
-      "volume": 3560173,
+      "volume": 3560200,
       "name": "Intercontinental Exchange",
       "sector": "Financials",
       "market_cap_b": 98.73
@@ -2693,9 +2697,9 @@
       "ticker": "IDXX",
       "status": "ok",
       "date": "2026-12-03",
-      "close": 712.04,
+      "close": 712.05,
       "change_pct": -1.23,
-      "volume": 500549,
+      "volume": 501200,
       "name": "Idexx Laboratories",
       "sector": "Health Care",
       "market_cap_b": 56.1
@@ -2706,7 +2710,7 @@
       "date": "2026-12-03",
       "close": 238.72,
       "change_pct": 0.41,
-      "volume": 615990,
+      "volume": 616000,
       "name": "IDEX Corporation",
       "sector": "Industrials",
       "market_cap_b": 17.53
@@ -2717,7 +2721,7 @@
       "date": "2026-12-03",
       "close": 84.87,
       "change_pct": 0.92,
-      "volume": 1279179,
+      "volume": 1294200,
       "name": "International Flavors & Fragrances",
       "sector": "Materials",
       "market_cap_b": 21.25
@@ -2728,7 +2732,7 @@
       "date": "2026-12-03",
       "close": 217.69,
       "change_pct": 1.0,
-      "volume": 1636663,
+      "volume": 1640600,
       "name": "Illumina, Inc.",
       "sector": "Health Care",
       "market_cap_b": 32.91
@@ -2739,7 +2743,7 @@
       "date": "2026-12-03",
       "close": 117.36,
       "change_pct": 0.82,
-      "volume": 1721012,
+      "volume": 1738800,
       "name": "Incyte",
       "sector": "Health Care",
       "market_cap_b": 23.92
@@ -2750,7 +2754,7 @@
       "date": "2026-12-03",
       "close": 170.5,
       "change_pct": -0.06,
-      "volume": 11343712,
+      "volume": 11848600,
       "name": null,
       "sector": null,
       "market_cap_b": 37.47
@@ -2761,7 +2765,7 @@
       "date": "2026-12-03",
       "close": 63.06,
       "change_pct": 4.23,
-      "volume": 99854748,
+      "volume": 100819300,
       "name": "Intel",
       "sector": "Information Technology",
       "market_cap_b": 335.16
@@ -2772,7 +2776,7 @@
       "date": "2026-12-03",
       "close": 272.51,
       "change_pct": -1.45,
-      "volume": 3513088,
+      "volume": 3557900,
       "name": "Intuit",
       "sector": "Information Technology",
       "market_cap_b": 71.8
@@ -2783,7 +2787,7 @@
       "date": "2026-12-03",
       "close": 27.55,
       "change_pct": -1.47,
-      "volume": 5160593,
+      "volume": 5160800,
       "name": "Invitation Homes",
       "sector": "Real Estate",
       "market_cap_b": 15.87
@@ -2794,7 +2798,7 @@
       "date": "2026-12-03",
       "close": 32.17,
       "change_pct": 2.78,
-      "volume": 7568440,
+      "volume": 7568700,
       "name": "International Paper",
       "sector": "Materials",
       "market_cap_b": 17.04
@@ -2805,7 +2809,7 @@
       "date": "2026-12-03",
       "close": 260.73,
       "change_pct": -0.16,
-      "volume": 1275953,
+      "volume": 1321700,
       "name": "IQVIA",
       "sector": "Health Care",
       "market_cap_b": 42.97
@@ -2816,7 +2820,7 @@
       "date": "2026-12-03",
       "close": 88.47,
       "change_pct": 0.44,
-      "volume": 3833727,
+      "volume": 3833800,
       "name": "Ingersoll Rand",
       "sector": "Industrials",
       "market_cap_b": 33.97
@@ -2827,7 +2831,7 @@
       "date": "2026-12-03",
       "close": 106.81,
       "change_pct": -0.41,
-      "volume": 1514868,
+      "volume": 1770700,
       "name": "Iron Mountain",
       "sector": "Real Estate",
       "market_cap_b": 31.81
@@ -2838,7 +2842,7 @@
       "date": "2026-12-03",
       "close": 419.0,
       "change_pct": -0.35,
-      "volume": 1556766,
+      "volume": 1559600,
       "name": "Intuitive Surgical",
       "sector": "Health Care",
       "market_cap_b": 145.24
@@ -2849,7 +2853,7 @@
       "date": "2026-12-03",
       "close": 185.0,
       "change_pct": 0.87,
-      "volume": 819080,
+      "volume": 819200,
       "name": "Gartner",
       "sector": "Information Technology",
       "market_cap_b": 11.67
@@ -2860,7 +2864,7 @@
       "date": "2026-12-03",
       "close": 285.65,
       "change_pct": 0.4,
-      "volume": 1022888,
+      "volume": 1045600,
       "name": "Illinois Tool Works",
       "sector": "Industrials",
       "market_cap_b": 81.18
@@ -2871,7 +2875,7 @@
       "date": "2026-12-03",
       "close": 29.36,
       "change_pct": 0.07,
-      "volume": 4543649,
+      "volume": 5306200,
       "name": "Invesco",
       "sector": "Financials",
       "market_cap_b": 12.9
@@ -2881,8 +2885,8 @@
       "status": "ok",
       "date": "2026-12-03",
       "close": 154.18,
-      "change_pct": 1.49,
-      "volume": 721668,
+      "change_pct": 1.74,
+      "volume": 737500,
       "name": "Jacobs Solutions",
       "sector": "Industrials",
       "market_cap_b": 17.91
@@ -2893,7 +2897,7 @@
       "date": "2026-12-03",
       "close": 238.93,
       "change_pct": 0.6,
-      "volume": 1006964,
+      "volume": 1009800,
       "name": "J.B. Hunt",
       "sector": "Industrials",
       "market_cap_b": 22.27
@@ -2904,7 +2908,7 @@
       "date": "2026-12-03",
       "close": 257.75,
       "change_pct": 0.66,
-      "volume": 734265,
+      "volume": 736400,
       "name": "Jabil",
       "sector": "Information Technology",
       "market_cap_b": 26.54
@@ -2915,7 +2919,7 @@
       "date": "2026-12-03",
       "close": 147.64,
       "change_pct": 2.72,
-      "volume": 3607572,
+      "volume": 3609900,
       "name": "Johnson Controls",
       "sector": "Industrials",
       "market_cap_b": 88.61
@@ -2926,7 +2930,7 @@
       "date": "2026-12-03",
       "close": 172.65,
       "change_pct": -4.47,
-      "volume": 1049299,
+      "volume": 1075300,
       "name": "Jack Henry & Associates",
       "sector": "Financials",
       "market_cap_b": 12.02
@@ -2937,7 +2941,7 @@
       "date": "2026-12-03",
       "close": 264.38,
       "change_pct": -1.18,
-      "volume": 5730197,
+      "volume": 5773200,
       "name": "Johnson & Johnson",
       "sector": "Health Care",
       "market_cap_b": 636.44
@@ -2948,7 +2952,7 @@
       "date": "2026-12-03",
       "close": 320.91,
       "change_pct": -1.29,
-      "volume": 5722812,
+      "volume": 6145900,
       "name": "JPMorgan Chase",
       "sector": "Financials",
       "market_cap_b": 852.21
@@ -2959,7 +2963,7 @@
       "date": "2026-12-03",
       "close": 34.99,
       "change_pct": -0.37,
-      "volume": 19620130,
+      "volume": 20694000,
       "name": "Keurig Dr Pepper",
       "sector": "Consumer Staples",
       "market_cap_b": 49.95
@@ -2970,7 +2974,7 @@
       "date": "2026-12-03",
       "close": 19.47,
       "change_pct": -2.45,
-      "volume": 17639766,
+      "volume": 18288000,
       "name": "KeyCorp",
       "sector": "Financials",
       "market_cap_b": 20.56
@@ -2981,7 +2985,7 @@
       "date": "2026-12-03",
       "close": 303.03,
       "change_pct": 1.39,
-      "volume": 1228335,
+      "volume": 1242500,
       "name": "Keysight Technologies",
       "sector": "Information Technology",
       "market_cap_b": 51.48
@@ -2992,7 +2996,7 @@
       "date": "2026-12-03",
       "close": 25.45,
       "change_pct": -0.39,
-      "volume": 17518242,
+      "volume": 17958200,
       "name": "Kraft Heinz",
       "sector": "Consumer Staples",
       "market_cap_b": 30.13
@@ -3003,7 +3007,7 @@
       "date": "2026-12-03",
       "close": 25.4,
       "change_pct": 0.08,
-      "volume": 6235979,
+      "volume": 6254300,
       "name": "Kimco Realty",
       "sector": "Real Estate",
       "market_cap_b": 16.88
@@ -3014,7 +3018,7 @@
       "date": "2026-12-03",
       "close": 96.76,
       "change_pct": 0.62,
-      "volume": 3347940,
+      "volume": 4856000,
       "name": "KKR & Co.",
       "sector": "Financials",
       "market_cap_b": 86.32
@@ -3025,7 +3029,7 @@
       "date": "2026-12-03",
       "close": 154.29,
       "change_pct": 4.99,
-      "volume": 8466092,
+      "volume": 8612200,
       "name": "KLA Corporation",
       "sector": "Information Technology",
       "market_cap_b": 201.03
@@ -3036,7 +3040,7 @@
       "date": "2026-12-03",
       "close": 109.56,
       "change_pct": 0.27,
-      "volume": 4382018,
+      "volume": 4385200,
       "name": "Kimberly-Clark",
       "sector": "Consumer Staples",
       "market_cap_b": 67.23
@@ -3047,7 +3051,7 @@
       "date": "2026-12-03",
       "close": 33.11,
       "change_pct": -1.16,
-      "volume": 11887314,
+      "volume": 13106200,
       "name": "Kinder Morgan",
       "sector": "Energy",
       "market_cap_b": 73.76
@@ -3058,7 +3062,7 @@
       "date": "2026-12-03",
       "close": 94.85,
       "change_pct": 0.29,
-      "volume": 14284289,
+      "volume": 14525700,
       "name": "Coca-Cola Company (The)",
       "sector": "Consumer Staples",
       "market_cap_b": 408.04
@@ -3069,7 +3073,7 @@
       "date": "2026-12-03",
       "close": 67.75,
       "change_pct": 1.21,
-      "volume": 10950227,
+      "volume": 10956700,
       "name": "Kroger",
       "sector": "Consumer Staples",
       "market_cap_b": 40.01
@@ -3080,7 +3084,7 @@
       "date": "2026-12-03",
       "close": 108.13,
       "change_pct": -0.99,
-      "volume": 1090622,
+      "volume": 1090600,
       "name": "Loews Corporation",
       "sector": "Financials",
       "market_cap_b": 21.87
@@ -3091,7 +3095,7 @@
       "date": "2026-12-03",
       "close": 140.83,
       "change_pct": 6.71,
-      "volume": 1221393,
+      "volume": 1232900,
       "name": "Leidos",
       "sector": "Industrials",
       "market_cap_b": 17.18
@@ -3102,7 +3106,7 @@
       "date": "2026-12-03",
       "close": 78.92,
       "change_pct": -0.74,
-      "volume": 3360660,
+      "volume": 3379500,
       "name": "Lennar",
       "sector": "Consumer Discretionary",
       "market_cap_b": 18.78
@@ -3113,7 +3117,7 @@
       "date": "2026-12-03",
       "close": 376.57,
       "change_pct": -1.17,
-      "volume": 577251,
+      "volume": 586200,
       "name": "Labcorp",
       "sector": "Health Care",
       "market_cap_b": 30.58
@@ -3124,7 +3128,7 @@
       "date": "2026-12-03",
       "close": 269.82,
       "change_pct": 1.26,
-      "volume": 921531,
+      "volume": 921600,
       "name": "L3Harris",
       "sector": "Industrials",
       "market_cap_b": 50.24
@@ -3135,7 +3139,7 @@
       "date": "2026-12-03",
       "close": 363.15,
       "change_pct": 2.51,
-      "volume": 893641,
+      "volume": 920800,
       "name": "Lennox International",
       "sector": "Industrials",
       "market_cap_b": 12.42
@@ -3145,8 +3149,8 @@
       "status": "ok",
       "date": "2026-12-03",
       "close": 528.14,
-      "change_pct": 0.95,
-      "volume": 1675606,
+      "change_pct": 1.26,
+      "volume": 1915100,
       "name": "Linde plc",
       "sector": "Materials",
       "market_cap_b": 242.46
@@ -3157,7 +3161,7 @@
       "date": "2026-12-03",
       "close": 612.64,
       "change_pct": 4.31,
-      "volume": 4026765,
+      "volume": 4128200,
       "name": "Lumentum",
       "sector": "Information Technology",
       "market_cap_b": 55.56
@@ -3168,7 +3172,7 @@
       "date": "2026-12-03",
       "close": 1390.95,
       "change_pct": -1.39,
-      "volume": 2535577,
+      "volume": 2649500,
       "name": "Lilly (Eli)",
       "sector": "Health Care",
       "market_cap_b": 1238.98
@@ -3179,7 +3183,7 @@
       "date": "2026-12-03",
       "close": 618.28,
       "change_pct": 1.92,
-      "volume": 1311207,
+      "volume": 1425600,
       "name": "Lockheed Martin",
       "sector": "Industrials",
       "market_cap_b": 142.83
@@ -3190,7 +3194,7 @@
       "date": "2026-12-03",
       "close": 73.86,
       "change_pct": 0.68,
-      "volume": 2151974,
+      "volume": 2405000,
       "name": "Alliant Energy",
       "sector": "Utilities",
       "market_cap_b": 19.16
@@ -3201,7 +3205,7 @@
       "date": "2026-12-03",
       "close": 238.08,
       "change_pct": 0.68,
-      "volume": 2238086,
+      "volume": 2238500,
       "name": "Lowe's",
       "sector": "Consumer Discretionary",
       "market_cap_b": 133.57
@@ -3212,7 +3216,7 @@
       "date": "2026-12-03",
       "close": 210.94,
       "change_pct": 5.94,
-      "volume": 11021711,
+      "volume": 11731500,
       "name": "Lam Research",
       "sector": "Information Technology",
       "market_cap_b": 263.5
@@ -3223,7 +3227,7 @@
       "date": "2026-12-03",
       "close": 103.14,
       "change_pct": -0.74,
-      "volume": 2192603,
+      "volume": 2198700,
       "name": "Lululemon Athletica",
       "sector": "Consumer Discretionary",
       "market_cap_b": 11.95
@@ -3234,7 +3238,7 @@
       "date": "2026-12-03",
       "close": 47.13,
       "change_pct": 1.88,
-      "volume": 3325822,
+      "volume": 3559600,
       "name": "Southwest Airlines",
       "sector": "Industrials",
       "market_cap_b": 23.07
@@ -3245,7 +3249,7 @@
       "date": "2026-12-03",
       "close": 35.59,
       "change_pct": -2.17,
-      "volume": 7973917,
+      "volume": 8011000,
       "name": "Las Vegas Sands",
       "sector": "Consumer Discretionary",
       "market_cap_b": 22.31
@@ -3256,7 +3260,7 @@
       "date": "2026-12-03",
       "close": 55.11,
       "change_pct": -1.06,
-      "volume": 4883695,
+      "volume": 5030600,
       "name": "LyondellBasell",
       "sector": "Materials",
       "market_cap_b": 17.81
@@ -3267,7 +3271,7 @@
       "date": "2026-12-03",
       "close": 189.4,
       "change_pct": -0.58,
-      "volume": 1917941,
+      "volume": 1918000,
       "name": "Live Nation Entertainment",
       "sector": "Communication Services",
       "market_cap_b": 44.64
@@ -3278,7 +3282,7 @@
       "date": "2026-12-03",
       "close": 666.83,
       "change_pct": -0.8,
-      "volume": 2404979,
+      "volume": 2412600,
       "name": "Mastercard",
       "sector": "Financials",
       "market_cap_b": 580.93
@@ -3289,7 +3293,7 @@
       "date": "2026-12-03",
       "close": 117.4,
       "change_pct": 0.33,
-      "volume": 1068710,
+      "volume": 1068700,
       "name": "Mid-America Apartment Communities",
       "sector": "Real Estate",
       "market_cap_b": 13.62
@@ -3300,7 +3304,7 @@
       "date": "2026-12-03",
       "close": 424.05,
       "change_pct": -0.73,
-      "volume": 974047,
+      "volume": 974100,
       "name": "Marriott International",
       "sector": "Consumer Discretionary",
       "market_cap_b": 109.19
@@ -3311,7 +3315,7 @@
       "date": "2026-12-03",
       "close": 87.01,
       "change_pct": 0.74,
-      "volume": 1809270,
+      "volume": 1809300,
       "name": "Masco",
       "sector": "Industrials",
       "market_cap_b": 16.77
@@ -3322,7 +3326,7 @@
       "date": "2026-12-03",
       "close": 281.0,
       "change_pct": 0.86,
-      "volume": 4040873,
+      "volume": 4972200,
       "name": "McDonald's",
       "sector": "Consumer Discretionary",
       "market_cap_b": 198.33
@@ -3331,12 +3335,12 @@
       "ticker": "MCHP",
       "status": "ok",
       "date": "2026-12-03",
-      "close": 66.83,
-      "change_pct": 8.09,
-      "volume": 15068916,
+      "close": 66.84,
+      "change_pct": 8.1,
+      "volume": 15124300,
       "name": "Microchip Technology",
       "sector": "Information Technology",
-      "market_cap_b": 36.37
+      "market_cap_b": 36.38
     },
     {
       "ticker": "MCK",
@@ -3344,7 +3348,7 @@
       "date": "2026-12-03",
       "close": 1054.86,
       "change_pct": -0.04,
-      "volume": 643808,
+      "volume": 769200,
       "name": "McKesson",
       "sector": "Health Care",
       "market_cap_b": 121.79
@@ -3355,7 +3359,7 @@
       "date": "2026-12-03",
       "close": 484.27,
       "change_pct": -0.75,
-      "volume": 628927,
+      "volume": 629200,
       "name": "Moody's Corporation",
       "sector": "Financials",
       "market_cap_b": 83.5
@@ -3366,7 +3370,7 @@
       "date": "2026-12-03",
       "close": 66.46,
       "change_pct": -0.75,
-      "volume": 8059082,
+      "volume": 8165600,
       "name": "Mondelez International",
       "sector": "Consumer Staples",
       "market_cap_b": 84.13
@@ -3377,7 +3381,7 @@
       "date": "2026-12-03",
       "close": 92.97,
       "change_pct": -1.68,
-      "volume": 8716211,
+      "volume": 9030000,
       "name": "Medtronic",
       "sector": "Health Care",
       "market_cap_b": 118.92
@@ -3388,7 +3392,7 @@
       "date": "2026-12-03",
       "close": 1496.49,
       "change_pct": -1.81,
-      "volume": 406493,
+      "volume": 413900,
       "name": null,
       "sector": null,
       "market_cap_b": 75.87
@@ -3399,7 +3403,7 @@
       "date": "2026-12-03",
       "close": 99.48,
       "change_pct": -1.43,
-      "volume": 3468805,
+      "volume": 3699900,
       "name": "MetLife",
       "sector": "Financials",
       "market_cap_b": 62.52
@@ -3410,7 +3414,7 @@
       "date": "2026-12-03",
       "close": 627.51,
       "change_pct": -2.91,
-      "volume": 9968489,
+      "volume": 10486500,
       "name": "Meta Platforms",
       "sector": "Communication Services",
       "market_cap_b": 1604.07
@@ -3421,7 +3425,7 @@
       "date": "2026-12-03",
       "close": 33.46,
       "change_pct": 0.12,
-      "volume": 3119559,
+      "volume": 3119600,
       "name": "MGM Resorts",
       "sector": "Consumer Discretionary",
       "market_cap_b": 8.47
@@ -3432,7 +3436,7 @@
       "date": "2026-12-03",
       "close": 48.37,
       "change_pct": 0.65,
-      "volume": 3665185,
+      "volume": 3723600,
       "name": "McCormick & Company",
       "sector": "Consumer Staples",
       "market_cap_b": 13.01
@@ -3443,7 +3447,7 @@
       "date": "2026-12-03",
       "close": 561.14,
       "change_pct": 3.61,
-      "volume": 1028669,
+      "volume": 1059900,
       "name": "Martin Marietta Materials",
       "sector": "Materials",
       "market_cap_b": 39.91
@@ -3454,7 +3458,7 @@
       "date": "2026-12-03",
       "close": 190.97,
       "change_pct": -0.49,
-      "volume": 2186790,
+      "volume": 2423600,
       "name": "3M",
       "sector": "Industrials",
       "market_cap_b": 98.68
@@ -3465,7 +3469,7 @@
       "date": "2026-12-03",
       "close": 43.76,
       "change_pct": 0.21,
-      "volume": 9839173,
+      "volume": 9845000,
       "name": "Monster Beverage",
       "sector": "Consumer Staples",
       "market_cap_b": 85.66
@@ -3476,7 +3480,7 @@
       "date": "2026-12-03",
       "close": 77.13,
       "change_pct": -0.27,
-      "volume": 5101106,
+      "volume": 5224900,
       "name": "Altria",
       "sector": "Consumer Staples",
       "market_cap_b": 128.3
@@ -3487,7 +3491,7 @@
       "date": "2026-12-03",
       "close": 21.88,
       "change_pct": 0.0,
-      "volume": 6828901,
+      "volume": 6834800,
       "name": "Mosaic Company (The)",
       "sector": "Materials",
       "market_cap_b": 6.96
@@ -3498,7 +3502,7 @@
       "date": "2026-12-03",
       "close": 375.78,
       "change_pct": -0.78,
-      "volume": 1563896,
+      "volume": 1575600,
       "name": "Marathon Petroleum",
       "sector": "Energy",
       "market_cap_b": 102.32
@@ -3509,7 +3513,7 @@
       "date": "2026-12-03",
       "close": 1458.09,
       "change_pct": 6.31,
-      "volume": 734957,
+      "volume": 745200,
       "name": "Monolithic Power Systems",
       "sector": "Information Technology",
       "market_cap_b": 71.11
@@ -3520,7 +3524,7 @@
       "date": "2026-12-03",
       "close": 142.75,
       "change_pct": 0.02,
-      "volume": 6967926,
+      "volume": 7395800,
       "name": "Merck & Co.",
       "sector": "Health Care",
       "market_cap_b": 351.91
@@ -3531,7 +3535,7 @@
       "date": "2026-12-03",
       "close": 245.96,
       "change_pct": -2.66,
-      "volume": 8275960,
+      "volume": 8310500,
       "name": "Moderna",
       "sector": "Health Care",
       "market_cap_b": 99.52
@@ -3542,7 +3546,7 @@
       "date": "2026-12-03",
       "close": 213.47,
       "change_pct": -0.44,
-      "volume": 1774857,
+      "volume": 1774900,
       "name": "Marsh McLennan",
       "sector": "Financials",
       "market_cap_b": 101.51
@@ -3553,7 +3557,7 @@
       "date": "2026-12-03",
       "close": 161.45,
       "change_pct": 4.89,
-      "volume": 35691316,
+      "volume": 35934900,
       "name": "Marvell Technology",
       "sector": "Information Technology",
       "market_cap_b": 145.27
@@ -3564,7 +3568,7 @@
       "date": "2026-12-03",
       "close": 173.73,
       "change_pct": -0.61,
-      "volume": 4314178,
+      "volume": 4408900,
       "name": "Morgan Stanley",
       "sector": "Financials",
       "market_cap_b": 271.55
@@ -3575,7 +3579,7 @@
       "date": "2026-12-03",
       "close": 656.21,
       "change_pct": -1.75,
-      "volume": 654358,
+      "volume": 654500,
       "name": "MSCI",
       "sector": "Financials",
       "market_cap_b": 46.92
@@ -3586,7 +3590,7 @@
       "date": "2026-12-03",
       "close": 467.11,
       "change_pct": -1.98,
-      "volume": 19986013,
+      "volume": 20373000,
       "name": "Microsoft",
       "sector": "Information Technology",
       "market_cap_b": 3468.85
@@ -3597,7 +3601,7 @@
       "date": "2026-12-03",
       "close": 565.67,
       "change_pct": 0.99,
-      "volume": 812452,
+      "volume": 812500,
       "name": "Motorola Solutions",
       "sector": "Information Technology",
       "market_cap_b": 93.52
@@ -3608,7 +3612,7 @@
       "date": "2026-12-03",
       "close": 70.96,
       "change_pct": -15.49,
-      "volume": 93405507,
+      "volume": 95186400,
       "name": null,
       "sector": null,
       "market_cap_b": 30.19
@@ -3619,7 +3623,7 @@
       "date": "2026-12-03",
       "close": 208.37,
       "change_pct": -1.59,
-      "volume": 1074161,
+      "volume": 1074200,
       "name": "M&T Bank",
       "sector": "Financials",
       "market_cap_b": 29.89
@@ -3630,7 +3634,7 @@
       "date": "2026-12-03",
       "close": 1697.7,
       "change_pct": 0.28,
-      "volume": 127997,
+      "volume": 136000,
       "name": "Mettler Toledo",
       "sector": "Health Care",
       "market_cap_b": 33.77
@@ -3641,7 +3645,7 @@
       "date": "2026-12-03",
       "close": 761.1,
       "change_pct": 5.78,
-      "volume": 33971641,
+      "volume": 34572600,
       "name": "Micron Technology",
       "sector": "Information Technology",
       "market_cap_b": 863.8
@@ -3652,7 +3656,7 @@
       "date": "2026-12-03",
       "close": 19.14,
       "change_pct": -0.05,
-      "volume": 14206784,
+      "volume": 14217100,
       "name": "Norwegian Cruise Line Holdings",
       "sector": "Consumer Discretionary",
       "market_cap_b": 8.79
@@ -3663,7 +3667,7 @@
       "date": "2026-12-03",
       "close": 111.58,
       "change_pct": -1.13,
-      "volume": 3090125,
+      "volume": 3090700,
       "name": "Nasdaq, Inc.",
       "sector": "Financials",
       "market_cap_b": 61.92
@@ -3674,7 +3678,7 @@
       "date": "2026-12-03",
       "close": 338.59,
       "change_pct": 1.47,
-      "volume": 302323,
+      "volume": 320500,
       "name": "Nordson Corporation",
       "sector": "Industrials",
       "market_cap_b": 18.87
@@ -3685,7 +3689,7 @@
       "date": "2026-12-03",
       "close": 87.44,
       "change_pct": -0.03,
-      "volume": 9019854,
+      "volume": 9146300,
       "name": "NextEra Energy",
       "sector": "Utilities",
       "market_cap_b": 183.39
@@ -3696,7 +3700,7 @@
       "date": "2026-12-03",
       "close": 110.84,
       "change_pct": 2.38,
-      "volume": 6592212,
+      "volume": 7345500,
       "name": "Newmont",
       "sector": "Materials",
       "market_cap_b": 115.18
@@ -3707,7 +3711,7 @@
       "date": "2026-12-03",
       "close": 59.78,
       "change_pct": -0.7,
-      "volume": 32766943,
+      "volume": 32909800,
       "name": "Netflix",
       "sector": "Communication Services",
       "market_cap_b": 245.48
@@ -3718,7 +3722,7 @@
       "date": "2026-12-03",
       "close": 44.81,
       "change_pct": -0.6,
-      "volume": 5451883,
+      "volume": 5519200,
       "name": "NiSource",
       "sector": "Utilities",
       "market_cap_b": 21.49
@@ -3729,7 +3733,7 @@
       "date": "2026-12-03",
       "close": 36.07,
       "change_pct": 1.72,
-      "volume": 20260562,
+      "volume": 22478500,
       "name": "Nike, Inc.",
       "sector": "Consumer Discretionary",
       "market_cap_b": 53.58
@@ -3740,7 +3744,7 @@
       "date": "2026-12-03",
       "close": 585.63,
       "change_pct": 3.54,
-      "volume": 970014,
+      "volume": 970300,
       "name": "Northrop Grumman",
       "sector": "Industrials",
       "market_cap_b": 83.2
@@ -3751,7 +3755,7 @@
       "date": "2026-12-03",
       "close": 87.75,
       "change_pct": -2.54,
-      "volume": 26958031,
+      "volume": 28452700,
       "name": "ServiceNow",
       "sector": "Information Technology",
       "market_cap_b": 91.08
@@ -3762,7 +3766,7 @@
       "date": "2026-12-03",
       "close": 102.9,
       "change_pct": 1.1,
-      "volume": 4152279,
+      "volume": 4355100,
       "name": "NRG Energy",
       "sector": "Utilities",
       "market_cap_b": 21.61
@@ -3773,7 +3777,7 @@
       "date": "2026-12-03",
       "close": 338.2,
       "change_pct": -0.02,
-      "volume": 886615,
+      "volume": 886600,
       "name": "Norfolk Southern",
       "sector": "Industrials",
       "market_cap_b": 75.97
@@ -3784,7 +3788,7 @@
       "date": "2026-12-03",
       "close": 175.19,
       "change_pct": 4.56,
-      "volume": 3663211,
+      "volume": 3664600,
       "name": "NetApp",
       "sector": "Information Technology",
       "market_cap_b": 34.41
@@ -3795,7 +3799,7 @@
       "date": "2026-12-03",
       "close": 170.37,
       "change_pct": -1.28,
-      "volume": 877971,
+      "volume": 985400,
       "name": "Northern Trust",
       "sector": "Financials",
       "market_cap_b": 30.86
@@ -3806,7 +3810,7 @@
       "date": "2026-12-03",
       "close": 262.9,
       "change_pct": 1.61,
-      "volume": 1034064,
+      "volume": 1047900,
       "name": "Nucor",
       "sector": "Materials",
       "market_cap_b": 59.14
@@ -3817,7 +3821,7 @@
       "date": "2026-12-03",
       "close": 150.57,
       "change_pct": -0.76,
-      "volume": 260536421,
+      "volume": 264097100,
       "name": "Nvidia",
       "sector": "Information Technology",
       "market_cap_b": 3635.81
@@ -3828,7 +3832,7 @@
       "date": "2026-12-03",
       "close": 5646.67,
       "change_pct": -1.18,
-      "volume": 38596,
+      "volume": 39300,
       "name": "NVR, Inc.",
       "sector": "Consumer Discretionary",
       "market_cap_b": 14.94
@@ -3839,7 +3843,7 @@
       "date": "2026-12-03",
       "close": 28.91,
       "change_pct": 0.42,
-      "volume": 942604,
+      "volume": 942600,
       "name": "News Corp (Class B)",
       "sector": "Communication Services",
       "market_cap_b": 15.5
@@ -3850,7 +3854,7 @@
       "date": "2026-12-03",
       "close": 25.83,
       "change_pct": -0.5,
-      "volume": 2838019,
+      "volume": 2897600,
       "name": "News Corp (Class A)",
       "sector": "Communication Services",
       "market_cap_b": 13.85
@@ -3861,7 +3865,7 @@
       "date": "2026-12-03",
       "close": 286.82,
       "change_pct": 8.85,
-      "volume": 5188953,
+      "volume": 5227400,
       "name": "NXP Semiconductors",
       "sector": "Information Technology",
       "market_cap_b": 72.29
@@ -3872,7 +3876,7 @@
       "date": "2026-12-03",
       "close": 59.6,
       "change_pct": 0.44,
-      "volume": 5388189,
+      "volume": 6682200,
       "name": "Realty Income",
       "sector": "Real Estate",
       "market_cap_b": 56.68
@@ -3883,7 +3887,7 @@
       "date": "2026-12-03",
       "close": 185.43,
       "change_pct": 0.74,
-      "volume": 1943400,
+      "volume": 2069000,
       "name": "Old Dominion",
       "sector": "Industrials",
       "market_cap_b": 38.21
@@ -3894,7 +3898,7 @@
       "date": "2026-12-03",
       "close": 90.63,
       "change_pct": -0.79,
-      "volume": 2240321,
+      "volume": 2460200,
       "name": "Oneok",
       "sector": "Energy",
       "market_cap_b": 57.14
@@ -3905,7 +3909,7 @@
       "date": "2026-12-03",
       "close": 232.17,
       "change_pct": 10.38,
-      "volume": 6003747,
+      "volume": 6010700,
       "name": "Okta, Inc.",
       "sector": "Information Technology",
       "market_cap_b": 40.59
@@ -3916,7 +3920,7 @@
       "date": "2026-12-03",
       "close": 92.27,
       "change_pct": -0.83,
-      "volume": 1207415,
+      "volume": 1207700,
       "name": "Omnicom Group",
       "sector": "Communication Services",
       "market_cap_b": 25.18
@@ -3927,7 +3931,7 @@
       "date": "2026-12-03",
       "close": 71.55,
       "change_pct": 2.57,
-      "volume": 8338819,
+      "volume": 8844000,
       "name": "ON Semiconductor",
       "sector": "Information Technology",
       "market_cap_b": 27.85
@@ -3938,7 +3942,7 @@
       "date": "2026-12-03",
       "close": 107.69,
       "change_pct": 0.47,
-      "volume": 26104338,
+      "volume": 26789900,
       "name": "Oracle Corporation",
       "sector": "Information Technology",
       "market_cap_b": 335.75
@@ -3949,7 +3953,7 @@
       "date": "2026-12-03",
       "close": 90.85,
       "change_pct": -2.4,
-      "volume": 5685353,
+      "volume": 5686300,
       "name": "O'Reilly Automotive",
       "sector": "Consumer Discretionary",
       "market_cap_b": 72.87
@@ -3960,7 +3964,7 @@
       "date": "2026-12-03",
       "close": 78.42,
       "change_pct": -0.58,
-      "volume": 2546213,
+      "volume": 2546200,
       "name": "Otis Worldwide",
       "sector": "Industrials",
       "market_cap_b": 29.86
@@ -3971,7 +3975,7 @@
       "date": "2026-12-03",
       "close": 55.0,
       "change_pct": -1.93,
-      "volume": 5515364,
+      "volume": 5958700,
       "name": "Occidental Petroleum",
       "sector": "Energy",
       "market_cap_b": 54.99
@@ -3982,7 +3986,7 @@
       "date": "2026-12-03",
       "close": 119.32,
       "change_pct": 6.9,
-      "volume": 3297657,
+      "volume": 3300700,
       "name": "Everpure",
       "sector": "Information Technology",
       "market_cap_b": 39.76
@@ -3993,7 +3997,7 @@
       "date": "2026-12-03",
       "close": 461.91,
       "change_pct": 14.17,
-      "volume": 19425857,
+      "volume": 20013300,
       "name": "Palo Alto Networks",
       "sector": "Information Technology",
       "market_cap_b": 379.23
@@ -4004,7 +4008,7 @@
       "date": "2026-12-03",
       "close": 115.3,
       "change_pct": -0.62,
-      "volume": 1396759,
+      "volume": 1397200,
       "name": "Paychex",
       "sector": "Industrials",
       "market_cap_b": 41.04
@@ -4015,7 +4019,7 @@
       "date": "2026-12-03",
       "close": 113.11,
       "change_pct": 3.6,
-      "volume": 3266539,
+      "volume": 3379900,
       "name": "Paccar",
       "sector": "Industrials",
       "market_cap_b": 59.55
@@ -4026,7 +4030,7 @@
       "date": "2026-12-03",
       "close": 14.64,
       "change_pct": 0.0,
-      "volume": 34250920,
+      "volume": 34287800,
       "name": "PG&E Corporation",
       "sector": "Utilities",
       "market_cap_b": 32.24
@@ -4037,7 +4041,7 @@
       "date": "2026-12-03",
       "close": 85.33,
       "change_pct": -1.78,
-      "volume": 5166730,
+      "volume": 5922600,
       "name": null,
       "sector": null,
       "market_cap_b": 121.46
@@ -4048,7 +4052,7 @@
       "date": "2026-12-03",
       "close": 76.8,
       "change_pct": 0.31,
-      "volume": 2429496,
+      "volume": 3639700,
       "name": "Public Service Enterprise Group",
       "sector": "Utilities",
       "market_cap_b": 38.29
@@ -4059,7 +4063,7 @@
       "date": "2026-12-03",
       "close": 139.51,
       "change_pct": -1.32,
-      "volume": 7159949,
+      "volume": 7231300,
       "name": "PepsiCo",
       "sector": "Consumer Staples",
       "market_cap_b": 190.12
@@ -4070,7 +4074,7 @@
       "date": "2026-12-03",
       "close": 28.32,
       "change_pct": -1.01,
-      "volume": 20712618,
+      "volume": 20754600,
       "name": "Pfizer",
       "sector": "Health Care",
       "market_cap_b": 161.42
@@ -4081,7 +4085,7 @@
       "date": "2026-12-03",
       "close": 109.45,
       "change_pct": 0.39,
-      "volume": 1197364,
+      "volume": 1289400,
       "name": "Principal Financial Group",
       "sector": "Financials",
       "market_cap_b": 23.24
@@ -4092,7 +4096,7 @@
       "date": "2026-12-03",
       "close": 175.15,
       "change_pct": 0.48,
-      "volume": 9315781,
+      "volume": 10835100,
       "name": "Procter & Gamble",
       "sector": "Consumer Staples",
       "market_cap_b": 405.96
@@ -4103,7 +4107,7 @@
       "date": "2026-12-03",
       "close": 228.37,
       "change_pct": -0.44,
-      "volume": 2621800,
+      "volume": 2698000,
       "name": "Progressive Corporation",
       "sector": "Financials",
       "market_cap_b": 131.93
@@ -4114,7 +4118,7 @@
       "date": "2026-12-03",
       "close": 960.65,
       "change_pct": 0.57,
-      "volume": 605686,
+      "volume": 606000,
       "name": "Parker Hannifin",
       "sector": "Industrials",
       "market_cap_b": 121.13
@@ -4125,7 +4129,7 @@
       "date": "2026-12-03",
       "close": 126.98,
       "change_pct": 0.0,
-      "volume": 1546659,
+      "volume": 1548600,
       "name": "PulteGroup",
       "sector": "Consumer Discretionary",
       "market_cap_b": 23.38
@@ -4136,7 +4140,7 @@
       "date": "2026-12-03",
       "close": 245.87,
       "change_pct": 1.14,
-      "volume": 629200,
+      "volume": 638900,
       "name": "Packaging Corporation of America",
       "sector": "Materials",
       "market_cap_b": 21.91
@@ -4147,7 +4151,7 @@
       "date": "2026-12-03",
       "close": 127.94,
       "change_pct": -0.04,
-      "volume": 2273205,
+      "volume": 2413700,
       "name": "Prologis",
       "sector": "Real Estate",
       "market_cap_b": 121.61
@@ -4158,7 +4162,7 @@
       "date": "2026-12-03",
       "close": 181.77,
       "change_pct": -1.13,
-      "volume": 15221167,
+      "volume": 15373000,
       "name": "Palantir Technologies",
       "sector": "Information Technology",
       "market_cap_b": 437.97
@@ -4169,7 +4173,7 @@
       "date": "2026-12-03",
       "close": 188.05,
       "change_pct": 1.35,
-      "volume": 4714239,
+      "volume": 4882400,
       "name": "Philip Morris International",
       "sector": "Consumer Staples",
       "market_cap_b": 293.11
@@ -4180,7 +4184,7 @@
       "date": "2026-12-03",
       "close": 214.38,
       "change_pct": -2.36,
-      "volume": 1897444,
+      "volume": 2162300,
       "name": "PNC Financial Services",
       "sector": "Financials",
       "market_cap_b": 85.06
@@ -4191,7 +4195,7 @@
       "date": "2026-12-03",
       "close": 70.79,
       "change_pct": 0.88,
-      "volume": 1426704,
+      "volume": 1474600,
       "name": "Pentair",
       "sector": "Industrials",
       "market_cap_b": 11.3
@@ -4202,7 +4206,7 @@
       "date": "2026-12-03",
       "close": 104.67,
       "change_pct": 0.47,
-      "volume": 1627626,
+      "volume": 1627700,
       "name": "Pinnacle West Capital",
       "sector": "Utilities",
       "market_cap_b": 12.69
@@ -4213,7 +4217,7 @@
       "date": "2026-12-03",
       "close": 132.13,
       "change_pct": -1.97,
-      "volume": 1801929,
+      "volume": 1882000,
       "name": "Insulet Corporation",
       "sector": "Health Care",
       "market_cap_b": 9.17
@@ -4224,7 +4228,7 @@
       "date": "2026-12-03",
       "close": 124.41,
       "change_pct": 0.57,
-      "volume": 1023970,
+      "volume": 1071000,
       "name": "PPG Industries",
       "sector": "Materials",
       "market_cap_b": 27.48
@@ -4235,7 +4239,7 @@
       "date": "2026-12-03",
       "close": 35.74,
       "change_pct": 0.31,
-      "volume": 7238436,
+      "volume": 7238600,
       "name": "PPL Corporation",
       "sector": "Utilities",
       "market_cap_b": 26.9
@@ -4246,7 +4250,7 @@
       "date": "2026-12-03",
       "close": 119.37,
       "change_pct": -1.33,
-      "volume": 1525437,
+      "volume": 1525500,
       "name": "Prudential Financial",
       "sector": "Financials",
       "market_cap_b": 40.94
@@ -4257,7 +4261,7 @@
       "date": "2026-12-03",
       "close": 334.96,
       "change_pct": 0.3,
-      "volume": 712246,
+      "volume": 712200,
       "name": "Public Storage",
       "sector": "Real Estate",
       "market_cap_b": 62.59
@@ -4268,7 +4272,7 @@
       "date": "2026-12-03",
       "close": 251.23,
       "change_pct": -0.62,
-      "volume": 2115779,
+      "volume": 2141300,
       "name": "Phillips 66",
       "sector": "Energy",
       "market_cap_b": 98.0
@@ -4279,7 +4283,7 @@
       "date": "2026-12-03",
       "close": 196.6,
       "change_pct": -0.14,
-      "volume": 1139945,
+      "volume": 1204500,
       "name": "PTC Inc.",
       "sector": "Information Technology",
       "market_cap_b": 21.43
@@ -4290,7 +4294,7 @@
       "date": "2026-12-03",
       "close": 680.28,
       "change_pct": 0.08,
-      "volume": 1820092,
+      "volume": 1828700,
       "name": "Quanta Services",
       "sector": "Industrials",
       "market_cap_b": 102.5
@@ -4301,7 +4305,7 @@
       "date": "2026-12-03",
       "close": 58.03,
       "change_pct": -1.63,
-      "volume": 8640760,
+      "volume": 8647500,
       "name": "PayPal",
       "sector": "Financials",
       "market_cap_b": 48.2
@@ -4312,7 +4316,7 @@
       "date": "2026-12-03",
       "close": 121.69,
       "change_pct": 3.88,
-      "volume": 1627277,
+      "volume": 1648900,
       "name": "Qnity Electronics",
       "sector": "Information Technology",
       "market_cap_b": 25.44
@@ -4322,8 +4326,8 @@
       "status": "ok",
       "date": "2026-12-03",
       "close": 169.03,
-      "change_pct": 1.46,
-      "volume": 8580414,
+      "change_pct": 2.02,
+      "volume": 8621700,
       "name": "Qualcomm",
       "sector": "Information Technology",
       "market_cap_b": 180.86
@@ -4334,7 +4338,7 @@
       "date": "2026-12-03",
       "close": 333.1,
       "change_pct": 0.74,
-      "volume": 1197219,
+      "volume": 1199100,
       "name": "Royal Caribbean Group",
       "sector": "Consumer Discretionary",
       "market_cap_b": 89.09
@@ -4345,7 +4349,7 @@
       "date": "2026-12-03",
       "close": 97.57,
       "change_pct": 0.4,
-      "volume": 2671362,
+      "volume": 2674700,
       "name": "Reddit",
       "sector": "Communication Services",
       "market_cap_b": 18.84
@@ -4356,7 +4360,7 @@
       "date": "2026-12-03",
       "close": 75.05,
       "change_pct": 0.4,
-      "volume": 2368747,
+      "volume": 2381300,
       "name": "Regency Centers",
       "sector": "Real Estate",
       "market_cap_b": 13.74
@@ -4367,7 +4371,7 @@
       "date": "2026-12-03",
       "close": 1001.37,
       "change_pct": 0.28,
-      "volume": 603208,
+      "volume": 628700,
       "name": "Regeneron Pharmaceuticals",
       "sector": "Health Care",
       "market_cap_b": 103.59
@@ -4378,7 +4382,7 @@
       "date": "2026-12-03",
       "close": 26.5,
       "change_pct": -2.18,
-      "volume": 13441783,
+      "volume": 13442600,
       "name": "Regions Financial Corporation",
       "sector": "Financials",
       "market_cap_b": 22.49
@@ -4389,7 +4393,7 @@
       "date": "2026-12-03",
       "close": 162.1,
       "change_pct": 0.59,
-      "volume": 1154989,
+      "volume": 1155700,
       "name": "Raymond James Financial",
       "sector": "Financials",
       "market_cap_b": 30.98
@@ -4400,7 +4404,7 @@
       "date": "2026-12-03",
       "close": 404.56,
       "change_pct": -1.08,
-      "volume": 451371,
+      "volume": 473400,
       "name": "Ralph Lauren Corporation",
       "sector": "Consumer Discretionary",
       "market_cap_b": 23.91
@@ -4411,7 +4415,7 @@
       "date": "2026-12-03",
       "close": 235.0,
       "change_pct": -0.6,
-      "volume": 789575,
+      "volume": 832100,
       "name": "ResMed",
       "sector": "Health Care",
       "market_cap_b": 33.05
@@ -4422,7 +4426,7 @@
       "date": "2026-12-03",
       "close": 406.93,
       "change_pct": 1.59,
-      "volume": 597849,
+      "volume": 601200,
       "name": "Rockwell Automation",
       "sector": "Industrials",
       "market_cap_b": 44.66
@@ -4433,7 +4437,7 @@
       "date": "2026-12-03",
       "close": 36.86,
       "change_pct": -2.77,
-      "volume": 4711371,
+      "volume": 4711400,
       "name": "Rollins, Inc.",
       "sector": "Industrials",
       "market_cap_b": 17.62
@@ -4444,7 +4448,7 @@
       "date": "2026-12-03",
       "close": 485.5,
       "change_pct": -0.61,
-      "volume": 475683,
+      "volume": 475800,
       "name": "Roper Technologies",
       "sector": "Information Technology",
       "market_cap_b": 48.08
@@ -4455,7 +4459,7 @@
       "date": "2026-12-03",
       "close": 206.81,
       "change_pct": -0.39,
-      "volume": 3150042,
+      "volume": 3236500,
       "name": "Ross Stores",
       "sector": "Consumer Discretionary",
       "market_cap_b": 66.07
@@ -4466,7 +4470,7 @@
       "date": "2026-12-03",
       "close": 247.2,
       "change_pct": -0.64,
-      "volume": 1700123,
+      "volume": 1791600,
       "name": "Republic Services",
       "sector": "Industrials",
       "market_cap_b": 75.31
@@ -4477,7 +4481,7 @@
       "date": "2026-12-03",
       "close": 205.49,
       "change_pct": 0.85,
-      "volume": 3937146,
+      "volume": 3939600,
       "name": "RTX Corporation",
       "sector": "Industrials",
       "market_cap_b": 277.3
@@ -4488,7 +4492,7 @@
       "date": "2026-12-03",
       "close": 155.86,
       "change_pct": -0.52,
-      "volume": 748608,
+      "volume": 813200,
       "name": "Revvity",
       "sector": "Health Care",
       "market_cap_b": 17.4
@@ -4499,7 +4503,7 @@
       "date": "2026-12-03",
       "close": 173.75,
       "change_pct": -2.0,
-      "volume": 767572,
+      "volume": 767600,
       "name": "SBA Communications",
       "sector": "Real Estate",
       "market_cap_b": 18.14
@@ -4510,7 +4514,7 @@
       "date": "2026-12-03",
       "close": 109.4,
       "change_pct": -0.55,
-      "volume": 5395480,
+      "volume": 5401000,
       "name": "Starbucks",
       "sector": "Consumer Discretionary",
       "market_cap_b": 124.73
@@ -4521,7 +4525,7 @@
       "date": "2026-12-03",
       "close": 90.53,
       "change_pct": -1.98,
-      "volume": 9710902,
+      "volume": 10022400,
       "name": "Charles Schwab Corporation",
       "sector": "Financials",
       "market_cap_b": 156.26
@@ -4532,7 +4536,7 @@
       "date": "2026-12-03",
       "close": 140.92,
       "change_pct": -1.15,
-      "volume": 5847902,
+      "volume": 5881800,
       "name": null,
       "sector": null,
       "market_cap_b": 181.3
@@ -4543,7 +4547,7 @@
       "date": "2026-12-03",
       "close": 360.52,
       "change_pct": 0.58,
-      "volume": 922094,
+      "volume": 1021800,
       "name": "Sherwin-Williams",
       "sector": "Materials",
       "market_cap_b": 87.1
@@ -4554,7 +4558,7 @@
       "date": "2026-12-03",
       "close": 132.58,
       "change_pct": 0.52,
-      "volume": 1469092,
+      "volume": 1469300,
       "name": "J.M. Smucker Company (The)",
       "sector": "Consumer Staples",
       "market_cap_b": 14.18
@@ -4565,7 +4569,7 @@
       "date": "2026-12-03",
       "close": 6.38,
       "change_pct": -0.78,
-      "volume": 11291711,
+      "volume": 11347400,
       "name": "Skydance",
       "sector": "Communication Services",
       "market_cap_b": 32.18
@@ -4576,7 +4580,7 @@
       "date": "2026-12-03",
       "close": 49.15,
       "change_pct": -1.52,
-      "volume": 9279034,
+      "volume": 9321200,
       "name": "Schlumberger",
       "sector": "Energy",
       "market_cap_b": 72.55
@@ -4587,7 +4591,7 @@
       "date": "2026-12-03",
       "close": 25.93,
       "change_pct": 1.37,
-      "volume": 35971243,
+      "volume": 36176400,
       "name": "Supermicro",
       "sector": "Information Technology",
       "market_cap_b": 17.09
@@ -4598,7 +4602,7 @@
       "date": "2026-12-03",
       "close": 357.72,
       "change_pct": 0.63,
-      "volume": 382018,
+      "volume": 382100,
       "name": "Snap-on",
       "sector": "Industrials",
       "market_cap_b": 18.45
@@ -4608,8 +4612,8 @@
       "status": "ok",
       "date": "2026-12-03",
       "close": 101.12,
-      "change_pct": 12.27,
-      "volume": 142909454,
+      "change_pct": null,
+      "volume": 146936587,
       "name": "Sandisk",
       "sector": "Information Technology",
       "market_cap_b": 115.11
@@ -4620,7 +4624,7 @@
       "date": "2026-12-03",
       "close": 425.95,
       "change_pct": -0.33,
-      "volume": 1479663,
+      "volume": 1481600,
       "name": "Synopsys",
       "sector": "Information Technology",
       "market_cap_b": 81.63
@@ -4631,7 +4635,7 @@
       "date": "2026-12-03",
       "close": 96.15,
       "change_pct": 0.27,
-      "volume": 5541193,
+      "volume": 5642300,
       "name": "Southern Company",
       "sector": "Utilities",
       "market_cap_b": 111.94
@@ -4642,7 +4646,7 @@
       "date": "2026-12-03",
       "close": 85.5,
       "change_pct": 0.87,
-      "volume": 1347004,
+      "volume": 1676600,
       "name": "Solventum",
       "sector": "Health Care",
       "market_cap_b": 14.53
@@ -4653,7 +4657,7 @@
       "date": "2026-12-03",
       "close": 230.54,
       "change_pct": -0.06,
-      "volume": 1083787,
+      "volume": 1181700,
       "name": "Simon Property Group",
       "sector": "Real Estate",
       "market_cap_b": 74.34
@@ -4664,7 +4668,7 @@
       "date": "2026-12-03",
       "close": 461.07,
       "change_pct": -1.48,
-      "volume": 1435605,
+      "volume": 1460000,
       "name": "S&P Global",
       "sector": "Financials",
       "market_cap_b": 133.66
@@ -4675,7 +4679,7 @@
       "date": "2026-12-03",
       "close": 81.81,
       "change_pct": 1.55,
-      "volume": 5039868,
+      "volume": 5355300,
       "name": "Sempra",
       "sector": "Utilities",
       "market_cap_b": 53.51
@@ -4686,7 +4690,7 @@
       "date": "2026-12-03",
       "close": 255.99,
       "change_pct": -0.99,
-      "volume": 471792,
+      "volume": 478900,
       "name": "Steris",
       "sector": "Health Care",
       "market_cap_b": 24.86
@@ -4697,7 +4701,7 @@
       "date": "2026-12-03",
       "close": 225.08,
       "change_pct": 1.61,
-      "volume": 807704,
+      "volume": 832500,
       "name": "Steel Dynamics",
       "sector": "Materials",
       "market_cap_b": 32.01
@@ -4708,7 +4712,7 @@
       "date": "2026-12-03",
       "close": 164.24,
       "change_pct": -1.3,
-      "volume": 1303015,
+      "volume": 1303200,
       "name": "State Street Corporation",
       "sector": "Financials",
       "market_cap_b": 44.69
@@ -4719,7 +4723,7 @@
       "date": "2026-12-03",
       "close": 581.69,
       "change_pct": 0.75,
-      "volume": 4249093,
+      "volume": 4260900,
       "name": "Seagate Technology",
       "sector": "Information Technology",
       "market_cap_b": 133.53
@@ -4730,7 +4734,7 @@
       "date": "2026-12-03",
       "close": 144.61,
       "change_pct": 0.5,
-      "volume": 1647270,
+      "volume": 1657200,
       "name": "Constellation Brands",
       "sector": "Consumer Staples",
       "market_cap_b": 24.47
@@ -4741,7 +4745,7 @@
       "date": "2026-12-03",
       "close": 42.15,
       "change_pct": 2.31,
-      "volume": 3690080,
+      "volume": 3690300,
       "name": "Smurfit Westrock",
       "sector": "Materials",
       "market_cap_b": 22.11
@@ -4752,7 +4756,7 @@
       "date": "2026-12-03",
       "close": 109.36,
       "change_pct": -2.23,
-      "volume": 1841932,
+      "volume": 1842200,
       "name": "Stanley Black & Decker",
       "sector": "Industrials",
       "market_cap_b": 16.26
@@ -4763,7 +4767,7 @@
       "date": "2026-12-03",
       "close": 81.94,
       "change_pct": 6.0,
-      "volume": 4485780,
+      "volume": 4488600,
       "name": "Skyworks Solutions",
       "sector": "Information Technology",
       "market_cap_b": 19.24
@@ -4774,7 +4778,7 @@
       "date": "2026-12-03",
       "close": 66.55,
       "change_pct": -1.07,
-      "volume": 2533230,
+      "volume": 2534400,
       "name": "Synchrony Financial",
       "sector": "Financials",
       "market_cap_b": 20.72
@@ -4785,7 +4789,7 @@
       "date": "2026-12-03",
       "close": 313.65,
       "change_pct": -0.73,
-      "volume": 2198300,
+      "volume": 2201800,
       "name": "Stryker Corporation",
       "sector": "Health Care",
       "market_cap_b": 119.4
@@ -4796,7 +4800,7 @@
       "date": "2026-12-03",
       "close": 82.16,
       "change_pct": 0.51,
-      "volume": 2245153,
+      "volume": 2245200,
       "name": "Sysco",
       "sector": "Consumer Staples",
       "market_cap_b": 40.44
@@ -4807,7 +4811,7 @@
       "date": "2026-12-03",
       "close": 22.89,
       "change_pct": -0.69,
-      "volume": 39286716,
+      "volume": 39326100,
       "name": "AT&T",
       "sector": "Communication Services",
       "market_cap_b": 154.2
@@ -4818,7 +4822,7 @@
       "date": "2026-12-03",
       "close": 1219.12,
       "change_pct": 1.32,
-      "volume": 171973,
+      "volume": 174400,
       "name": "TransDigm Group",
       "sector": "Industrials",
       "market_cap_b": 66.55
@@ -4829,18 +4833,18 @@
       "date": "2026-12-03",
       "close": 683.78,
       "change_pct": 2.25,
-      "volume": 384993,
+      "volume": 385700,
       "name": "Teledyne Technologies",
       "sector": "Information Technology",
       "market_cap_b": 31.48
     },
     {
       "ticker": "TECH",
-      "status": "suspicious",
-      "date": "2026-12-02",
+      "status": "ok",
+      "date": "2026-12-01",
       "close": 72.99,
-      "change_pct": 0.0,
-      "volume": 0,
+      "change_pct": null,
+      "volume": 6610732,
       "name": "Bio-Techne",
       "sector": "Health Care",
       "market_cap_b": 11.47
@@ -4851,7 +4855,7 @@
       "date": "2026-12-03",
       "close": 216.41,
       "change_pct": 1.61,
-      "volume": 1224260,
+      "volume": 1225100,
       "name": "TE Connectivity",
       "sector": "Information Technology",
       "market_cap_b": 62.04
@@ -4862,7 +4866,7 @@
       "date": "2026-12-03",
       "close": 254.92,
       "change_pct": 5.78,
-      "volume": 3569345,
+      "volume": 3573700,
       "name": "Teradyne",
       "sector": "Information Technology",
       "market_cap_b": 39.8
@@ -4873,7 +4877,7 @@
       "date": "2026-12-03",
       "close": 46.4,
       "change_pct": -1.86,
-      "volume": 7330893,
+      "volume": 7330900,
       "name": "Truist Financial",
       "sector": "Financials",
       "market_cap_b": 55.61
@@ -4884,7 +4888,7 @@
       "date": "2026-12-03",
       "close": 175.95,
       "change_pct": -0.18,
-      "volume": 2863231,
+      "volume": 2896700,
       "name": "Target Corporation",
       "sector": "Consumer Staples",
       "market_cap_b": 79.66
@@ -4895,7 +4899,7 @@
       "date": "2026-12-03",
       "close": 137.53,
       "change_pct": 0.67,
-      "volume": 5330014,
+      "volume": 5417000,
       "name": "TJX Companies",
       "sector": "Consumer Discretionary",
       "market_cap_b": 151.93
@@ -4906,7 +4910,7 @@
       "date": "2026-12-03",
       "close": 203.96,
       "change_pct": 0.09,
-      "volume": 1007981,
+      "volume": 1008000,
       "name": "TKO Group Holdings",
       "sector": "Communication Services",
       "market_cap_b": 14.77
@@ -4917,7 +4921,7 @@
       "date": "2026-12-03",
       "close": 694.51,
       "change_pct": -1.14,
-      "volume": 1728348,
+      "volume": 2118500,
       "name": "Thermo Fisher Scientific",
       "sector": "Health Care",
       "market_cap_b": 257.33
@@ -4928,7 +4932,7 @@
       "date": "2026-12-03",
       "close": 168.72,
       "change_pct": -2.82,
-      "volume": 3166634,
+      "volume": 3224300,
       "name": "T-Mobile US",
       "sector": "Communication Services",
       "market_cap_b": 178.72
@@ -4939,7 +4943,7 @@
       "date": "2026-12-03",
       "close": 273.84,
       "change_pct": -0.13,
-      "volume": 381608,
+      "volume": 381600,
       "name": "Texas Pacific Land Corporation",
       "sector": "Energy",
       "market_cap_b": 18.89
@@ -4950,7 +4954,7 @@
       "date": "2026-12-03",
       "close": 131.94,
       "change_pct": 0.24,
-      "volume": 1578122,
+      "volume": 1579600,
       "name": "Tapestry, Inc.",
       "sector": "Consumer Discretionary",
       "market_cap_b": 25.93
@@ -4961,7 +4965,7 @@
       "date": "2026-12-03",
       "close": 303.1,
       "change_pct": -1.41,
-      "volume": 1201460,
+      "volume": 1230400,
       "name": "Targa Resources",
       "sector": "Energy",
       "market_cap_b": 65.03
@@ -4972,7 +4976,7 @@
       "date": "2026-12-03",
       "close": 107.47,
       "change_pct": -2.25,
-      "volume": 1041098,
+      "volume": 1086400,
       "name": null,
       "sector": null,
       "market_cap_b": 46.58
@@ -4983,7 +4987,7 @@
       "date": "2026-12-03",
       "close": 54.49,
       "change_pct": -1.48,
-      "volume": 2266280,
+      "volume": 2499800,
       "name": "Trimble Inc.",
       "sector": "Information Technology",
       "market_cap_b": 12.49
@@ -4994,7 +4998,7 @@
       "date": "2026-12-03",
       "close": 104.54,
       "change_pct": 0.51,
-      "volume": 1658516,
+      "volume": 1660500,
       "name": "T. Rowe Price",
       "sector": "Financials",
       "market_cap_b": 22.3
@@ -5005,7 +5009,7 @@
       "date": "2026-12-03",
       "close": 402.18,
       "change_pct": -1.44,
-      "volume": 1567209,
+      "volume": 1871000,
       "name": "Travelers Companies (The)",
       "sector": "Financials",
       "market_cap_b": 82.43
@@ -5016,7 +5020,7 @@
       "date": "2026-12-03",
       "close": 37.75,
       "change_pct": 0.05,
-      "volume": 7800948,
+      "volume": 7801700,
       "name": "Tractor Supply",
       "sector": "Consumer Discretionary",
       "market_cap_b": 19.58
@@ -5027,7 +5031,7 @@
       "date": "2026-12-03",
       "close": 424.76,
       "change_pct": 0.04,
-      "volume": 23434829,
+      "volume": 24901600,
       "name": "Tesla, Inc.",
       "sector": "Consumer Discretionary",
       "market_cap_b": 1678.97
@@ -5038,7 +5042,7 @@
       "date": "2026-12-03",
       "close": 62.68,
       "change_pct": -0.3,
-      "volume": 2900546,
+      "volume": 3531800,
       "name": "Tyson Foods",
       "sector": "Consumer Staples",
       "market_cap_b": 21.6
@@ -5049,7 +5053,7 @@
       "date": "2026-12-03",
       "close": 433.52,
       "change_pct": 1.22,
-      "volume": 1136947,
+      "volume": 1234000,
       "name": "Trane Technologies",
       "sector": "Industrials",
       "market_cap_b": 94.9
@@ -5060,7 +5064,7 @@
       "date": "2026-12-03",
       "close": 229.2,
       "change_pct": -4.62,
-      "volume": 4269333,
+      "volume": 4275300,
       "name": "Take-Two Interactive",
       "sector": "Communication Services",
       "market_cap_b": 42.91
@@ -5071,7 +5075,7 @@
       "date": "2026-12-03",
       "close": 192.28,
       "change_pct": -0.94,
-      "volume": 1524045,
+      "volume": 1526900,
       "name": "Twilio",
       "sector": "Information Technology",
       "market_cap_b": 29.75
@@ -5082,7 +5086,7 @@
       "date": "2026-12-03",
       "close": 294.63,
       "change_pct": 3.43,
-      "volume": 5397470,
+      "volume": 5569100,
       "name": "Texas Instruments",
       "sector": "Information Technology",
       "market_cap_b": 269.22
@@ -5093,7 +5097,7 @@
       "date": "2026-12-03",
       "close": 83.67,
       "change_pct": 0.49,
-      "volume": 2413506,
+      "volume": 2413600,
       "name": "Textron",
       "sector": "Industrials",
       "market_cap_b": 14.17
@@ -5104,7 +5108,7 @@
       "date": "2026-12-03",
       "close": 418.0,
       "change_pct": -0.68,
-      "volume": 455767,
+      "volume": 460900,
       "name": "Tyler Technologies",
       "sector": "Information Technology",
       "market_cap_b": 16.62
@@ -5115,7 +5119,7 @@
       "date": "2026-12-03",
       "close": 108.95,
       "change_pct": 1.83,
-      "volume": 2862826,
+      "volume": 2863600,
       "name": "United Airlines Holdings",
       "sector": "Industrials",
       "market_cap_b": 35.4
@@ -5126,7 +5130,7 @@
       "date": "2026-12-03",
       "close": 65.34,
       "change_pct": -1.19,
-      "volume": 18954257,
+      "volume": 18983900,
       "name": "Uber",
       "sector": "Industrials",
       "market_cap_b": 133.42
@@ -5137,7 +5141,7 @@
       "date": "2026-12-03",
       "close": 37.07,
       "change_pct": 1.06,
-      "volume": 6218739,
+      "volume": 6291000,
       "name": "UDR, Inc.",
       "sector": "Real Estate",
       "market_cap_b": 11.75
@@ -5148,7 +5152,7 @@
       "date": "2026-12-03",
       "close": 175.7,
       "change_pct": 0.6,
-      "volume": 554784,
+      "volume": 562500,
       "name": "Universal Health Services",
       "sector": "Health Care",
       "market_cap_b": 10.13
@@ -5159,7 +5163,7 @@
       "date": "2026-12-03",
       "close": 636.45,
       "change_pct": -1.96,
-      "volume": 943950,
+      "volume": 1022900,
       "name": "Ulta Beauty",
       "sector": "Consumer Discretionary",
       "market_cap_b": 27.21
@@ -5170,7 +5174,7 @@
       "date": "2026-12-03",
       "close": 362.97,
       "change_pct": 1.04,
-      "volume": 6076490,
+      "volume": 6765400,
       "name": "UnitedHealth Group",
       "sector": "Health Care",
       "market_cap_b": 325.23
@@ -5181,7 +5185,7 @@
       "date": "2026-12-03",
       "close": 301.96,
       "change_pct": -0.52,
-      "volume": 2686625,
+      "volume": 2752200,
       "name": "Union Pacific Corporation",
       "sector": "Industrials",
       "market_cap_b": 179.44
@@ -5192,7 +5196,7 @@
       "date": "2026-12-03",
       "close": 119.13,
       "change_pct": 1.16,
-      "volume": 4951297,
+      "volume": 4955600,
       "name": "United Parcel Service",
       "sector": "Industrials",
       "market_cap_b": 101.44
@@ -5203,7 +5207,7 @@
       "date": "2026-12-03",
       "close": 1169.0,
       "change_pct": 3.86,
-      "volume": 524627,
+      "volume": 560900,
       "name": "United Rentals",
       "sector": "Industrials",
       "market_cap_b": 72.38
@@ -5214,7 +5218,7 @@
       "date": "2026-12-03",
       "close": 56.94,
       "change_pct": -2.65,
-      "volume": 7179339,
+      "volume": 7180700,
       "name": "U.S. Bancorp",
       "sector": "Financials",
       "market_cap_b": 88.72
@@ -5225,7 +5229,7 @@
       "date": "2026-12-03",
       "close": 430.33,
       "change_pct": -0.64,
-      "volume": 5539837,
+      "volume": 5586400,
       "name": "Visa Inc.",
       "sector": "Financials",
       "market_cap_b": 802.91
@@ -5236,7 +5240,7 @@
       "date": "2026-12-03",
       "close": 267.48,
       "change_pct": -1.73,
-      "volume": 1745173,
+      "volume": 1893300,
       "name": "Veeva Systems",
       "sector": "Health Care",
       "market_cap_b": 43.31
@@ -5247,7 +5251,7 @@
       "date": "2026-12-03",
       "close": 24.43,
       "change_pct": -0.33,
-      "volume": 10532850,
+      "volume": 10535400,
       "name": "Vici Properties",
       "sector": "Real Estate",
       "market_cap_b": 26.9
@@ -5258,7 +5262,7 @@
       "date": "2026-12-03",
       "close": 356.86,
       "change_pct": 0.04,
-      "volume": 2230528,
+      "volume": 2240800,
       "name": "Valero Energy",
       "sector": "Energy",
       "market_cap_b": 99.52
@@ -5269,7 +5273,7 @@
       "date": "2026-12-03",
       "close": 119.74,
       "change_pct": -0.26,
-      "volume": 1118669,
+      "volume": 1119100,
       "name": "Veralto",
       "sector": "Industrials",
       "market_cap_b": 29.11
@@ -5280,7 +5284,7 @@
       "date": "2026-12-03",
       "close": 290.05,
       "change_pct": 1.22,
-      "volume": 1123960,
+      "volume": 1211200,
       "name": "Vulcan Materials Company",
       "sector": "Materials",
       "market_cap_b": 37.23
@@ -5291,7 +5295,7 @@
       "date": "2026-12-03",
       "close": 65.44,
       "change_pct": 0.46,
-      "volume": 5419907,
+      "volume": 5577600,
       "name": "Vivmark Residential",
       "sector": "Real Estate",
       "market_cap_b": 50.7
@@ -5302,7 +5306,7 @@
       "date": "2026-12-03",
       "close": 196.76,
       "change_pct": -4.09,
-      "volume": 1371685,
+      "volume": 1371700,
       "name": "Verisk Analytics",
       "sector": "Industrials",
       "market_cap_b": 25.24
@@ -5313,7 +5317,7 @@
       "date": "2026-12-03",
       "close": 326.59,
       "change_pct": -2.24,
-      "volume": 769645,
+      "volume": 820300,
       "name": "Verisign",
       "sector": "Information Technology",
       "market_cap_b": 29.3
@@ -5324,7 +5328,7 @@
       "date": "2026-12-03",
       "close": 205.54,
       "change_pct": 1.27,
-      "volume": 4381567,
+      "volume": 4391600,
       "name": "Vertiv",
       "sector": "Industrials",
       "market_cap_b": 79.15
@@ -5335,7 +5339,7 @@
       "date": "2026-12-03",
       "close": 532.75,
       "change_pct": -1.32,
-      "volume": 977015,
+      "volume": 1050100,
       "name": "Vertex Pharmaceuticals",
       "sector": "Health Care",
       "market_cap_b": 135.07
@@ -5346,7 +5350,7 @@
       "date": "2026-12-03",
       "close": 133.72,
       "change_pct": -0.31,
-      "volume": 3406660,
+      "volume": 3415900,
       "name": "Vistra Corp.",
       "sector": "Utilities",
       "market_cap_b": 45.38
@@ -5357,7 +5361,7 @@
       "date": "2026-12-03",
       "close": 88.89,
       "change_pct": 0.68,
-      "volume": 2934266,
+      "volume": 2940500,
       "name": "Ventas",
       "sector": "Real Estate",
       "market_cap_b": 47.01
@@ -5368,7 +5372,7 @@
       "date": "2026-12-03",
       "close": 19.87,
       "change_pct": 0.56,
-      "volume": 5940724,
+      "volume": 6006100,
       "name": "Viatris",
       "sector": "Health Care",
       "market_cap_b": 22.78
@@ -5379,7 +5383,7 @@
       "date": "2026-12-03",
       "close": 71.52,
       "change_pct": 1.82,
-      "volume": 3041369,
+      "volume": 3081900,
       "name": "Vylor",
       "sector": "Consumer Staples",
       "market_cap_b": 47.73
@@ -5390,7 +5394,7 @@
       "date": "2026-12-03",
       "close": 47.43,
       "change_pct": -0.82,
-      "volume": 13001608,
+      "volume": 13239500,
       "name": "Verizon",
       "sector": "Communication Services",
       "market_cap_b": 196.58
@@ -5401,7 +5405,7 @@
       "date": "2026-12-03",
       "close": 301.96,
       "change_pct": 0.88,
-      "volume": 704109,
+      "volume": 705100,
       "name": "Wabtec",
       "sector": "Industrials",
       "market_cap_b": 50.67
@@ -5412,7 +5416,7 @@
       "date": "2026-12-03",
       "close": 484.15,
       "change_pct": 0.74,
-      "volume": 938411,
+      "volume": 938400,
       "name": "Waters Corporation",
       "sector": "Health Care",
       "market_cap_b": 95.15
@@ -5430,7 +5434,7 @@
       "date": "2026-12-03",
       "close": 170.55,
       "change_pct": -3.18,
-      "volume": 2491971,
+      "volume": 2492200,
       "name": "Workday, Inc.",
       "sector": "Information Technology",
       "market_cap_b": 40.59
@@ -5441,7 +5445,7 @@
       "date": "2026-12-03",
       "close": 329.78,
       "change_pct": 2.04,
-      "volume": 4713304,
+      "volume": 4845600,
       "name": "Western Digital",
       "sector": "Information Technology",
       "market_cap_b": 123.44
@@ -5452,7 +5456,7 @@
       "date": "2026-12-03",
       "close": 119.33,
       "change_pct": 0.49,
-      "volume": 2014099,
+      "volume": 2014100,
       "name": "WEC Energy Group",
       "sector": "Utilities",
       "market_cap_b": 39.26
@@ -5463,7 +5467,7 @@
       "date": "2026-12-03",
       "close": 250.74,
       "change_pct": 2.24,
-      "volume": 2419017,
+      "volume": 2426000,
       "name": "Welltower",
       "sector": "Real Estate",
       "market_cap_b": 183.95
@@ -5474,7 +5478,7 @@
       "date": "2026-12-03",
       "close": 81.06,
       "change_pct": -0.98,
-      "volume": 11648618,
+      "volume": 11684300,
       "name": "Wells Fargo",
       "sector": "Financials",
       "market_cap_b": 243.33
@@ -5485,7 +5489,7 @@
       "date": "2026-12-03",
       "close": 242.12,
       "change_pct": -0.95,
-      "volume": 1899320,
+      "volume": 1921300,
       "name": "Waste Management",
       "sector": "Industrials",
       "market_cap_b": 96.28
@@ -5496,7 +5500,7 @@
       "date": "2026-12-03",
       "close": 73.83,
       "change_pct": 2.13,
-      "volume": 12223407,
+      "volume": 12975300,
       "name": "Williams Companies",
       "sector": "Energy",
       "market_cap_b": 92.3
@@ -5507,7 +5511,7 @@
       "date": "2026-12-03",
       "close": 126.04,
       "change_pct": -0.47,
-      "volume": 14546855,
+      "volume": 14902300,
       "name": "Walmart",
       "sector": "Consumer Staples",
       "market_cap_b": 999.97
@@ -5518,7 +5522,7 @@
       "date": "2026-12-03",
       "close": 76.63,
       "change_pct": -0.92,
-      "volume": 1245308,
+      "volume": 1263900,
       "name": "W. R. Berkley Corporation",
       "sector": "Financials",
       "market_cap_b": 28.47
@@ -5529,7 +5533,7 @@
       "date": "2026-12-03",
       "close": 192.95,
       "change_pct": 0.49,
-      "volume": 1950189,
+      "volume": 1950200,
       "name": "Williams-Sonoma, Inc.",
       "sector": "Consumer Discretionary",
       "market_cap_b": 22.59
@@ -5540,7 +5544,7 @@
       "date": "2026-12-03",
       "close": 365.77,
       "change_pct": 0.34,
-      "volume": 660721,
+      "volume": 712600,
       "name": "West Pharmaceutical Services",
       "sector": "Health Care",
       "market_cap_b": 25.48
@@ -5551,7 +5555,7 @@
       "date": "2026-12-03",
       "close": 353.24,
       "change_pct": -0.2,
-      "volume": 445230,
+      "volume": 445200,
       "name": "Willis Towers Watson",
       "sector": "Financials",
       "market_cap_b": 32.57
@@ -5562,7 +5566,7 @@
       "date": "2026-12-03",
       "close": 20.77,
       "change_pct": 0.78,
-      "volume": 8131429,
+      "volume": 8182900,
       "name": "Weyerhaeuser",
       "sector": "Real Estate",
       "market_cap_b": 14.96
@@ -5573,7 +5577,7 @@
       "date": "2026-12-03",
       "close": 81.9,
       "change_pct": -0.45,
-      "volume": 1457851,
+      "volume": 1515500,
       "name": "Wynn Resorts",
       "sector": "Consumer Discretionary",
       "market_cap_b": 8.4
@@ -5584,7 +5588,7 @@
       "date": "2026-12-03",
       "close": 82.41,
       "change_pct": 0.48,
-      "volume": 6952460,
+      "volume": 6952500,
       "name": "Xcel Energy",
       "sector": "Utilities",
       "market_cap_b": 52.9
@@ -5595,7 +5599,7 @@
       "date": "2026-12-03",
       "close": 161.37,
       "change_pct": -1.04,
-      "volume": 8260764,
+      "volume": 10185300,
       "name": "ExxonMobil",
       "sector": "Energy",
       "market_cap_b": 658.26
@@ -5606,7 +5610,7 @@
       "date": "2026-12-03",
       "close": 100.12,
       "change_pct": 2.02,
-      "volume": 2531601,
+      "volume": 2539200,
       "name": "Xylem Inc.",
       "sector": "Industrials",
       "market_cap_b": 22.96
@@ -5617,7 +5621,7 @@
       "date": "2026-12-03",
       "close": 78.12,
       "change_pct": -2.12,
-      "volume": 8738860,
+      "volume": 8771900,
       "name": "Block, Inc.",
       "sector": "Financials",
       "market_cap_b": 47.23
@@ -5628,7 +5632,7 @@
       "date": "2026-12-03",
       "close": 166.93,
       "change_pct": 1.07,
-      "volume": 1195360,
+      "volume": 1199000,
       "name": "Yum! Brands",
       "sector": "Consumer Discretionary",
       "market_cap_b": 44.78
@@ -5639,7 +5643,7 @@
       "date": "2026-12-03",
       "close": 106.09,
       "change_pct": 0.35,
-      "volume": 1472284,
+      "volume": 1472300,
       "name": "Zimmer Biomet",
       "sector": "Health Care",
       "market_cap_b": 20.08
@@ -5650,7 +5654,7 @@
       "date": "2026-12-03",
       "close": 328.89,
       "change_pct": -0.17,
-      "volume": 294575,
+      "volume": 294700,
       "name": "Zebra Technologies",
       "sector": "Information Technology",
       "market_cap_b": 15.49
@@ -5661,7 +5665,7 @@
       "date": "2026-12-03",
       "close": 302.75,
       "change_pct": 14.27,
-      "volume": 6910749,
+      "volume": 6951800,
       "name": null,
       "sector": null,
       "market_cap_b": 49.69
@@ -5672,7 +5676,7 @@
       "date": "2026-12-03",
       "close": 78.59,
       "change_pct": 0.76,
-      "volume": 4721778,
+      "volume": 4840600,
       "name": "Zoetis",
       "sector": "Health Care",
       "market_cap_b": 31.93
