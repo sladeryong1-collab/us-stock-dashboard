@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T13:03:06.322297+09:00",
+  "last_updated": "2026-12-06T12:41:34.783514+09:00",
   "count": 517,
   "rows": [
     {
@@ -378,10 +378,14 @@
     },
     {
       "ticker": "AON",
-      "status": "no_data",
+      "status": "ok",
+      "date": "2026-12-04",
+      "close": 333.37,
+      "change_pct": -0.45,
+      "volume": 1214800,
       "name": "Aon plc",
       "sector": "Financials",
-      "market_cap_b": null
+      "market_cap_b": 70.73
     },
     {
       "ticker": "AOS",
@@ -634,7 +638,7 @@
       "volume": 2770700,
       "name": "Best Buy",
       "sector": "Consumer Discretionary",
-      "market_cap_b": 22.15
+      "market_cap_b": 22.04
     },
     {
       "ticker": "BDX",
@@ -920,7 +924,7 @@
       "volume": 1215300,
       "name": null,
       "sector": null,
-      "market_cap_b": 53.06
+      "market_cap_b": 53.0
     },
     {
       "ticker": "CCI",
@@ -1305,7 +1309,7 @@
       "volume": 10955700,
       "name": "Salesforce",
       "sector": "Information Technology",
-      "market_cap_b": 148.33
+      "market_cap_b": 143.46
     },
     {
       "ticker": "CRWD",
@@ -1503,7 +1507,7 @@
       "volume": 3619700,
       "name": "Dollar General",
       "sector": "Consumer Staples",
-      "market_cap_b": 30.48
+      "market_cap_b": 30.17
     },
     {
       "ticker": "DGX",
@@ -2071,7 +2075,7 @@
       "volume": 2348200,
       "name": null,
       "sector": null,
-      "market_cap_b": 43.88
+      "market_cap_b": 43.87
     },
     {
       "ticker": "FERG",
@@ -3072,7 +3076,7 @@
       "volume": 8118100,
       "name": "Kroger",
       "sector": "Consumer Staples",
-      "market_cap_b": 41.52
+      "market_cap_b": 40.98
     },
     {
       "ticker": "L",
@@ -3380,7 +3384,7 @@
       "volume": 7612000,
       "name": "Medtronic",
       "sector": "Health Care",
-      "market_cap_b": 120.32
+      "market_cap_b": 115.35
     },
     {
       "ticker": "MELI",
@@ -3556,7 +3560,7 @@
       "volume": 28971100,
       "name": "Marvell Technology",
       "sector": "Information Technology",
-      "market_cap_b": 136.68
+      "market_cap_b": 136.72
     },
     {
       "ticker": "MS",
@@ -3611,7 +3615,7 @@
       "volume": 63959000,
       "name": null,
       "sector": null,
-      "market_cap_b": 27.4
+      "market_cap_b": 27.42
     },
     {
       "ticker": "MTB",
@@ -3787,7 +3791,7 @@
       "volume": 2007600,
       "name": "NetApp",
       "sector": "Information Technology",
-      "market_cap_b": 33.87
+      "market_cap_b": 33.7
     },
     {
       "ticker": "NTRS",
@@ -3853,7 +3857,7 @@
       "volume": 3361700,
       "name": "News Corp (Class A)",
       "sector": "Communication Services",
-      "market_cap_b": 14.05
+      "market_cap_b": 14.04
     },
     {
       "ticker": "NXPI",
@@ -3908,7 +3912,7 @@
       "volume": 3301100,
       "name": "Okta, Inc.",
       "sector": "Information Technology",
-      "market_cap_b": 39.93
+      "market_cap_b": 39.96
     },
     {
       "ticker": "OMC",
@@ -4898,7 +4902,7 @@
       "volume": 7616600,
       "name": "TJX Companies",
       "sector": "Consumer Discretionary",
-      "market_cap_b": 153.37
+      "market_cap_b": 151.9
     },
     {
       "ticker": "TKO",
@@ -4964,7 +4968,7 @@
       "volume": 1376200,
       "name": "Targa Resources",
       "sector": "Energy",
-      "market_cap_b": 66.96
+      "market_cap_b": 66.93
     },
     {
       "ticker": "TRI",
@@ -5162,7 +5166,7 @@
       "volume": 1123000,
       "name": "Ulta Beauty",
       "sector": "Consumer Discretionary",
-      "market_cap_b": 28.81
+      "market_cap_b": 28.29
     },
     {
       "ticker": "UNH",
@@ -5510,7 +5514,7 @@
       "volume": 20182000,
       "name": "Walmart",
       "sector": "Consumer Staples",
-      "market_cap_b": 1005.68
+      "market_cap_b": 1003.75
     },
     {
       "ticker": "WRB",
