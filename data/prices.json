@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T12:41:34.783514+09:00",
+  "last_updated": "2026-12-07T12:59:46.788704+09:00",
   "count": 517,
   "rows": [
     {
@@ -301,14 +301,10 @@
     },
     {
       "ticker": "AMD",
-      "status": "ok",
-      "date": "2026-12-04",
-      "close": 451.14,
-      "change_pct": -8.01,
-      "volume": 34571500,
+      "status": "no_data",
       "name": "Advanced Micro Devices",
       "sector": "Information Technology",
-      "market_cap_b": 746.67
+      "market_cap_b": null
     },
     {
       "ticker": "AME",
