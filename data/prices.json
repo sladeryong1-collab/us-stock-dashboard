@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T21:07:19.701519+09:00",
+  "last_updated": "2026-12-13T18:54:11.851519+09:00",
   "count": 517,
   "rows": [
     {
@@ -155,13 +155,6 @@
       "name": "American Electric Power",
       "sector": "Utilities",
       "market_cap_b": 65.98
-    },
-    {
-      "ticker": "AES",
-      "status": "no_data",
-      "name": "AES Corporation",
-      "sector": "Utilities",
-      "market_cap_b": null
     },
     {
       "ticker": "AFL",
@@ -579,7 +572,7 @@
       "volume": 497800,
       "name": "AutoZone",
       "sector": "Consumer Discretionary",
-      "market_cap_b": 50.95
+      "market_cap_b": 50.44
     },
     {
       "ticker": "BA",
@@ -865,7 +858,7 @@
       "volume": 459400,
       "name": "Casey's",
       "sector": "Consumer Staples",
-      "market_cap_b": 27.35
+      "market_cap_b": 27.3
     },
     {
       "ticker": "CAT",
@@ -920,7 +913,7 @@
       "volume": 1335800,
       "name": null,
       "sector": null,
-      "market_cap_b": 51.38
+      "market_cap_b": 51.42
     },
     {
       "ticker": "CCI",
@@ -1019,7 +1012,7 @@
       "volume": 1955100,
       "name": "C.H. Robinson",
       "sector": "Industrials",
-      "market_cap_b": 16.57
+      "market_cap_b": 16.58
     },
     {
       "ticker": "CHTR",
@@ -1052,7 +1045,7 @@
       "volume": 9774500,
       "name": "Ciena",
       "sector": "Information Technology",
-      "market_cap_b": 34.46
+      "market_cap_b": 34.45
     },
     {
       "ticker": "CINF",
@@ -1206,7 +1199,7 @@
       "volume": 3916400,
       "name": "Cooper Companies (The)",
       "sector": "Health Care",
-      "market_cap_b": 11.55
+      "market_cap_b": 11.37
     },
     {
       "ticker": "COP",
@@ -1239,7 +1232,7 @@
       "volume": 2457900,
       "name": "Costco",
       "sector": "Consumer Staples",
-      "market_cap_b": 464.79
+      "market_cap_b": 465.49
     },
     {
       "ticker": "CPAY",
@@ -1261,7 +1254,7 @@
       "volume": 11757400,
       "name": "Copart",
       "sector": "Industrials",
-      "market_cap_b": 29.66
+      "market_cap_b": 27.93
     },
     {
       "ticker": "CPT",
@@ -1492,7 +1485,7 @@
       "volume": 14575400,
       "name": "Dell Technologies",
       "sector": "Information Technology",
-      "market_cap_b": 191.25
+      "market_cap_b": 187.56
     },
     {
       "ticker": "DG",
@@ -2071,7 +2064,7 @@
       "volume": 31781300,
       "name": null,
       "sector": null,
-      "market_cap_b": 43.61
+      "market_cap_b": 43.6
     },
     {
       "ticker": "FERG",
@@ -2247,7 +2240,7 @@
       "volume": 4427600,
       "name": "GoDaddy",
       "sector": "Information Technology",
-      "market_cap_b": 12.47
+      "market_cap_b": 11.71
     },
     {
       "ticker": "GE",
@@ -2577,7 +2570,7 @@
       "volume": 12063900,
       "name": "HP Inc.",
       "sector": "Information Technology",
-      "market_cap_b": 25.6
+      "market_cap_b": 25.15
     },
     {
       "ticker": "HRL",
@@ -2907,7 +2900,7 @@
       "volume": 1746300,
       "name": "Jabil",
       "sector": "Information Technology",
-      "market_cap_b": 23.99
+      "market_cap_b": 23.92
     },
     {
       "ticker": "JCI",
@@ -3226,7 +3219,7 @@
       "volume": 4810800,
       "name": "Lululemon Athletica",
       "sector": "Consumer Discretionary",
-      "market_cap_b": 11.08
+      "market_cap_b": 10.33
     },
     {
       "ticker": "LUV",
@@ -3611,7 +3604,7 @@
       "volume": 29324500,
       "name": null,
       "sector": null,
-      "market_cap_b": 25.61
+      "market_cap_b": 25.87
     },
     {
       "ticker": "MTB",
@@ -3820,7 +3813,7 @@
       "volume": 272607300,
       "name": "Nvidia",
       "sector": "Information Technology",
-      "market_cap_b": 3079.47
+      "market_cap_b": 3060.72
     },
     {
       "ticker": "NVR",
@@ -3842,7 +3835,7 @@
       "volume": 1556800,
       "name": "News Corp (Class B)",
       "sector": "Communication Services",
-      "market_cap_b": 15.72
+      "market_cap_b": 15.71
     },
     {
       "ticker": "NWSA",
@@ -3985,7 +3978,7 @@
       "volume": 3404200,
       "name": "Everpure",
       "sector": "Information Technology",
-      "market_cap_b": 35.07
+      "market_cap_b": 35.21
     },
     {
       "ticker": "PANW",
@@ -4395,6 +4388,17 @@
       "market_cap_b": 29.04
     },
     {
+      "ticker": "RKT",
+      "status": "ok",
+      "date": "2026-12-11",
+      "close": 15.54,
+      "change_pct": 4.51,
+      "volume": 36866900,
+      "name": "Rocket Companies",
+      "sector": "Financials",
+      "market_cap_b": 44.1
+    },
+    {
       "ticker": "RL",
       "status": "ok",
       "date": "2026-12-11",
@@ -4458,7 +4462,7 @@
       "volume": 3255600,
       "name": "Ross Stores",
       "sector": "Consumer Discretionary",
-      "market_cap_b": 60.8
+      "market_cap_b": 60.53
     },
     {
       "ticker": "RSG",
@@ -4593,6 +4597,17 @@
       "market_cap_b": 14.23
     },
     {
+      "ticker": "SN",
+      "status": "ok",
+      "date": "2026-12-11",
+      "close": 241.23,
+      "change_pct": -2.27,
+      "volume": 2705200,
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "market_cap_b": 33.99
+    },
+    {
       "ticker": "SNA",
       "status": "ok",
       "date": "2026-12-11",
@@ -4623,7 +4638,7 @@
       "volume": 2622400,
       "name": "Synopsys",
       "sector": "Information Technology",
-      "market_cap_b": 83.36
+      "market_cap_b": 82.88
     },
     {
       "ticker": "SO",
@@ -4833,13 +4848,6 @@
       "name": "Teledyne Technologies",
       "sector": "Information Technology",
       "market_cap_b": 30.21
-    },
-    {
-      "ticker": "TECH",
-      "status": "no_data",
-      "name": "Bio-Techne",
-      "sector": "Health Care",
-      "market_cap_b": null
     },
     {
       "ticker": "TEL",
@@ -5224,7 +5232,7 @@
       "volume": 5951200,
       "name": "Visa Inc.",
       "sector": "Financials",
-      "market_cap_b": 801.17
+      "market_cap_b": 800.53
     },
     {
       "ticker": "VEEV",
@@ -5235,7 +5243,7 @@
       "volume": 1292000,
       "name": "Veeva Systems",
       "sector": "Health Care",
-      "market_cap_b": 42.84
+      "market_cap_b": 43.34
     },
     {
       "ticker": "VICI",
@@ -5411,7 +5419,7 @@
       "volume": 677700,
       "name": "Waters Corporation",
       "sector": "Health Care",
-      "market_cap_b": 90.56
+      "market_cap_b": 45.29
     },
     {
       "ticker": "WBD",
