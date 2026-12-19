@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-18T10:56:20.300235+09:00",
+  "last_updated": "2026-12-19T10:52:36.005846+09:00",
   "count": 517,
   "rows": [
     {
       "ticker": "A",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1624220,
+      "volume": 3386022,
       "name": "Agilent Technologies",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -16,10 +16,10 @@
     {
       "ticker": "AAPL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 61762618,
+      "volume": 145365100,
       "name": "Apple Inc.",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -27,10 +27,10 @@
     {
       "ticker": "ABBV",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4711385,
+      "volume": 11179450,
       "name": "AbbVie",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -38,10 +38,10 @@
     {
       "ticker": "ABNB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3680174,
+      "volume": 10668503,
       "name": "Airbnb",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -49,10 +49,10 @@
     {
       "ticker": "ABT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6141713,
+      "volume": 17449124,
       "name": "Abbott Laboratories",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -60,10 +60,10 @@
     {
       "ticker": "ACGL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2936763,
+      "volume": 8427753,
       "name": "Arch Capital Group",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -71,10 +71,10 @@
     {
       "ticker": "ACN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 11658830,
+      "volume": 23012653,
       "name": "Accenture",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -82,10 +82,10 @@
     {
       "ticker": "ADBE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4791621,
+      "volume": 10502198,
       "name": "Adobe Inc.",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -93,10 +93,10 @@
     {
       "ticker": "ADI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5181121,
+      "volume": 11482525,
       "name": "Analog Devices",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -104,10 +104,10 @@
     {
       "ticker": "ADM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3317234,
+      "volume": 9684378,
       "name": "Archer Daniels Midland",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -115,10 +115,10 @@
     {
       "ticker": "ADP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2423406,
+      "volume": 5802682,
       "name": "Automatic Data Processing",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -126,10 +126,10 @@
     {
       "ticker": "ADSK",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1998369,
+      "volume": 5221482,
       "name": "Autodesk",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -137,10 +137,10 @@
     {
       "ticker": "AEE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3176169,
+      "volume": 2955130,
       "name": "Ameren",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -148,10 +148,10 @@
     {
       "ticker": "AEP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4558457,
+      "volume": 8045228,
       "name": "American Electric Power",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -159,10 +159,10 @@
     {
       "ticker": "AFL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2829328,
+      "volume": 5331783,
       "name": "Aflac",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -170,10 +170,10 @@
     {
       "ticker": "AIG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3831289,
+      "volume": 7200208,
       "name": "American International Group",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -181,10 +181,10 @@
     {
       "ticker": "AIZ",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 310647,
+      "volume": 889044,
       "name": "Assurant",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -192,10 +192,10 @@
     {
       "ticker": "AJG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1543147,
+      "volume": 2676269,
       "name": "Arthur J. Gallagher & Co.",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -203,10 +203,10 @@
     {
       "ticker": "AKAM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4873102,
+      "volume": 8428744,
       "name": "Akamai Technologies",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -214,10 +214,10 @@
     {
       "ticker": "ALB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2310257,
+      "volume": 6392071,
       "name": "Albemarle Corporation",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -225,10 +225,10 @@
     {
       "ticker": "ALGN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 707933,
+      "volume": 870459,
       "name": "Align Technology",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -236,10 +236,10 @@
     {
       "ticker": "ALL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2403348,
+      "volume": 5432107,
       "name": "Allstate",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -247,10 +247,10 @@
     {
       "ticker": "ALLE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 760342,
+      "volume": 1546543,
       "name": "Allegion",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -258,10 +258,10 @@
     {
       "ticker": "ALNY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2505807,
+      "volume": 15769311,
       "name": null,
       "sector": null,
       "market_cap_b": NaN
@@ -269,10 +269,10 @@
     {
       "ticker": "AMAT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8339619,
+      "volume": 15658593,
       "name": "Applied Materials",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -280,10 +280,10 @@
     {
       "ticker": "AMCR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6090688,
+      "volume": 7649773,
       "name": "Amcor",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -291,10 +291,10 @@
     {
       "ticker": "AMD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 30957873,
+      "volume": 34842057,
       "name": "Advanced Micro Devices",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -302,10 +302,10 @@
     {
       "ticker": "AME",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1381704,
+      "volume": 2651889,
       "name": "Ametek",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -313,10 +313,10 @@
     {
       "ticker": "AMGN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2937201,
+      "volume": 8832985,
       "name": "Amgen",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -324,10 +324,10 @@
     {
       "ticker": "AMP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 582542,
+      "volume": 1570418,
       "name": "Ameriprise Financial",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -335,10 +335,10 @@
     {
       "ticker": "AMT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2988521,
+      "volume": 5696217,
       "name": "American Tower",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -346,10 +346,10 @@
     {
       "ticker": "AMZN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 47356451,
+      "volume": 89533887,
       "name": "Amazon",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -357,10 +357,10 @@
     {
       "ticker": "ANET",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8705845,
+      "volume": 15025483,
       "name": "Arista Networks",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -368,10 +368,10 @@
     {
       "ticker": "AON",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1036191,
+      "volume": 1909376,
       "name": "Aon plc",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -379,10 +379,10 @@
     {
       "ticker": "AOS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1887509,
+      "volume": 3418806,
       "name": "A. O. Smith",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -390,10 +390,10 @@
     {
       "ticker": "APA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6244785,
+      "volume": 11347531,
       "name": "APA Corporation",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -401,10 +401,10 @@
     {
       "ticker": "APD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1903692,
+      "volume": 2376475,
       "name": "Air Products",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -412,10 +412,10 @@
     {
       "ticker": "APH",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 21031536,
+      "volume": 28893531,
       "name": "Amphenol",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -423,10 +423,10 @@
     {
       "ticker": "APO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5173337,
+      "volume": 5999616,
       "name": "Apollo Global Management",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -434,10 +434,10 @@
     {
       "ticker": "APP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4180245,
+      "volume": 13204846,
       "name": "AppLovin",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -445,10 +445,10 @@
     {
       "ticker": "APTV",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3735073,
+      "volume": 7548647,
       "name": "Aptiv",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -456,10 +456,10 @@
     {
       "ticker": "ARE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3574078,
+      "volume": 47932899,
       "name": "Alexandria Real Estate Equities",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -467,10 +467,10 @@
     {
       "ticker": "ARES",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2456637,
+      "volume": 3700507,
       "name": "Ares Management",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -478,10 +478,10 @@
     {
       "ticker": "ARM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 12668428,
+      "volume": 7115303,
       "name": null,
       "sector": null,
       "market_cap_b": NaN
@@ -489,10 +489,10 @@
     {
       "ticker": "ASML",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1841775,
+      "volume": 2592529,
       "name": null,
       "sector": null,
       "market_cap_b": NaN
@@ -500,10 +500,10 @@
     {
       "ticker": "ATO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1596976,
+      "volume": 2382975,
       "name": "Atmos Energy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -511,10 +511,10 @@
     {
       "ticker": "AVGO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 41039347,
+      "volume": 99068580,
       "name": "Broadcom",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -522,10 +522,10 @@
     {
       "ticker": "AVY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 666428,
+      "volume": 1265215,
       "name": "Avery Dennison",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -533,10 +533,10 @@
     {
       "ticker": "AWK",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1883623,
+      "volume": 3514671,
       "name": "American Water Works",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -544,10 +544,10 @@
     {
       "ticker": "AXON",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1735507,
+      "volume": 3292651,
       "name": "Axon Enterprise",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -555,10 +555,10 @@
     {
       "ticker": "AXP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2922586,
+      "volume": 5544481,
       "name": "American Express",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -566,10 +566,10 @@
     {
       "ticker": "AZO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 151830,
+      "volume": 300507,
       "name": "AutoZone",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -577,10 +577,10 @@
     {
       "ticker": "BA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8946304,
+      "volume": 13798532,
       "name": "Boeing",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -588,10 +588,10 @@
     {
       "ticker": "BAC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 53179914,
+      "volume": 85928372,
       "name": "Bank of America",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -599,10 +599,10 @@
     {
       "ticker": "BALL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2119424,
+      "volume": 5821151,
       "name": "Ball Corporation",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -610,10 +610,10 @@
     {
       "ticker": "BAX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4994345,
+      "volume": 6783589,
       "name": "Baxter International",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -621,10 +621,10 @@
     {
       "ticker": "BBY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2783680,
+      "volume": 7219850,
       "name": "Best Buy",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -632,10 +632,10 @@
     {
       "ticker": "BDX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1745103,
+      "volume": 2749947,
       "name": "Becton Dickinson",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -643,10 +643,10 @@
     {
       "ticker": "BE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 15751274,
+      "volume": 10462624,
       "name": "Bloom Energy",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -654,10 +654,10 @@
     {
       "ticker": "BEN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3445713,
+      "volume": 5627861,
       "name": "Franklin Resources",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -665,10 +665,10 @@
     {
       "ticker": "BF-B",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2216357,
+      "volume": 5126563,
       "name": "Brown–Forman",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -676,10 +676,10 @@
     {
       "ticker": "BG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1470921,
+      "volume": 4205733,
       "name": "Bunge Global",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -687,10 +687,10 @@
     {
       "ticker": "BIIB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1362786,
+      "volume": 3760925,
       "name": "Biogen",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -698,10 +698,10 @@
     {
       "ticker": "BKNG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8509807,
+      "volume": 16091158,
       "name": "Booking Holdings",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -709,10 +709,10 @@
     {
       "ticker": "BKR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 9305731,
+      "volume": 20398928,
       "name": "Baker Hughes",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -720,10 +720,10 @@
     {
       "ticker": "BLK",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 785876,
+      "volume": 1962544,
       "name": "BlackRock",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -731,10 +731,10 @@
     {
       "ticker": "BMY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 17884310,
+      "volume": 26380558,
       "name": "Bristol Myers Squibb",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -742,10 +742,10 @@
     {
       "ticker": "BNY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2961311,
+      "volume": 6084848,
       "name": "BNY Mellon",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -753,10 +753,10 @@
     {
       "ticker": "BR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1262567,
+      "volume": 3814326,
       "name": "Broadridge Financial Solutions",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -764,10 +764,10 @@
     {
       "ticker": "BRK-B",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5579386,
+      "volume": 24576854,
       "name": "Berkshire Hathaway",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -775,10 +775,10 @@
     {
       "ticker": "BRO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2309894,
+      "volume": 4504284,
       "name": "Brown & Brown",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -786,10 +786,10 @@
     {
       "ticker": "BSX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 18693501,
+      "volume": 26916118,
       "name": "Boston Scientific",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -797,10 +797,10 @@
     {
       "ticker": "BX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5035342,
+      "volume": 16924584,
       "name": "Blackstone Inc.",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -808,10 +808,10 @@
     {
       "ticker": "BXP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1250392,
+      "volume": 2018365,
       "name": "BXP, Inc.",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -819,10 +819,10 @@
     {
       "ticker": "C",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 12126344,
+      "volume": 22426173,
       "name": "Citigroup",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -830,10 +830,10 @@
     {
       "ticker": "CAH",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2616046,
+      "volume": 3692774,
       "name": "Cardinal Health",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -841,10 +841,10 @@
     {
       "ticker": "CARR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 17701837,
+      "volume": 16797439,
       "name": "Carrier Global",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -852,10 +852,10 @@
     {
       "ticker": "CASY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 423742,
+      "volume": 901214,
       "name": "Casey's",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -863,10 +863,10 @@
     {
       "ticker": "CAT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3590720,
+      "volume": 6087701,
       "name": "Caterpillar Inc.",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -874,10 +874,10 @@
     {
       "ticker": "CB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2233893,
+      "volume": 3890465,
       "name": "Chubb Limited",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -885,10 +885,10 @@
     {
       "ticker": "CBOE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 859427,
+      "volume": 1610471,
       "name": "Cboe Global Markets",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -896,10 +896,10 @@
     {
       "ticker": "CBRE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2023514,
+      "volume": 4504362,
       "name": "CBRE Group",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -907,10 +907,10 @@
     {
       "ticker": "CCEP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1856865,
+      "volume": 4746086,
       "name": null,
       "sector": null,
       "market_cap_b": NaN
@@ -918,10 +918,10 @@
     {
       "ticker": "CCI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5291217,
+      "volume": 6398904,
       "name": "Crown Castle",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -929,10 +929,10 @@
     {
       "ticker": "CCL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 24067045,
+      "volume": 75401685,
       "name": "Carnival Corporation",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -940,10 +940,10 @@
     {
       "ticker": "CDNS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2176988,
+      "volume": 4165354,
       "name": "Cadence Design Systems",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -951,10 +951,10 @@
     {
       "ticker": "CDW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1586496,
+      "volume": 2992791,
       "name": "CDW Corporation",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -962,10 +962,10 @@
     {
       "ticker": "CEG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5062263,
+      "volume": 9491367,
       "name": "Constellation Energy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -973,10 +973,10 @@
     {
       "ticker": "CF",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2078428,
+      "volume": 5696467,
       "name": "CF Industries",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -984,10 +984,10 @@
     {
       "ticker": "CFG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5060129,
+      "volume": 6654727,
       "name": "Citizens Financial Group",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -995,10 +995,10 @@
     {
       "ticker": "CHD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1718446,
+      "volume": 4253116,
       "name": "Church & Dwight",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -1006,10 +1006,10 @@
     {
       "ticker": "CHRW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1717061,
+      "volume": 4704145,
       "name": "C.H. Robinson",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -1017,10 +1017,10 @@
     {
       "ticker": "CHTR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2555713,
+      "volume": 5053817,
       "name": "Charter Communications",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -1028,10 +1028,10 @@
     {
       "ticker": "CI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3215408,
+      "volume": 3889903,
       "name": "Cigna",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -1039,10 +1039,10 @@
     {
       "ticker": "CIEN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4139156,
+      "volume": 3278104,
       "name": "Ciena",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -1050,10 +1050,10 @@
     {
       "ticker": "CINF",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 504500,
+      "volume": 1552636,
       "name": "Cincinnati Financial",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -1061,10 +1061,10 @@
     {
       "ticker": "CL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4387160,
+      "volume": 12734845,
       "name": "Colgate-Palmolive",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -1072,10 +1072,10 @@
     {
       "ticker": "CLX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1905492,
+      "volume": 3685384,
       "name": "Clorox",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -1083,10 +1083,10 @@
     {
       "ticker": "CMCSA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 28392172,
+      "volume": 76013653,
       "name": "Comcast",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -1094,10 +1094,10 @@
     {
       "ticker": "CME",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1884563,
+      "volume": 3764295,
       "name": "CME Group",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -1105,10 +1105,10 @@
     {
       "ticker": "CMG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 23073334,
+      "volume": 35685670,
       "name": "Chipotle Mexican Grill",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -1116,10 +1116,10 @@
     {
       "ticker": "CMI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1318255,
+      "volume": 2693463,
       "name": "Cummins",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -1127,10 +1127,10 @@
     {
       "ticker": "CMS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4091448,
+      "volume": 4127540,
       "name": "CMS Energy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -1138,10 +1138,10 @@
     {
       "ticker": "CNC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5313556,
+      "volume": 11780380,
       "name": "Centene Corporation",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -1149,10 +1149,10 @@
     {
       "ticker": "CNP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6061988,
+      "volume": 8540991,
       "name": "CenterPoint Energy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -1160,10 +1160,10 @@
     {
       "ticker": "COF",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6134975,
+      "volume": 8542691,
       "name": "Capital One",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -1171,10 +1171,10 @@
     {
       "ticker": "COHR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 7373539,
+      "volume": 8237175,
       "name": "Coherent Corp.",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -1182,10 +1182,10 @@
     {
       "ticker": "COIN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 9203188,
+      "volume": 11457620,
       "name": "Coinbase",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -1193,10 +1193,10 @@
     {
       "ticker": "COO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2276301,
+      "volume": 3738412,
       "name": "Cooper Companies (The)",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -1204,10 +1204,10 @@
     {
       "ticker": "COP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5846545,
+      "volume": 17469986,
       "name": "ConocoPhillips",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -1215,10 +1215,10 @@
     {
       "ticker": "COR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2081081,
+      "volume": 2518056,
       "name": "Cencora",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -1226,10 +1226,10 @@
     {
       "ticker": "COST",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1924241,
+      "volume": 5124548,
       "name": "Costco",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -1237,10 +1237,10 @@
     {
       "ticker": "CPAY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1203541,
+      "volume": 1343175,
       "name": "Corpay",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -1248,10 +1248,10 @@
     {
       "ticker": "CPRT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 15386892,
+      "volume": 29964911,
       "name": "Copart",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -1259,10 +1259,10 @@
     {
       "ticker": "CPT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2252227,
+      "volume": 1972458,
       "name": "Camden Property Trust",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -1270,10 +1270,10 @@
     {
       "ticker": "CRH",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5237886,
+      "volume": 7260222,
       "name": "CRH plc",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -1281,10 +1281,10 @@
     {
       "ticker": "CRL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 718758,
+      "volume": 1211706,
       "name": "Charles River Laboratories",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -1292,10 +1292,10 @@
     {
       "ticker": "CRM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 10648426,
+      "volume": 17590968,
       "name": "Salesforce",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -1303,10 +1303,10 @@
     {
       "ticker": "CRWD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 9538397,
+      "volume": 25327680,
       "name": "CrowdStrike",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -1314,10 +1314,10 @@
     {
       "ticker": "CSCO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 41537744,
+      "volume": 80802919,
       "name": "Cisco",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -1325,10 +1325,10 @@
     {
       "ticker": "CSGP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4427327,
+      "volume": 10901341,
       "name": "CoStar Group",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -1336,10 +1336,10 @@
     {
       "ticker": "CSX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 9912009,
+      "volume": 22561629,
       "name": "CSX Corporation",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -1347,10 +1347,10 @@
     {
       "ticker": "CTAS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3062712,
+      "volume": 5620076,
       "name": "Cintas",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -1358,10 +1358,10 @@
     {
       "ticker": "CTSH",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6465964,
+      "volume": 15837503,
       "name": "Cognizant",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -1369,10 +1369,10 @@
     {
       "ticker": "CVNA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8792156,
+      "volume": 12000429,
       "name": "Carvana",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -1380,10 +1380,10 @@
     {
       "ticker": "CVS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 11292301,
+      "volume": 24329600,
       "name": "CVS Health",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -1391,10 +1391,10 @@
     {
       "ticker": "CVX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 7379759,
+      "volume": 20651879,
       "name": "Chevron Corporation",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -1402,10 +1402,10 @@
     {
       "ticker": "D",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4491711,
+      "volume": 10258572,
       "name": "Dominion Energy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -1413,10 +1413,10 @@
     {
       "ticker": "DAL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6375561,
+      "volume": 13404426,
       "name": "Delta Air Lines",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -1424,10 +1424,10 @@
     {
       "ticker": "DASH",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4648394,
+      "volume": 5958497,
       "name": "DoorDash",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -1435,10 +1435,10 @@
     {
       "ticker": "DD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 974936,
+      "volume": 3354519,
       "name": "DuPont",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -1446,10 +1446,10 @@
     {
       "ticker": "DDOG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5444662,
+      "volume": 7732467,
       "name": "Datadog",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -1457,10 +1457,10 @@
     {
       "ticker": "DE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1145161,
+      "volume": 1656777,
       "name": "Deere & Company",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -1468,10 +1468,10 @@
     {
       "ticker": "DECK",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4018937,
+      "volume": 6885418,
       "name": "Deckers Brands",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -1479,10 +1479,10 @@
     {
       "ticker": "DELL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6431363,
+      "volume": 10794433,
       "name": "Dell Technologies",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -1490,10 +1490,10 @@
     {
       "ticker": "DG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2303605,
+      "volume": 4967984,
       "name": "Dollar General",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -1501,10 +1501,10 @@
     {
       "ticker": "DGX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1077938,
+      "volume": 1274042,
       "name": "Quest Diagnostics",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -1512,10 +1512,10 @@
     {
       "ticker": "DHI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3117112,
+      "volume": 5585157,
       "name": "D. R. Horton",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -1523,10 +1523,10 @@
     {
       "ticker": "DHR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2873754,
+      "volume": 5361958,
       "name": "Danaher Corporation",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -1534,10 +1534,10 @@
     {
       "ticker": "DIS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 11023615,
+      "volume": 22798097,
       "name": "Walt Disney Company (The)",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -1545,10 +1545,10 @@
     {
       "ticker": "DLR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2047291,
+      "volume": 6944592,
       "name": "Digital Realty",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -1556,10 +1556,10 @@
     {
       "ticker": "DLTR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1878859,
+      "volume": 4696322,
       "name": "Dollar Tree",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -1567,10 +1567,10 @@
     {
       "ticker": "DOC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6156807,
+      "volume": 11860703,
       "name": "Healthpeak Properties",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -1578,10 +1578,10 @@
     {
       "ticker": "DOV",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1129062,
+      "volume": 2507863,
       "name": "Dover Corporation",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -1589,10 +1589,10 @@
     {
       "ticker": "DOW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8063059,
+      "volume": 18017077,
       "name": "Dow Inc.",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -1600,10 +1600,10 @@
     {
       "ticker": "DPZ",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 740227,
+      "volume": 1627603,
       "name": "Domino's",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -1611,10 +1611,10 @@
     {
       "ticker": "DRI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1280382,
+      "volume": 3668784,
       "name": "Darden Restaurants",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -1622,10 +1622,10 @@
     {
       "ticker": "DTE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1258300,
+      "volume": 1749753,
       "name": "DTE Energy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -1633,10 +1633,10 @@
     {
       "ticker": "DUK",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4800785,
+      "volume": 8788257,
       "name": "Duke Energy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -1644,10 +1644,10 @@
     {
       "ticker": "DVA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 638881,
+      "volume": 1126689,
       "name": "DaVita",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -1655,10 +1655,10 @@
     {
       "ticker": "DVN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 11611070,
+      "volume": 25173581,
       "name": "Devon Energy",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -1666,10 +1666,10 @@
     {
       "ticker": "DXCM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5953851,
+      "volume": 39932537,
       "name": "Dexcom",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -1684,10 +1684,10 @@
     {
       "ticker": "EBAY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6176873,
+      "volume": 8206366,
       "name": "eBay Inc.",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -1695,10 +1695,10 @@
     {
       "ticker": "ECHO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5775301,
+      "volume": 8438832,
       "name": "EchoStar",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -1706,10 +1706,10 @@
     {
       "ticker": "ECL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1012347,
+      "volume": 2488067,
       "name": "Ecolab",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -1717,10 +1717,10 @@
     {
       "ticker": "ED",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2387629,
+      "volume": 3751929,
       "name": "Consolidated Edison",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -1728,10 +1728,10 @@
     {
       "ticker": "EFX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1385642,
+      "volume": 1704862,
       "name": "Equifax",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -1739,10 +1739,10 @@
     {
       "ticker": "EG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 446985,
+      "volume": 1093055,
       "name": "Everest Group",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -1750,10 +1750,10 @@
     {
       "ticker": "EIX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2787308,
+      "volume": 7249715,
       "name": "Edison International",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -1761,10 +1761,10 @@
     {
       "ticker": "EL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2677143,
+      "volume": 6329965,
       "name": "Estée Lauder Companies (The)",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -1772,10 +1772,10 @@
     {
       "ticker": "ELV",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2020107,
+      "volume": 2007619,
       "name": "Elevance Health",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -1783,10 +1783,10 @@
     {
       "ticker": "EME",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 422266,
+      "volume": 698444,
       "name": "Emcor",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -1794,10 +1794,10 @@
     {
       "ticker": "EMR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3051606,
+      "volume": 6461662,
       "name": "Emerson Electric",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -1805,10 +1805,10 @@
     {
       "ticker": "EOG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4004808,
+      "volume": 9350598,
       "name": "EOG Resources",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -1816,10 +1816,10 @@
     {
       "ticker": "EQIX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 635025,
+      "volume": 1175889,
       "name": "Equinix",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -1827,10 +1827,10 @@
     {
       "ticker": "EQT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 10701293,
+      "volume": 16121378,
       "name": "EQT Corporation",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -1838,10 +1838,10 @@
     {
       "ticker": "ERIE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 126512,
+      "volume": 416897,
       "name": "Erie Indemnity",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -1849,10 +1849,10 @@
     {
       "ticker": "ES",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2628502,
+      "volume": 5558585,
       "name": "Eversource Energy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -1860,10 +1860,10 @@
     {
       "ticker": "ESS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 785952,
+      "volume": 1383765,
       "name": "Essex Property Trust",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -1871,10 +1871,10 @@
     {
       "ticker": "ETN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3493855,
+      "volume": 4829388,
       "name": "Eaton Corporation",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -1882,10 +1882,10 @@
     {
       "ticker": "ETR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4746116,
+      "volume": 6112303,
       "name": "Entergy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -1893,10 +1893,10 @@
     {
       "ticker": "EVRG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2892479,
+      "volume": 5048876,
       "name": "Evergy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -1904,10 +1904,10 @@
     {
       "ticker": "EW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3411210,
+      "volume": 5850884,
       "name": "Edwards Lifesciences",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -1915,10 +1915,10 @@
     {
       "ticker": "EXC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8065132,
+      "volume": 16844805,
       "name": "Exelon",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -1926,10 +1926,10 @@
     {
       "ticker": "EXE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5008521,
+      "volume": 6676299,
       "name": "Expand Energy",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -1937,10 +1937,10 @@
     {
       "ticker": "EXPD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1213675,
+      "volume": 2146566,
       "name": "Expeditors International",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -1948,10 +1948,10 @@
     {
       "ticker": "EXPE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1069993,
+      "volume": 3062889,
       "name": "Expedia Group",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -1959,10 +1959,10 @@
     {
       "ticker": "EXR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1133492,
+      "volume": 3317735,
       "name": "Extra Space Storage",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -1970,10 +1970,10 @@
     {
       "ticker": "F",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 43652575,
+      "volume": 72461889,
       "name": "Ford Motor Company",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -1981,10 +1981,10 @@
     {
       "ticker": "FANG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2017351,
+      "volume": 5178764,
       "name": "Diamondback Energy",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -1992,10 +1992,10 @@
     {
       "ticker": "FAST",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5936652,
+      "volume": 14356018,
       "name": "Fastenal",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2003,10 +2003,10 @@
     {
       "ticker": "FCX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 13031038,
+      "volume": 19627551,
       "name": "Freeport-McMoRan",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -2014,10 +2014,10 @@
     {
       "ticker": "FDS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1142361,
+      "volume": 1442965,
       "name": "FactSet",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2025,10 +2025,10 @@
     {
       "ticker": "FDX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1403194,
+      "volume": 2361485,
       "name": "FedEx",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2036,10 +2036,10 @@
     {
       "ticker": "FDXF",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1117382,
+      "volume": 2110969,
       "name": "FedEx Freight",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2047,10 +2047,10 @@
     {
       "ticker": "FE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3453751,
+      "volume": 5341652,
       "name": "FirstEnergy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -2058,10 +2058,10 @@
     {
       "ticker": "FER",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3896247,
+      "volume": 7449180,
       "name": null,
       "sector": null,
       "market_cap_b": NaN
@@ -2069,10 +2069,10 @@
     {
       "ticker": "FERG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 918312,
+      "volume": 2841510,
       "name": "Ferguson Enterprises",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2080,10 +2080,10 @@
     {
       "ticker": "FFIV",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1506644,
+      "volume": 3167497,
       "name": "F5, Inc.",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2091,10 +2091,10 @@
     {
       "ticker": "FICO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 684256,
+      "volume": 1580865,
       "name": "Fair Isaac",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2102,10 +2102,10 @@
     {
       "ticker": "FIS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 10229768,
+      "volume": 22788347,
       "name": "Fidelity National Information Services",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2113,10 +2113,10 @@
     {
       "ticker": "FISV",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 7644922,
+      "volume": 8232836,
       "name": "Fiserv",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2124,10 +2124,10 @@
     {
       "ticker": "FITB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5844055,
+      "volume": 11017339,
       "name": "Fifth Third Bancorp",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2135,10 +2135,10 @@
     {
       "ticker": "FIX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 509593,
+      "volume": 553388,
       "name": "Comfort Systems USA",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2146,10 +2146,10 @@
     {
       "ticker": "FLEX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 7031825,
+      "volume": 12737674,
       "name": "Flex Ltd.",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2157,10 +2157,10 @@
     {
       "ticker": "FOX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1271878,
+      "volume": 4149140,
       "name": "Fox Corporation (Class B)",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -2168,10 +2168,10 @@
     {
       "ticker": "FOXA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5087531,
+      "volume": 12900976,
       "name": "Fox Corporation (Class A)",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -2179,10 +2179,10 @@
     {
       "ticker": "FRT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 937487,
+      "volume": 1651348,
       "name": "Federal Realty Investment Trust",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -2190,10 +2190,10 @@
     {
       "ticker": "FSLR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2494141,
+      "volume": 3568165,
       "name": "First Solar",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2201,10 +2201,10 @@
     {
       "ticker": "FTNT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4198793,
+      "volume": 19023856,
       "name": "Fortinet",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2212,10 +2212,10 @@
     {
       "ticker": "FTV",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2282334,
+      "volume": 7761364,
       "name": "Fortive",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2223,10 +2223,10 @@
     {
       "ticker": "GD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1435172,
+      "volume": 2748209,
       "name": "General Dynamics",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2234,10 +2234,10 @@
     {
       "ticker": "GDDY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2276996,
+      "volume": 6211389,
       "name": "GoDaddy",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2245,10 +2245,10 @@
     {
       "ticker": "GE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6255576,
+      "volume": 7750090,
       "name": "GE Aerospace",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2256,10 +2256,10 @@
     {
       "ticker": "GEHC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3571093,
+      "volume": 9226920,
       "name": "GE HealthCare",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -2267,10 +2267,10 @@
     {
       "ticker": "GEN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 9764995,
+      "volume": 20634037,
       "name": "Gen Digital",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2278,10 +2278,10 @@
     {
       "ticker": "GEV",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3321355,
+      "volume": 4050199,
       "name": "GE Vernova",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2289,10 +2289,10 @@
     {
       "ticker": "GILD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 9771597,
+      "volume": 20171872,
       "name": "Gilead Sciences",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -2300,10 +2300,10 @@
     {
       "ticker": "GIS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 14663163,
+      "volume": 25324534,
       "name": "General Mills",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -2311,10 +2311,10 @@
     {
       "ticker": "GL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1023388,
+      "volume": 2779199,
       "name": "Globe Life",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2322,10 +2322,10 @@
     {
       "ticker": "GLW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8599371,
+      "volume": 8670387,
       "name": "Corning Inc.",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2333,10 +2333,10 @@
     {
       "ticker": "GM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8441989,
+      "volume": 74456437,
       "name": "General Motors",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -2344,10 +2344,10 @@
     {
       "ticker": "GNRC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 891180,
+      "volume": 1294524,
       "name": "Generac",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2355,10 +2355,10 @@
     {
       "ticker": "GOOG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 27327644,
+      "volume": 48966499,
       "name": "Alphabet Inc. (Class C)",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -2366,10 +2366,10 @@
     {
       "ticker": "GOOGL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 35127656,
+      "volume": 57428400,
       "name": "Alphabet Inc. (Class A)",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -2377,10 +2377,10 @@
     {
       "ticker": "GPC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2250467,
+      "volume": 2876781,
       "name": "Genuine Parts Company",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -2388,10 +2388,10 @@
     {
       "ticker": "GPN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1638224,
+      "volume": 4316966,
       "name": "Global Payments",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2399,10 +2399,10 @@
     {
       "ticker": "GRMN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 587543,
+      "volume": 3673057,
       "name": "Garmin",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -2410,10 +2410,10 @@
     {
       "ticker": "GS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1916181,
+      "volume": 4003579,
       "name": "Goldman Sachs",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2421,10 +2421,10 @@
     {
       "ticker": "GWW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 260843,
+      "volume": 507105,
       "name": "W. W. Grainger",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2432,10 +2432,10 @@
     {
       "ticker": "HAL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 9532355,
+      "volume": 18234772,
       "name": "Halliburton",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -2443,10 +2443,10 @@
     {
       "ticker": "HAS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2097011,
+      "volume": 4568633,
       "name": "Hasbro",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -2454,10 +2454,10 @@
     {
       "ticker": "HBAN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 32946955,
+      "volume": 48569613,
       "name": "Huntington Bancshares",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2465,10 +2465,10 @@
     {
       "ticker": "HCA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1027456,
+      "volume": 3097882,
       "name": "HCA Healthcare",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -2476,10 +2476,10 @@
     {
       "ticker": "HD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3893253,
+      "volume": 8613698,
       "name": "Home Depot (The)",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -2487,10 +2487,10 @@
     {
       "ticker": "HIG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1860496,
+      "volume": 3856381,
       "name": "Hartford (The)",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2498,10 +2498,10 @@
     {
       "ticker": "HII",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 336496,
+      "volume": 834635,
       "name": "Huntington Ingalls Industries",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2509,10 +2509,10 @@
     {
       "ticker": "HLT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2554488,
+      "volume": 20957818,
       "name": "Hilton Worldwide",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -2520,10 +2520,10 @@
     {
       "ticker": "HON",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3287333,
+      "volume": 7083404,
       "name": "Honeywell Technologies",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2531,10 +2531,10 @@
     {
       "ticker": "HONA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3218160,
+      "volume": 5800790,
       "name": "Honeywell Aerospace",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2542,10 +2542,10 @@
     {
       "ticker": "HOOD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 25140861,
+      "volume": 20377526,
       "name": "Robinhood Markets",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2553,10 +2553,10 @@
     {
       "ticker": "HPE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 16638661,
+      "volume": 26476017,
       "name": "Hewlett Packard Enterprise",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2564,10 +2564,10 @@
     {
       "ticker": "HPQ",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 10563149,
+      "volume": 19298870,
       "name": "HP Inc.",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2575,10 +2575,10 @@
     {
       "ticker": "HRL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6951367,
+      "volume": 12518046,
       "name": "Hormel Foods",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -2586,10 +2586,10 @@
     {
       "ticker": "HSIC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1343340,
+      "volume": 2099303,
       "name": "Henry Schein",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -2597,10 +2597,10 @@
     {
       "ticker": "HST",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8165891,
+      "volume": 12273765,
       "name": "Host Hotels & Resorts",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -2608,10 +2608,10 @@
     {
       "ticker": "HSY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1913804,
+      "volume": 2830206,
       "name": "Hershey Company (The)",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -2619,10 +2619,10 @@
     {
       "ticker": "HUBB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 497874,
+      "volume": 659075,
       "name": "Hubbell Incorporated",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2630,10 +2630,10 @@
     {
       "ticker": "HUM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1362845,
+      "volume": 1444588,
       "name": "Humana",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -2641,10 +2641,10 @@
     {
       "ticker": "HWM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2286099,
+      "volume": 4816212,
       "name": "Howmet Aerospace",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2652,10 +2652,10 @@
     {
       "ticker": "IBKR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5610088,
+      "volume": 7402068,
       "name": "Interactive Brokers",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2663,10 +2663,10 @@
     {
       "ticker": "IBM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6878098,
+      "volume": 17918807,
       "name": "IBM",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2674,10 +2674,10 @@
     {
       "ticker": "ICE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3651399,
+      "volume": 7062732,
       "name": "Intercontinental Exchange",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2685,10 +2685,10 @@
     {
       "ticker": "IDXX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 493182,
+      "volume": 1647233,
       "name": "Idexx Laboratories",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -2696,10 +2696,10 @@
     {
       "ticker": "IEX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 769967,
+      "volume": 1034511,
       "name": "IDEX Corporation",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2707,10 +2707,10 @@
     {
       "ticker": "IFF",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1954112,
+      "volume": 4243804,
       "name": "International Flavors & Fragrances",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -2718,10 +2718,10 @@
     {
       "ticker": "ILMN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1601723,
+      "volume": 2262414,
       "name": "Illumina, Inc.",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -2729,10 +2729,10 @@
     {
       "ticker": "INCY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1420906,
+      "volume": 4864377,
       "name": "Incyte",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -2740,10 +2740,10 @@
     {
       "ticker": "INSM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3351606,
+      "volume": 4512801,
       "name": null,
       "sector": null,
       "market_cap_b": NaN
@@ -2751,10 +2751,10 @@
     {
       "ticker": "INTC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 114562397,
+      "volume": 152990297,
       "name": "Intel",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2762,10 +2762,10 @@
     {
       "ticker": "INTU",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3619402,
+      "volume": 9233442,
       "name": "Intuit",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2773,10 +2773,10 @@
     {
       "ticker": "INVH",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6801034,
+      "volume": 13868335,
       "name": "Invitation Homes",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -2784,10 +2784,10 @@
     {
       "ticker": "IP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 7012444,
+      "volume": 10416725,
       "name": "International Paper",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -2795,10 +2795,10 @@
     {
       "ticker": "IQV",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1440861,
+      "volume": 1442595,
       "name": "IQVIA",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -2806,10 +2806,10 @@
     {
       "ticker": "IR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5327755,
+      "volume": 6347215,
       "name": "Ingersoll Rand",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2817,10 +2817,10 @@
     {
       "ticker": "IRM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2445360,
+      "volume": 3652068,
       "name": "Iron Mountain",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -2828,10 +2828,10 @@
     {
       "ticker": "ISRG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2359445,
+      "volume": 6419032,
       "name": "Intuitive Surgical",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -2839,10 +2839,10 @@
     {
       "ticker": "IT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1329383,
+      "volume": 1288189,
       "name": "Gartner",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2850,10 +2850,10 @@
     {
       "ticker": "ITW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1496037,
+      "volume": 2322703,
       "name": "Illinois Tool Works",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2861,10 +2861,10 @@
     {
       "ticker": "IVZ",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5586909,
+      "volume": 7412050,
       "name": "Invesco",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2872,10 +2872,10 @@
     {
       "ticker": "J",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 832615,
+      "volume": 1529175,
       "name": "Jacobs Solutions",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2883,10 +2883,10 @@
     {
       "ticker": "JBHT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 987747,
+      "volume": 1349407,
       "name": "J.B. Hunt",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2894,10 +2894,10 @@
     {
       "ticker": "JBL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3092683,
+      "volume": 3136799,
       "name": "Jabil",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2905,10 +2905,10 @@
     {
       "ticker": "JCI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4846959,
+      "volume": 8232776,
       "name": "Johnson Controls",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -2916,10 +2916,10 @@
     {
       "ticker": "JKHY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1438552,
+      "volume": 2826703,
       "name": "Jack Henry & Associates",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2927,10 +2927,10 @@
     {
       "ticker": "JNJ",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8015671,
+      "volume": 15967968,
       "name": "Johnson & Johnson",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -2938,10 +2938,10 @@
     {
       "ticker": "JPM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 9122970,
+      "volume": 14448550,
       "name": "JPMorgan Chase",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2949,10 +2949,10 @@
     {
       "ticker": "KDP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 11487940,
+      "volume": 27069331,
       "name": "Keurig Dr Pepper",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -2960,10 +2960,10 @@
     {
       "ticker": "KEY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 15969145,
+      "volume": 27718773,
       "name": "KeyCorp",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -2971,10 +2971,10 @@
     {
       "ticker": "KEYS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1809429,
+      "volume": 2040616,
       "name": "Keysight Technologies",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -2982,10 +2982,10 @@
     {
       "ticker": "KHC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 18437475,
+      "volume": 19820550,
       "name": "Kraft Heinz",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -2993,10 +2993,10 @@
     {
       "ticker": "KIM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6373898,
+      "volume": 11448538,
       "name": "Kimco Realty",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -3004,10 +3004,10 @@
     {
       "ticker": "KKR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6685375,
+      "volume": 9009180,
       "name": "KKR & Co.",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -3015,10 +3015,10 @@
     {
       "ticker": "KLAC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 12270669,
+      "volume": 23243751,
       "name": "KLA Corporation",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3026,10 +3026,10 @@
     {
       "ticker": "KMB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8623002,
+      "volume": 76403497,
       "name": "Kimberly-Clark",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -3037,10 +3037,10 @@
     {
       "ticker": "KMI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 11211380,
+      "volume": 22898681,
       "name": "Kinder Morgan",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -3048,10 +3048,10 @@
     {
       "ticker": "KO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 16086114,
+      "volume": 40562184,
       "name": "Coca-Cola Company (The)",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -3059,10 +3059,10 @@
     {
       "ticker": "KR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 7692567,
+      "volume": 21070769,
       "name": "Kroger",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -3070,10 +3070,10 @@
     {
       "ticker": "L",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1618281,
+      "volume": 2507184,
       "name": "Loews Corporation",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -3081,10 +3081,10 @@
     {
       "ticker": "LDOS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 893718,
+      "volume": 4618118,
       "name": "Leidos",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -3092,10 +3092,10 @@
     {
       "ticker": "LEN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 16729328,
+      "volume": 11528200,
       "name": "Lennar",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -3103,10 +3103,10 @@
     {
       "ticker": "LH",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 547967,
+      "volume": 1022399,
       "name": "Labcorp",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -3114,10 +3114,10 @@
     {
       "ticker": "LHX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1037316,
+      "volume": 1674715,
       "name": "L3Harris",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -3125,10 +3125,10 @@
     {
       "ticker": "LII",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 977965,
+      "volume": 720469,
       "name": "Lennox International",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -3136,10 +3136,10 @@
     {
       "ticker": "LIN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2127680,
+      "volume": 5950880,
       "name": "Linde plc",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -3147,10 +3147,10 @@
     {
       "ticker": "LITE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4099254,
+      "volume": 4985147,
       "name": "Lumentum",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3158,10 +3158,10 @@
     {
       "ticker": "LLY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2816201,
+      "volume": 5561157,
       "name": "Lilly (Eli)",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -3169,10 +3169,10 @@
     {
       "ticker": "LMT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 833455,
+      "volume": 2268834,
       "name": "Lockheed Martin",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -3180,10 +3180,10 @@
     {
       "ticker": "LNT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3340874,
+      "volume": 4839534,
       "name": "Alliant Energy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -3191,10 +3191,10 @@
     {
       "ticker": "LOW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2461997,
+      "volume": 4980559,
       "name": "Lowe's",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -3202,10 +3202,10 @@
     {
       "ticker": "LRCX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 13676163,
+      "volume": 25929918,
       "name": "Lam Research",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3213,10 +3213,10 @@
     {
       "ticker": "LULU",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2647703,
+      "volume": 5151501,
       "name": "Lululemon Athletica",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -3224,10 +3224,10 @@
     {
       "ticker": "LUV",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 7096382,
+      "volume": 7030470,
       "name": "Southwest Airlines",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -3235,10 +3235,10 @@
     {
       "ticker": "LVS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 7901447,
+      "volume": 13284085,
       "name": "Las Vegas Sands",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -3246,10 +3246,10 @@
     {
       "ticker": "LYB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 7067761,
+      "volume": 12572857,
       "name": "LyondellBasell",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -3257,10 +3257,10 @@
     {
       "ticker": "LYV",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3993322,
+      "volume": 4744957,
       "name": "Live Nation Entertainment",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -3268,10 +3268,10 @@
     {
       "ticker": "MA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3279436,
+      "volume": 7878769,
       "name": "Mastercard",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -3279,10 +3279,10 @@
     {
       "ticker": "MAA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1202105,
+      "volume": 2054210,
       "name": "Mid-America Apartment Communities",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -3290,10 +3290,10 @@
     {
       "ticker": "MAR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1648585,
+      "volume": 4698441,
       "name": "Marriott International",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -3301,10 +3301,10 @@
     {
       "ticker": "MAS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2343797,
+      "volume": 9135663,
       "name": "Masco",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -3312,10 +3312,10 @@
     {
       "ticker": "MCD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3344591,
+      "volume": 8040932,
       "name": "McDonald's",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -3323,10 +3323,10 @@
     {
       "ticker": "MCHP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 17760309,
+      "volume": 63553046,
       "name": "Microchip Technology",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3334,10 +3334,10 @@
     {
       "ticker": "MCK",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 745814,
+      "volume": 1344509,
       "name": "McKesson",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -3345,10 +3345,10 @@
     {
       "ticker": "MCO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 831265,
+      "volume": 1586330,
       "name": "Moody's Corporation",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -3356,10 +3356,10 @@
     {
       "ticker": "MDLZ",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 10400830,
+      "volume": 21167849,
       "name": "Mondelez International",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -3367,10 +3367,10 @@
     {
       "ticker": "MDT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8675520,
+      "volume": 24001467,
       "name": "Medtronic",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -3378,10 +3378,10 @@
     {
       "ticker": "MELI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 487542,
+      "volume": 603178,
       "name": null,
       "sector": null,
       "market_cap_b": NaN
@@ -3389,10 +3389,10 @@
     {
       "ticker": "MET",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5265332,
+      "volume": 7112828,
       "name": "MetLife",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -3400,10 +3400,10 @@
     {
       "ticker": "META",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 16946790,
+      "volume": 19636729,
       "name": "Meta Platforms",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -3411,10 +3411,10 @@
     {
       "ticker": "MGM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5604302,
+      "volume": 8181586,
       "name": "MGM Resorts",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -3422,10 +3422,10 @@
     {
       "ticker": "MKC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3383591,
+      "volume": 8036347,
       "name": "McCormick & Company",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -3433,10 +3433,10 @@
     {
       "ticker": "MLM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1559053,
+      "volume": 1265654,
       "name": "Martin Marietta Materials",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -3444,10 +3444,10 @@
     {
       "ticker": "MMM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2004179,
+      "volume": 5160258,
       "name": "3M",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -3455,10 +3455,10 @@
     {
       "ticker": "MNST",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 12766728,
+      "volume": 34773724,
       "name": "Monster Beverage",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -3466,10 +3466,10 @@
     {
       "ticker": "MO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 7276842,
+      "volume": 18139788,
       "name": "Altria",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -3477,10 +3477,10 @@
     {
       "ticker": "MOS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8565122,
+      "volume": 106384177,
       "name": "Mosaic Company (The)",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -3488,10 +3488,10 @@
     {
       "ticker": "MPC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2106955,
+      "volume": 5525794,
       "name": "Marathon Petroleum",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -3499,10 +3499,10 @@
     {
       "ticker": "MPWR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1235131,
+      "volume": 1536268,
       "name": "Monolithic Power Systems",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3510,10 +3510,10 @@
     {
       "ticker": "MRK",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 14571015,
+      "volume": 20049599,
       "name": "Merck & Co.",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -3521,10 +3521,10 @@
     {
       "ticker": "MRNA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 37746898,
+      "volume": 22292113,
       "name": "Moderna",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -3532,10 +3532,10 @@
     {
       "ticker": "MRSH",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2158332,
+      "volume": 4714997,
       "name": "Marsh McLennan",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -3543,10 +3543,10 @@
     {
       "ticker": "MRVL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 32305975,
+      "volume": 35614869,
       "name": "Marvell Technology",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3554,10 +3554,10 @@
     {
       "ticker": "MS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6936569,
+      "volume": 12905735,
       "name": "Morgan Stanley",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -3565,10 +3565,10 @@
     {
       "ticker": "MSCI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 457743,
+      "volume": 1047075,
       "name": "MSCI",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -3576,10 +3576,10 @@
     {
       "ticker": "MSFT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 35083352,
+      "volume": 62141773,
       "name": "Microsoft",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3587,10 +3587,10 @@
     {
       "ticker": "MSI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 840081,
+      "volume": 2234121,
       "name": "Motorola Solutions",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3598,10 +3598,10 @@
     {
       "ticker": "MSTR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 37673412,
+      "volume": 38280047,
       "name": null,
       "sector": null,
       "market_cap_b": NaN
@@ -3609,10 +3609,10 @@
     {
       "ticker": "MTB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1482793,
+      "volume": 2189402,
       "name": "M&T Bank",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -3620,10 +3620,10 @@
     {
       "ticker": "MTD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 156440,
+      "volume": 425033,
       "name": "Mettler Toledo",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -3631,10 +3631,10 @@
     {
       "ticker": "MU",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 48325541,
+      "volume": 69795882,
       "name": "Micron Technology",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3642,10 +3642,10 @@
     {
       "ticker": "NCLH",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 12340808,
+      "volume": 39128476,
       "name": "Norwegian Cruise Line Holdings",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -3653,10 +3653,10 @@
     {
       "ticker": "NDAQ",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5390285,
+      "volume": 6352041,
       "name": "Nasdaq, Inc.",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -3664,10 +3664,10 @@
     {
       "ticker": "NDSN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 678711,
+      "volume": 680721,
       "name": "Nordson Corporation",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -3675,10 +3675,10 @@
     {
       "ticker": "NEE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 10519191,
+      "volume": 16970860,
       "name": "NextEra Energy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -3686,10 +3686,10 @@
     {
       "ticker": "NEM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5753312,
+      "volume": 14633274,
       "name": "Newmont",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -3697,10 +3697,10 @@
     {
       "ticker": "NFLX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 42052092,
+      "volume": 88282573,
       "name": "Netflix",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -3708,10 +3708,10 @@
     {
       "ticker": "NI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4689789,
+      "volume": 7338044,
       "name": "NiSource",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -3719,10 +3719,10 @@
     {
       "ticker": "NKE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 39372574,
+      "volume": 73441300,
       "name": "Nike, Inc.",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -3730,10 +3730,10 @@
     {
       "ticker": "NOC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 747162,
+      "volume": 1489991,
       "name": "Northrop Grumman",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -3741,10 +3741,10 @@
     {
       "ticker": "NOW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 18373879,
+      "volume": 33642167,
       "name": "ServiceNow",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3752,10 +3752,10 @@
     {
       "ticker": "NRG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3513563,
+      "volume": 4813423,
       "name": "NRG Energy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -3763,10 +3763,10 @@
     {
       "ticker": "NSC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 534931,
+      "volume": 2095029,
       "name": "Norfolk Southern",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -3774,10 +3774,10 @@
     {
       "ticker": "NTAP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2738596,
+      "volume": 3428852,
       "name": "NetApp",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3785,10 +3785,10 @@
     {
       "ticker": "NTRS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 951217,
+      "volume": 2941695,
       "name": "Northern Trust",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -3796,10 +3796,10 @@
     {
       "ticker": "NUE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2093482,
+      "volume": 3659443,
       "name": "Nucor",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -3807,10 +3807,10 @@
     {
       "ticker": "NVDA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 382040245,
+      "volume": 375444553,
       "name": "Nvidia",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3818,10 +3818,10 @@
     {
       "ticker": "NVR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 52955,
+      "volume": 81525,
       "name": "NVR, Inc.",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -3829,10 +3829,10 @@
     {
       "ticker": "NWS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 840504,
+      "volume": 2562293,
       "name": "News Corp (Class B)",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -3840,10 +3840,10 @@
     {
       "ticker": "NWSA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2881575,
+      "volume": 7507232,
       "name": "News Corp (Class A)",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -3851,10 +3851,10 @@
     {
       "ticker": "NXPI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5186640,
+      "volume": 7923781,
       "name": "NXP Semiconductors",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3862,10 +3862,10 @@
     {
       "ticker": "O",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5629911,
+      "volume": 11774870,
       "name": "Realty Income",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -3873,10 +3873,10 @@
     {
       "ticker": "ODFL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2640290,
+      "volume": 19835471,
       "name": "Old Dominion",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -3884,10 +3884,10 @@
     {
       "ticker": "OKE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3125444,
+      "volume": 10641296,
       "name": "Oneok",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -3895,10 +3895,10 @@
     {
       "ticker": "OKTA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2915627,
+      "volume": 5629231,
       "name": "Okta, Inc.",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3906,10 +3906,10 @@
     {
       "ticker": "OMC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3439420,
+      "volume": 8972707,
       "name": "Omnicom Group",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -3917,10 +3917,10 @@
     {
       "ticker": "ON",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 11860210,
+      "volume": 13485263,
       "name": "ON Semiconductor",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3928,10 +3928,10 @@
     {
       "ticker": "ORCL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 46383549,
+      "volume": 44833691,
       "name": "Oracle Corporation",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3939,10 +3939,10 @@
     {
       "ticker": "ORLY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6190614,
+      "volume": 15487256,
       "name": "O'Reilly Automotive",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -3950,10 +3950,10 @@
     {
       "ticker": "OTIS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4320542,
+      "volume": 9133877,
       "name": "Otis Worldwide",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -3961,10 +3961,10 @@
     {
       "ticker": "OXY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 9118902,
+      "volume": 13326294,
       "name": "Occidental Petroleum",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -3972,10 +3972,10 @@
     {
       "ticker": "P",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3235394,
+      "volume": 5590688,
       "name": "Everpure",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3983,10 +3983,10 @@
     {
       "ticker": "PANW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5876205,
+      "volume": 15106084,
       "name": "Palo Alto Networks",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -3994,10 +3994,10 @@
     {
       "ticker": "PAYX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2730964,
+      "volume": 7093417,
       "name": "Paychex",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -4005,10 +4005,10 @@
     {
       "ticker": "PCAR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3238036,
+      "volume": 7977664,
       "name": "Paccar",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -4016,10 +4016,10 @@
     {
       "ticker": "PCG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 26219594,
+      "volume": 39101194,
       "name": "PG&E Corporation",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -4027,10 +4027,10 @@
     {
       "ticker": "PDD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6556180,
+      "volume": 10195982,
       "name": null,
       "sector": null,
       "market_cap_b": NaN
@@ -4038,10 +4038,10 @@
     {
       "ticker": "PEG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3018866,
+      "volume": 6454562,
       "name": "Public Service Enterprise Group",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -4049,10 +4049,10 @@
     {
       "ticker": "PEP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8184877,
+      "volume": 28295286,
       "name": "PepsiCo",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -4060,10 +4060,10 @@
     {
       "ticker": "PFE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 42170247,
+      "volume": 97614014,
       "name": "Pfizer",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -4071,10 +4071,10 @@
     {
       "ticker": "PFG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1857178,
+      "volume": 2577919,
       "name": "Principal Financial Group",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -4082,10 +4082,10 @@
     {
       "ticker": "PG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8096947,
+      "volume": 26090145,
       "name": "Procter & Gamble",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -4093,10 +4093,10 @@
     {
       "ticker": "PGR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2660491,
+      "volume": 5734695,
       "name": "Progressive Corporation",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -4104,10 +4104,10 @@
     {
       "ticker": "PH",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 478546,
+      "volume": 1567614,
       "name": "Parker Hannifin",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -4115,10 +4115,10 @@
     {
       "ticker": "PHM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2343611,
+      "volume": 6047017,
       "name": "PulteGroup",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -4126,10 +4126,10 @@
     {
       "ticker": "PKG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 866013,
+      "volume": 1190678,
       "name": "Packaging Corporation of America",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -4137,10 +4137,10 @@
     {
       "ticker": "PLD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4618777,
+      "volume": 10000921,
       "name": "Prologis",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -4148,10 +4148,10 @@
     {
       "ticker": "PLTR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 19848171,
+      "volume": 42080734,
       "name": "Palantir Technologies",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -4159,10 +4159,10 @@
     {
       "ticker": "PM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6634964,
+      "volume": 8858999,
       "name": "Philip Morris International",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -4170,10 +4170,10 @@
     {
       "ticker": "PNC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2540453,
+      "volume": 6914031,
       "name": "PNC Financial Services",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -4181,10 +4181,10 @@
     {
       "ticker": "PNR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1958104,
+      "volume": 3825703,
       "name": "Pentair",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -4192,10 +4192,10 @@
     {
       "ticker": "PNW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1852268,
+      "volume": 4226767,
       "name": "Pinnacle West Capital",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -4203,10 +4203,10 @@
     {
       "ticker": "PODD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1022217,
+      "volume": 2028606,
       "name": "Insulet Corporation",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -4214,10 +4214,10 @@
     {
       "ticker": "PPG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1656702,
+      "volume": 3500720,
       "name": "PPG Industries",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -4225,10 +4225,10 @@
     {
       "ticker": "PPL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 10617423,
+      "volume": 13059340,
       "name": "PPL Corporation",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -4236,10 +4236,10 @@
     {
       "ticker": "PRU",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2302115,
+      "volume": 4456605,
       "name": "Prudential Financial",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -4247,10 +4247,10 @@
     {
       "ticker": "PSA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 816624,
+      "volume": 1685811,
       "name": "Public Storage",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -4258,10 +4258,10 @@
     {
       "ticker": "PSX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3318247,
+      "volume": 6578630,
       "name": "Phillips 66",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -4269,10 +4269,10 @@
     {
       "ticker": "PTC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 942601,
+      "volume": 5278331,
       "name": "PTC Inc.",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -4280,10 +4280,10 @@
     {
       "ticker": "PWR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1706414,
+      "volume": 1586025,
       "name": "Quanta Services",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -4291,10 +4291,10 @@
     {
       "ticker": "PYPL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 7685307,
+      "volume": 21347369,
       "name": "PayPal",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -4302,10 +4302,10 @@
     {
       "ticker": "Q",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1524243,
+      "volume": 3277813,
       "name": "Qnity Electronics",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -4313,10 +4313,10 @@
     {
       "ticker": "QCOM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 13598354,
+      "volume": 23811487,
       "name": "Qualcomm",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -4324,10 +4324,10 @@
     {
       "ticker": "RCL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2573746,
+      "volume": 3787213,
       "name": "Royal Caribbean Group",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -4335,10 +4335,10 @@
     {
       "ticker": "RDDT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4092933,
+      "volume": 12630486,
       "name": "Reddit",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -4346,10 +4346,10 @@
     {
       "ticker": "REG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1792952,
+      "volume": 2860794,
       "name": "Regency Centers",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -4357,10 +4357,10 @@
     {
       "ticker": "REGN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 789615,
+      "volume": 1557462,
       "name": "Regeneron Pharmaceuticals",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -4368,10 +4368,10 @@
     {
       "ticker": "RF",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 13110360,
+      "volume": 16787349,
       "name": "Regions Financial Corporation",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -4379,10 +4379,10 @@
     {
       "ticker": "RJF",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1393010,
+      "volume": 2833420,
       "name": "Raymond James Financial",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -4390,10 +4390,10 @@
     {
       "ticker": "RKT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 40134633,
+      "volume": 44705769,
       "name": "Rocket Companies",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -4401,10 +4401,10 @@
     {
       "ticker": "RL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1084525,
+      "volume": 1788433,
       "name": "Ralph Lauren Corporation",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -4412,10 +4412,10 @@
     {
       "ticker": "RMD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 845142,
+      "volume": 3121349,
       "name": "ResMed",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -4423,10 +4423,10 @@
     {
       "ticker": "ROK",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 805978,
+      "volume": 1824923,
       "name": "Rockwell Automation",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -4434,10 +4434,10 @@
     {
       "ticker": "ROL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4403776,
+      "volume": 8804080,
       "name": "Rollins, Inc.",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -4445,10 +4445,10 @@
     {
       "ticker": "ROP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1014340,
+      "volume": 3018511,
       "name": "Roper Technologies",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -4456,10 +4456,10 @@
     {
       "ticker": "ROST",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3417184,
+      "volume": 5352300,
       "name": "Ross Stores",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -4467,10 +4467,10 @@
     {
       "ticker": "RSG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1731208,
+      "volume": 2492892,
       "name": "Republic Services",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -4478,10 +4478,10 @@
     {
       "ticker": "RTX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4751919,
+      "volume": 8401542,
       "name": "RTX Corporation",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -4489,10 +4489,10 @@
     {
       "ticker": "RVTY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1645195,
+      "volume": 2460793,
       "name": "Revvity",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -4500,10 +4500,10 @@
     {
       "ticker": "SBAC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1346304,
+      "volume": 2091579,
       "name": "SBA Communications",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -4511,10 +4511,10 @@
     {
       "ticker": "SBUX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8546724,
+      "volume": 16830153,
       "name": "Starbucks",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -4522,10 +4522,10 @@
     {
       "ticker": "SCHW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8984008,
+      "volume": 20497112,
       "name": "Charles Schwab Corporation",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -4533,10 +4533,10 @@
     {
       "ticker": "SHOP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 27515853,
+      "volume": 28474848,
       "name": null,
       "sector": null,
       "market_cap_b": NaN
@@ -4544,10 +4544,10 @@
     {
       "ticker": "SHW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2171312,
+      "volume": 2960586,
       "name": "Sherwin-Williams",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -4555,10 +4555,10 @@
     {
       "ticker": "SJM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 948057,
+      "volume": 3857427,
       "name": "J.M. Smucker Company (The)",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -4566,10 +4566,10 @@
     {
       "ticker": "SKYD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 40902898,
+      "volume": 71467586,
       "name": "Skydance",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -4577,10 +4577,10 @@
     {
       "ticker": "SLB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 10665359,
+      "volume": 22347528,
       "name": "Schlumberger",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -4588,10 +4588,10 @@
     {
       "ticker": "SMCI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 35852245,
+      "volume": 44122994,
       "name": "Supermicro",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -4599,10 +4599,10 @@
     {
       "ticker": "SN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1403834,
+      "volume": 2629176,
       "name": "SharkNinja",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -4610,10 +4610,10 @@
     {
       "ticker": "SNA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 405683,
+      "volume": 1092278,
       "name": "Snap-on",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -4621,10 +4621,10 @@
     {
       "ticker": "SNDK",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 105669071,
+      "volume": 135739927,
       "name": "Sandisk",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -4632,10 +4632,10 @@
     {
       "ticker": "SNPS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2054768,
+      "volume": 3958351,
       "name": "Synopsys",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -4643,10 +4643,10 @@
     {
       "ticker": "SO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 9735745,
+      "volume": 11033335,
       "name": "Southern Company",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -4654,10 +4654,10 @@
     {
       "ticker": "SOLV",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1151231,
+      "volume": 2636787,
       "name": "Solventum",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -4665,10 +4665,10 @@
     {
       "ticker": "SPG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1408852,
+      "volume": 3241652,
       "name": "Simon Property Group",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -4676,10 +4676,10 @@
     {
       "ticker": "SPGI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2174772,
+      "volume": 3728421,
       "name": "S&P Global",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -4687,10 +4687,10 @@
     {
       "ticker": "SRE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4935248,
+      "volume": 7604636,
       "name": "Sempra",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -4698,10 +4698,10 @@
     {
       "ticker": "STE",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 966502,
+      "volume": 1438029,
       "name": "Steris",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -4709,10 +4709,10 @@
     {
       "ticker": "STLD",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2141497,
+      "volume": 2357324,
       "name": "Steel Dynamics",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -4720,10 +4720,10 @@
     {
       "ticker": "STT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3279281,
+      "volume": 5113037,
       "name": "State Street Corporation",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -4731,10 +4731,10 @@
     {
       "ticker": "STX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5540277,
+      "volume": 7564999,
       "name": "Seagate Technology",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -4742,10 +4742,10 @@
     {
       "ticker": "STZ",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2533204,
+      "volume": 4737221,
       "name": "Constellation Brands",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -4753,10 +4753,10 @@
     {
       "ticker": "SW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5714127,
+      "volume": 10135988,
       "name": "Smurfit Westrock",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -4764,10 +4764,10 @@
     {
       "ticker": "SWK",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1846609,
+      "volume": 4272842,
       "name": "Stanley Black & Decker",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -4775,10 +4775,10 @@
     {
       "ticker": "SWKS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2971661,
+      "volume": 3920569,
       "name": "Skyworks Solutions",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -4786,10 +4786,10 @@
     {
       "ticker": "SYF",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3577246,
+      "volume": 8871101,
       "name": "Synchrony Financial",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -4797,10 +4797,10 @@
     {
       "ticker": "SYK",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3199795,
+      "volume": 5387822,
       "name": "Stryker Corporation",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -4808,10 +4808,10 @@
     {
       "ticker": "SYY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4505843,
+      "volume": 12493117,
       "name": "Sysco",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -4819,10 +4819,10 @@
     {
       "ticker": "T",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 37513672,
+      "volume": 94322538,
       "name": "AT&T",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -4830,10 +4830,10 @@
     {
       "ticker": "TDG",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 261491,
+      "volume": 663721,
       "name": "TransDigm Group",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -4841,10 +4841,10 @@
     {
       "ticker": "TDY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 309469,
+      "volume": 589701,
       "name": "Teledyne Technologies",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -4852,10 +4852,10 @@
     {
       "ticker": "TEL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1660386,
+      "volume": 5221892,
       "name": "TE Connectivity",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -4863,10 +4863,10 @@
     {
       "ticker": "TER",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3777793,
+      "volume": 6438565,
       "name": "Teradyne",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -4874,10 +4874,10 @@
     {
       "ticker": "TFC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 12719453,
+      "volume": 19023774,
       "name": "Truist Financial",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -4885,10 +4885,10 @@
     {
       "ticker": "TGT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2675114,
+      "volume": 8458692,
       "name": "Target Corporation",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -4896,10 +4896,10 @@
     {
       "ticker": "TJX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 7753540,
+      "volume": 14826411,
       "name": "TJX Companies",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -4907,10 +4907,10 @@
     {
       "ticker": "TKO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1489063,
+      "volume": 2060446,
       "name": "TKO Group Holdings",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -4918,10 +4918,10 @@
     {
       "ticker": "TMO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2072078,
+      "volume": 2964825,
       "name": "Thermo Fisher Scientific",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -4929,10 +4929,10 @@
     {
       "ticker": "TMUS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4966377,
+      "volume": 14596248,
       "name": "T-Mobile US",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -4940,10 +4940,10 @@
     {
       "ticker": "TPL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 787540,
+      "volume": 1678328,
       "name": "Texas Pacific Land Corporation",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -4951,10 +4951,10 @@
     {
       "ticker": "TPR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1570473,
+      "volume": 7949673,
       "name": "Tapestry, Inc.",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -4962,10 +4962,10 @@
     {
       "ticker": "TRGP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 819997,
+      "volume": 2272062,
       "name": "Targa Resources",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -4973,10 +4973,10 @@
     {
       "ticker": "TRI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1374268,
+      "volume": 2010123,
       "name": null,
       "sector": null,
       "market_cap_b": NaN
@@ -4984,10 +4984,10 @@
     {
       "ticker": "TRMB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5582944,
+      "volume": 5702097,
       "name": "Trimble Inc.",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -4995,10 +4995,10 @@
     {
       "ticker": "TROW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2612539,
+      "volume": 2939546,
       "name": "T. Rowe Price",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -5006,10 +5006,10 @@
     {
       "ticker": "TRV",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2394656,
+      "volume": 4142388,
       "name": "Travelers Companies (The)",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -5017,10 +5017,10 @@
     {
       "ticker": "TSCO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8485476,
+      "volume": 11721352,
       "name": "Tractor Supply",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -5028,10 +5028,10 @@
     {
       "ticker": "TSLA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 25799701,
+      "volume": 57128895,
       "name": "Tesla, Inc.",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -5039,10 +5039,10 @@
     {
       "ticker": "TSN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3475536,
+      "volume": 7137900,
       "name": "Tyson Foods",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -5050,10 +5050,10 @@
     {
       "ticker": "TT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1869618,
+      "volume": 2029302,
       "name": "Trane Technologies",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -5061,10 +5061,10 @@
     {
       "ticker": "TTWO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3501116,
+      "volume": 6215798,
       "name": "Take-Two Interactive",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -5072,10 +5072,10 @@
     {
       "ticker": "TWLO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2132884,
+      "volume": 5544348,
       "name": "Twilio",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -5083,10 +5083,10 @@
     {
       "ticker": "TXN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8083652,
+      "volume": 28898851,
       "name": "Texas Instruments",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -5094,10 +5094,10 @@
     {
       "ticker": "TXT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1774233,
+      "volume": 2916523,
       "name": "Textron",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -5105,10 +5105,10 @@
     {
       "ticker": "TYL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 774643,
+      "volume": 1928702,
       "name": "Tyler Technologies",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -5116,10 +5116,10 @@
     {
       "ticker": "UAL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3614626,
+      "volume": 5814525,
       "name": "United Airlines Holdings",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -5127,10 +5127,10 @@
     {
       "ticker": "UBER",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 26097260,
+      "volume": 28534811,
       "name": "Uber",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -5138,10 +5138,10 @@
     {
       "ticker": "UDR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4325696,
+      "volume": 5604720,
       "name": "UDR, Inc.",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -5149,10 +5149,10 @@
     {
       "ticker": "UHS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 730629,
+      "volume": 1333764,
       "name": "Universal Health Services",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -5160,10 +5160,10 @@
     {
       "ticker": "ULTA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 580584,
+      "volume": 988187,
       "name": "Ulta Beauty",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -5171,10 +5171,10 @@
     {
       "ticker": "UNH",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5729338,
+      "volume": 8581319,
       "name": "UnitedHealth Group",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -5182,10 +5182,10 @@
     {
       "ticker": "UNP",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3794683,
+      "volume": 5448032,
       "name": "Union Pacific Corporation",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -5193,10 +5193,10 @@
     {
       "ticker": "UPS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 4793871,
+      "volume": 10973208,
       "name": "United Parcel Service",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -5204,10 +5204,10 @@
     {
       "ticker": "URI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 452647,
+      "volume": 635930,
       "name": "United Rentals",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -5215,10 +5215,10 @@
     {
       "ticker": "USB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 8336080,
+      "volume": 20368763,
       "name": "U.S. Bancorp",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -5226,10 +5226,10 @@
     {
       "ticker": "V",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6031086,
+      "volume": 13847814,
       "name": "Visa Inc.",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -5237,10 +5237,10 @@
     {
       "ticker": "VEEV",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 896891,
+      "volume": 2658086,
       "name": "Veeva Systems",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -5248,10 +5248,10 @@
     {
       "ticker": "VICI",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 11085329,
+      "volume": 22089048,
       "name": "Vici Properties",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -5259,10 +5259,10 @@
     {
       "ticker": "VLO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2312599,
+      "volume": 6188171,
       "name": "Valero Energy",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -5270,10 +5270,10 @@
     {
       "ticker": "VLTO",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1714248,
+      "volume": 5627024,
       "name": "Veralto",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -5281,10 +5281,10 @@
     {
       "ticker": "VMC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1219827,
+      "volume": 2587222,
       "name": "Vulcan Materials Company",
       "sector": "Materials",
       "market_cap_b": NaN
@@ -5292,10 +5292,10 @@
     {
       "ticker": "VMRK",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6526864,
+      "volume": 9176141,
       "name": "Vivmark Residential",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -5303,10 +5303,10 @@
     {
       "ticker": "VRSK",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2011710,
+      "volume": 3781183,
       "name": "Verisk Analytics",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -5314,10 +5314,10 @@
     {
       "ticker": "VRSN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 654717,
+      "volume": 2416638,
       "name": "Verisign",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -5325,10 +5325,10 @@
     {
       "ticker": "VRT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 7126585,
+      "volume": 7217049,
       "name": "Vertiv",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -5336,10 +5336,10 @@
     {
       "ticker": "VRTX",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1186794,
+      "volume": 3326127,
       "name": "Vertex Pharmaceuticals",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -5347,10 +5347,10 @@
     {
       "ticker": "VST",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5174798,
+      "volume": 7227122,
       "name": "Vistra Corp.",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -5358,10 +5358,10 @@
     {
       "ticker": "VTR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3710600,
+      "volume": 9423168,
       "name": "Ventas",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -5369,10 +5369,10 @@
     {
       "ticker": "VTRS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 12269232,
+      "volume": 19091573,
       "name": "Viatris",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -5380,10 +5380,10 @@
     {
       "ticker": "VYLR",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3813454,
+      "volume": 13539011,
       "name": "Vylor",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -5391,10 +5391,10 @@
     {
       "ticker": "VZ",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 19970142,
+      "volume": 71900239,
       "name": "Verizon",
       "sector": "Communication Services",
       "market_cap_b": NaN
@@ -5402,10 +5402,10 @@
     {
       "ticker": "WAB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 644826,
+      "volume": 1782597,
       "name": "Wabtec",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -5413,10 +5413,10 @@
     {
       "ticker": "WAT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 720351,
+      "volume": 1296065,
       "name": "Waters Corporation",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -5431,10 +5431,10 @@
     {
       "ticker": "WDAY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3028504,
+      "volume": 6391837,
       "name": "Workday, Inc.",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -5442,10 +5442,10 @@
     {
       "ticker": "WDC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 9493560,
+      "volume": 13099730,
       "name": "Western Digital",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -5453,10 +5453,10 @@
     {
       "ticker": "WEC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3347950,
+      "volume": 3556711,
       "name": "WEC Energy Group",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -5464,10 +5464,10 @@
     {
       "ticker": "WELL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3155974,
+      "volume": 9497024,
       "name": "Welltower",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -5475,10 +5475,10 @@
     {
       "ticker": "WFC",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 21532005,
+      "volume": 27734755,
       "name": "Wells Fargo",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -5486,10 +5486,10 @@
     {
       "ticker": "WM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2645555,
+      "volume": 3796484,
       "name": "Waste Management",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -5497,10 +5497,10 @@
     {
       "ticker": "WMB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 9376025,
+      "volume": 18729711,
       "name": "Williams Companies",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -5508,10 +5508,10 @@
     {
       "ticker": "WMT",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 22255207,
+      "volume": 66774395,
       "name": "Walmart",
       "sector": "Consumer Staples",
       "market_cap_b": NaN
@@ -5519,10 +5519,10 @@
     {
       "ticker": "WRB",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2268265,
+      "volume": 3878783,
       "name": "W. R. Berkley Corporation",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -5530,10 +5530,10 @@
     {
       "ticker": "WSM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1381730,
+      "volume": 3176629,
       "name": "Williams-Sonoma, Inc.",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -5541,10 +5541,10 @@
     {
       "ticker": "WST",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 850188,
+      "volume": 1085099,
       "name": "West Pharmaceutical Services",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -5552,10 +5552,10 @@
     {
       "ticker": "WTW",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 864548,
+      "volume": 1054053,
       "name": "Willis Towers Watson",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -5563,10 +5563,10 @@
     {
       "ticker": "WY",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 10526975,
+      "volume": 13092261,
       "name": "Weyerhaeuser",
       "sector": "Real Estate",
       "market_cap_b": NaN
@@ -5574,10 +5574,10 @@
     {
       "ticker": "WYNN",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1279333,
+      "volume": 2998096,
       "name": "Wynn Resorts",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -5585,10 +5585,10 @@
     {
       "ticker": "XEL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5649342,
+      "volume": 12162429,
       "name": "Xcel Energy",
       "sector": "Utilities",
       "market_cap_b": NaN
@@ -5596,10 +5596,10 @@
     {
       "ticker": "XOM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 12888667,
+      "volume": 36743429,
       "name": "ExxonMobil",
       "sector": "Energy",
       "market_cap_b": NaN
@@ -5607,10 +5607,10 @@
     {
       "ticker": "XYL",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 3426149,
+      "volume": 3953609,
       "name": "Xylem Inc.",
       "sector": "Industrials",
       "market_cap_b": NaN
@@ -5618,10 +5618,10 @@
     {
       "ticker": "XYZ",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 6879845,
+      "volume": 10498210,
       "name": "Block, Inc.",
       "sector": "Financials",
       "market_cap_b": NaN
@@ -5629,10 +5629,10 @@
     {
       "ticker": "YUM",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 2196922,
+      "volume": 4684043,
       "name": "Yum! Brands",
       "sector": "Consumer Discretionary",
       "market_cap_b": NaN
@@ -5640,10 +5640,10 @@
     {
       "ticker": "ZBH",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1674955,
+      "volume": 3304279,
       "name": "Zimmer Biomet",
       "sector": "Health Care",
       "market_cap_b": NaN
@@ -5651,10 +5651,10 @@
     {
       "ticker": "ZBRA",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 567725,
+      "volume": 659183,
       "name": "Zebra Technologies",
       "sector": "Information Technology",
       "market_cap_b": NaN
@@ -5662,10 +5662,10 @@
     {
       "ticker": "ZS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 1638672,
+      "volume": 3761671,
       "name": null,
       "sector": null,
       "market_cap_b": NaN
@@ -5673,10 +5673,10 @@
     {
       "ticker": "ZTS",
       "status": "ok",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "close": NaN,
       "change_pct": NaN,
-      "volume": 5473457,
+      "volume": 12918678,
       "name": "Zoetis",
       "sector": "Health Care",
       "market_cap_b": NaN
