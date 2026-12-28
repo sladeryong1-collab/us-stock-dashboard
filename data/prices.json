@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T11:13:38.094641+09:00",
+  "last_updated": "2026-12-28T11:39:20.812425+09:00",
   "count": 517,
   "rows": [
     {
@@ -454,17 +454,6 @@
       "market_cap_b": 7.61
     },
     {
-      "ticker": "ARE",
-      "status": "ok",
-      "date": "2026-12-24",
-      "close": 40.16,
-      "change_pct": 1.93,
-      "volume": 1174400,
-      "name": "Alexandria Real Estate Equities",
-      "sector": "Real Estate",
-      "market_cap_b": 6.99
-    },
-    {
       "ticker": "ARES",
       "status": "ok",
       "date": "2026-12-24",
@@ -572,7 +561,7 @@
       "volume": 81300,
       "name": "AutoZone",
       "sector": "Consumer Discretionary",
-      "market_cap_b": 48.68
+      "market_cap_b": 48.55
     },
     {
       "ticker": "BA",
@@ -1987,7 +1976,7 @@
       "volume": 662100,
       "name": "Diamondback Energy",
       "sector": "Energy",
-      "market_cap_b": 48.84
+      "market_cap_b": 51.56
     },
     {
       "ticker": "FAST",
@@ -3178,6 +3167,17 @@
       "market_cap_b": 144.33
     },
     {
+      "ticker": "LNG",
+      "status": "ok",
+      "date": "2026-12-24",
+      "close": 314.6,
+      "change_pct": 1.65,
+      "volume": 692500,
+      "name": "Cheniere Energy",
+      "sector": "Energy",
+      "market_cap_b": 64.24
+    },
+    {
       "ticker": "LNT",
       "status": "ok",
       "date": "2026-12-24",
@@ -3473,17 +3473,6 @@
       "name": "Altria",
       "sector": "Consumer Staples",
       "market_cap_b": 128.78
-    },
-    {
-      "ticker": "MOS",
-      "status": "ok",
-      "date": "2026-12-24",
-      "close": 22.42,
-      "change_pct": -0.44,
-      "volume": 2416800,
-      "name": "Mosaic Company (The)",
-      "sector": "Materials",
-      "market_cap_b": 7.13
     },
     {
       "ticker": "MPC",
@@ -4419,6 +4408,17 @@
       "name": "ResMed",
       "sector": "Health Care",
       "market_cap_b": 34.21
+    },
+    {
+      "ticker": "ROIV",
+      "status": "ok",
+      "date": "2026-12-24",
+      "close": 43.62,
+      "change_pct": 0.88,
+      "volume": 1889700,
+      "name": "Roivant Sciences",
+      "sector": "Health Care",
+      "market_cap_b": 31.61
     },
     {
       "ticker": "ROK",
