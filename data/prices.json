@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T12:30:40.463196+09:00",
+  "last_updated": "2027-01-02T12:04:13.437053+09:00",
   "count": 517,
   "rows": [
     {
@@ -2611,7 +2611,7 @@
       "date": "2026-12-31",
       "close": 428.6,
       "change_pct": -2.66,
-      "volume": 403692,
+      "volume": 404258,
       "name": "Hubbell Incorporated",
       "sector": "Industrials",
       "market_cap_b": 22.65
